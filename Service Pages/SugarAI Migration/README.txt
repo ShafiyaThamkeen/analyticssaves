@@ -13,6 +13,7 @@ images/
     migration-page-mobile.jpg      Full-page screenshot, mobile (390 px wide, 2x)
     what-changes-comparison.png    "Your current CRM vs SugarAI" comparison section (2x)
     migration-process.png          Six-step migration process section (2x)
+    migration-proven.png             The Proven results section with context (2x)
 
 Keywords
     Primary:   crm migration services

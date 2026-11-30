@@ -14,6 +14,7 @@ images/
     implementation-page-mobile.jpg    Full-page screenshot, mobile (390 px wide, 2x)
     360-36-3.6-graphic.png            The 360 > 36 > 3.6 focus graphic (2x)
     360-36-3.6-graphic.svg            Same graphic as an editable SVG, for the web build
+    implementation-proven.png        The Proven results section with context (2x)
 
 Keywords
     Primary:   SugarAI implementation services
