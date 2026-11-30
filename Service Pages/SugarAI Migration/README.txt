@@ -9,8 +9,8 @@ sugarai-migration.html
     SugarAI pages. Open it in any browser.
 
 images/
-    migration-page-desktop.png     Full-page screenshot, desktop (1440 px wide, 2x)
-    migration-page-mobile.png      Full-page screenshot, mobile (390 px wide, 2x)
+    migration-page-desktop.jpg     Full-page screenshot, desktop (1440 px wide, 2x)
+    migration-page-mobile.jpg      Full-page screenshot, mobile (390 px wide, 2x)
     what-changes-comparison.png    "Your current CRM vs SugarAI" comparison section (2x)
     migration-process.png          Six-step migration process section (2x)
 

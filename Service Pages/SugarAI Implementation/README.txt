@@ -10,8 +10,8 @@ sugarai-implementation.html
     360 / 36 / 3.6 stage buttons are clickable.
 
 images/
-    implementation-page-desktop.png   Full-page screenshot, desktop (1440 px wide, 2x)
-    implementation-page-mobile.png    Full-page screenshot, mobile (390 px wide, 2x)
+    implementation-page-desktop.jpg   Full-page screenshot, desktop (1440 px wide, 2x)
+    implementation-page-mobile.jpg    Full-page screenshot, mobile (390 px wide, 2x)
     360-36-3.6-graphic.png            The 360 > 36 > 3.6 focus graphic (2x)
     360-36-3.6-graphic.svg            Same graphic as an editable SVG, for the web build
 
