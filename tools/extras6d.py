@@ -73,4 +73,6 @@ def apply():
         for s in page["sections"]:
             if s["h"].split(". ", 1)[1] == "Benefits":
                 s["blocks"] = [("items", [(h, c + add.get(h, "")) for h, c in b[1]]) if b[0] == "items" else b for b in s["blocks"]]
+    import integ_page
+    integ_page.patch(pages)
     return pages
