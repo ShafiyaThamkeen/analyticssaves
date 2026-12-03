@@ -31,7 +31,7 @@ MIGRATION = {
     ("fields", [
         ("Eyebrow", "Why move to SugarAI"),
         ("H2", "Why businesses are moving to an AI CRM"),
-        ("Intro", "Most teams don't change CRM for missing features. They change because their CRM records what happened but doesn't help them sell. Moving to SugarAI is a chance to change what your CRM does for you."),
+        ("Intro", "Teams change CRM when it records what happened but doesn't help them sell. SugarAI changes what your CRM does for you."),
     ]),
     ("table", ["Figure", "Label", "Description"], [
         ["Up to 32%", "Lower cost of ownership", "Compared with a leading CRM platform for similar functionality."],
@@ -50,8 +50,6 @@ MIGRATION = {
         ["Relies on manual updates", "Captures emails, meetings and notes automatically"],
         ["Pipeline visibility only", "Customer intelligence from CRM and ERP data together"],
         ["Reactive management", "Proactive Smart Prompts on risks and opportunities"],
-        ["AI bolted on", "AI built into everyday workflows"],
-        ["Users serve the system", "The system serves its users"],
     ], [4500, 5280]),
  ]},
  {"h": "4. Systems we migrate from", "blocks": [
@@ -80,12 +78,25 @@ MIGRATION = {
         ["01 Assess", "We review your current data model, custom fields, volumes and data quality. For Salesforce and HubSpot, SugarAI's tools help map the data model automatically.", "Give us access to your current system and data.", "Migration assessment"],
         ["02 Map", "Every source field is matched to a SugarAI field, and anything that doesn't fit is agreed with you.", "Confirm how each field and record type should be used.", "Signed-off field mapping"],
         ["03 Cleanse", "Duplicates merged, incomplete records flagged and outdated data archived.", "Decide which old records to keep or archive.", "Clean, de-duplicated data"],
-        ["04 Trial load", "A test migration into SugarAI, checked by your team against real records.", "Check sample records and confirm they are right.", "Trial sign-off"],
+        ["04 Test with live data", "User acceptance testing on live data, with validation checks on every load.", "Check sample records and confirm they are right.", "Test sign-off"],
         ["05 Run in parallel and cut over", "Your current CRM stays live while we prepare the final load, then we switch over in an agreed window.", "Keep working as normal until the switch.", "Live data in SugarAI"],
-        ["06 Validate and adopt", "Record counts reconciled, spot checks completed and users trained on their new CRM.", "Sign off the totals and attend training.", "Reconciliation report and trained users"],
+        ["06 Validate and adopt", "Record counts reconciled and users trained through live clinics, instructor-led classes and self-paced modules. Switching is as easy as logging in.", "Sign off the totals and attend training.", "Reconciliation report and trained users"],
     ], [1900, 4000, 2100, 1780]),
  ]},
- {"h": "6. Take the good, leave the bad", "blocks": [
+ {"h": "6. Jump Start technology", "blocks": [
+    ("fields", [
+        ("Eyebrow", "Faster, safer migration"),
+        ("H2", "SugarAI's Jump Start migration technology"),
+        ("Intro", "Traditional migrations move data by hand. Jump Start automates the heavy lifting with SugarAI's own tools."),
+    ]),
+    ("sub", "Three points (heading / copy):"),
+    ("items", [
+        ("Automatic data-model mapping", "Tools evaluate your Salesforce or HubSpot data model and create a matching SugarAI instance."),
+        ("Real-time sync", "Data syncs automatically while both systems run in parallel, so your teams stay productive."),
+        ("Hands-on guidance", "Training and support from assessment to go-live."),
+    ]),
+ ]},
+ {"h": "7. Take the good, leave the bad", "blocks": [
     ("fields", [
         ("Eyebrow", "A fresh start"),
         ("H2", "Take the good, leave the rest behind"),
@@ -96,10 +107,9 @@ MIGRATION = {
         ["Open deals, quotes and cases", "Obsolete workflows"],
         ["Processes that work", "Fields nobody uses"],
         ["Reports leaders rely on", "Customizations nobody understands"],
-        ["Know-how in notes and emails", "Spreadsheets kept on the side"],
     ], [4890, 4890]),
  ]},
- {"h": "7. What's included", "blocks": [
+ {"h": "8. What's included", "blocks": [
     ("fields", [
         ("Eyebrow", "Scope"),
         ("H2", "More than moving data"),
@@ -115,7 +125,7 @@ MIGRATION = {
         ["6", "Training", "Role-based sessions showing users what is new and how the AI helps them."],
     ], [700, 2900, 6180]),
  ]},
- {"h": "8. Pitfalls we avoid", "blocks": [
+ {"h": "9. Pitfalls we avoid", "blocks": [
     ("fields", [
         ("Eyebrow", "Lessons learned"),
         ("H2", "Common migration pitfalls, and how we avoid them"),
@@ -127,7 +137,7 @@ MIGRATION = {
         ["Forgetting the people", "Champions, training and check-ins help every team adopt SugarAI."],
     ], [4000, 5780]),
  ]},
- {"h": "9. CTA", "blocks": [
+ {"h": "10. CTA", "blocks": [
     ("fields", [
         ("Eyebrow", "Get started"),
         ("H2", "Find out what your migration involves"),
@@ -135,7 +145,7 @@ MIGRATION = {
         ("Button", "Plan your migration"),
     ]),
  ]},
- {"h": "10. Migrating for AI", "blocks": [
+ {"h": "11. Migrating for AI", "blocks": [
     ("fields", [
         ("Eyebrow", "AI-ready migration"),
         ("H2", "Migrated so SugarAI's AI works from day one"),
@@ -149,7 +159,7 @@ MIGRATION = {
         ("Conversations kept", "Emails, notes and attachments moved with their records, so Sugar Cube can summarise any account."),
     ]),
  ]},
- {"h": "11. Proven", "blocks": [
+ {"h": "12. Proven", "blocks": [
     ("fields", [
         ("Eyebrow", "Proven"),
         ("H2", "Results after moving to SugarAI"),
@@ -163,7 +173,7 @@ MIGRATION = {
         ["42%", "Pipeline growth for Creative Foam after the move"],
     ], [2475, 7305]),
  ]},
- {"h": "12. Related services", "blocks": [
+ {"h": "13. Related services", "blocks": [
     ("fields", [("Eyebrow", "Related services"), ("H2", "Explore more SugarAI services")]),
     ("sub", "Service link cards:"),
     ("table", ["Card", "Copy", "Link to"], [
@@ -173,7 +183,7 @@ MIGRATION = {
         ["Integration Services", "Connect SugarAI to your ERP and business systems.", "/sugarai/integration"],
     ], [2600, 4680, 2500]),
  ]},
- {"h": "13. CTA", "blocks": [
+ {"h": "14. CTA", "blocks": [
     ("fields", [
         ("Eyebrow", "Get started"),
         ("H2", "Move to SugarAI with your history intact."),
@@ -181,7 +191,7 @@ MIGRATION = {
         ("Button", "Talk to a migration specialist"),
     ]),
  ]},
- {"h": "14. FAQ", "blocks": [
+ {"h": "15. FAQ", "blocks": [
     ("fields", [("Eyebrow", "Common questions"), ("H2", "CRM migration questions we are asked most.")]),
     ("faq", [
         ("How long does a CRM migration take?", "It depends on data volume and complexity. Smaller migrations move quickly, while larger ones with many custom objects are phased so your team keeps working throughout."),
@@ -191,7 +201,7 @@ MIGRATION = {
         ("Do you migrate emails, notes and attachments?", "Yes. They move with the accounts, contacts and deals they belong to."),
         ("Can you migrate custom fields and objects?", "Yes. Each one is mapped to a SugarAI field or module, or replaced with a simpler standard option where that works better."),
         ("Will SugarAI's AI use our migrated history?", "Yes. Migrated orders, activities and deals give Smart Prompts and Sugar Cube the history they need from day one."),
-        ("Is our data secure during the move?", "Yes. Data is transferred over encrypted connections, and access is limited to the project team."),
+        ("Is our data secure during the move?", "Yes. Data moves through encrypted transfers with validation checks and industry-standard security protocols, and access is limited to the project team."),
     ]),
  ]},
 ]}

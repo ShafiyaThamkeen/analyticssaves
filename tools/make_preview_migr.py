@@ -27,6 +27,7 @@ why = S["Why SugarAI"]; why_stats = B(why, "table")[2]
 chg = S["What changes when you move"]; chgs = B(chg, "table")[2]
 sysm = S["Systems we migrate from"]; syss = B(sysm, "table")[2]
 proc = S["Our migration process"]; steps = B(proc, "table")[2]
+js = S["Jump Start technology"]; jss = B(js, "items")[1]
 tg = S["Take the good, leave the bad"]; tgs = B(tg, "table")[2]
 inc = S["What's included"]; incs = B(inc, "table")[2]
 pit = S["Pitfalls we avoid"]; pits = B(pit, "table")[2]
@@ -91,7 +92,7 @@ H.append(f"""<section class="band hero"><div class="in"><div><span class="pillt"
  f'<div class="pt"><span class="ic">{I(k)}</span><div><b>{e(a)}</b><span>{e(b)}</span></div></div>' for k,(a,b) in zip(["db","bolt","spark"], side_items))}</div></div></section>""")
 
 H.append('<nav class="anchors" aria-label="On this page">' + "".join(f'<a href="#{i}">{t}</a>' for i, t in [
-    ("why","Why move"),("changes","What changes"),("systems","Systems"),("process","Our process"),("scope","What's included"),
+    ("why","Why move"),("changes","What changes"),("systems","Systems"),("process","Our process"),("jumpstart","Jump Start"),("scope","What's included"),
     ("ai","AI-ready"),("results","Results"),("faq","FAQ")]) + "</nav>")
 
 H.append(f"""<section class="band char dk" id="why"><div class="in">{head(why,"an AI CRM")}<div class="stats3">{"".join(
@@ -107,6 +108,9 @@ H.append(f"""<section class="band" id="systems"><div class="in">{head(sysm,"you 
 H.append(f"""<section class="band proc dk" id="process"><div class="in">{head(proc,"migration process")}<div class="mflow">{"".join(
  f'<div class="mstep"><div class="nm"><span>{e(st[:2])}</span><h3>{e(st[3:])}</h3></div><p>{e(w)}</p><p class="rl"><b>Your team</b>{e(r)}</p><p class="dl">{e(d)}</p></div>'
  for st,w,r,d in steps)}</div></div></section>""")
+
+H.append(f"""<section class="band" id="jumpstart"><div class="in">{head(js,"migration technology")}<div class="g3">{"".join(
+ f'<div class="card"><span class="ci" style="display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--teal);color:#fff;margin-bottom:12px">{I(k)}</span><h3>{e(a)}</h3><p>{e(b)}</p></div>' for k,(a,b) in zip(["db","bolt","spark"], jss))}</div></div></section>""")
 
 tgf = F(tg)
 H.append(f"""<section class="band pale"><div class="in"><p class="eb">{e(tgf["Eyebrow"])}</p><h2>{hl(tgf["H2"],"leave the rest behind")}</h2><p class="sub">{e(tgf["Intro"])}</p><div class="tgw">
