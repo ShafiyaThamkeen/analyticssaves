@@ -408,8 +408,8 @@ INTEGRATION = number({
 "file": "SugarAI CRM - Integration Services.docx", "folder": "SugarAI Integration", "slug": "integration",
 "doc_title": "SugarAI CRM - Integration Services Sub-page",
 "meta": {
-  "title": "CRM Integration Services in UAE | SugarAI ERP Integration | HLB HAMT",
-  "description": "CRM integration services for SugarAI. HLB HAMT connects SugarAI to SAP, Sage, Microsoft and other ERPs, email and business systems. Learn each type of CRM integration.",
+  "title": "CRM Integration Services in UAE | SugarAI | HLB HAMT",
+  "description": "CRM integration services for SugarAI. HLB HAMT connects SugarAI to SAP, Sage, Microsoft and other ERPs, email and business systems across the UAE.",
   "url": "/sugarai/integration", "primary": "crm integration services",
   "secondary": "type of crm integration, enterprise crm implementation, SugarAI ERP integration, CRM ERP integration UAE, SugarCRM integration"},
 "sections": [
@@ -422,9 +422,9 @@ INTEGRATION = number({
        ["AI that sees everything", "Connected data powers Smart Prompts and Sugar Predict."]]),
  sec("Why SugarAI", "Why integration matters", "Your ERP knows your customers. Your sellers should too.",
      "Order history, buying patterns and invoices live in the ERP. Integration brings them into SugarAI, where the AI turns them into next steps.",
-     [stats3([["180+", "Ready-built ERP connectors", "Including SAP, Sage, Microsoft Business Central, Epicor and SYSPRO."],
-              ["90%+", "SugarAI customers with ERP integration", "Connecting ERP is standard practice with SugarAI."],
-              ["4,000+", "Companies on SugarAI", "Across 120+ countries, most with ERP data connected."]])]),
+     [stats3([["90%+", "SugarAI customers connect their ERP", "Connecting ERP is standard practice with SugarAI."],
+              ["4", "Ways to integrate", "Connectors, add-ons, REST APIs and scheduled data loads."],
+              ["6", "Types of system connected", "ERP, email, meetings, documents, prospecting data and reporting."]])]),
  sec("Types of CRM integration", "Integration options", "Each type of CRM integration explained",
      "The right method depends on your systems, data volumes and how fresh the data must be.",
      [("table", ["Type", "How it works", "Best for"], [

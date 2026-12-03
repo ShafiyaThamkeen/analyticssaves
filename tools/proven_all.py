@@ -51,11 +51,11 @@ PROVEN = {
     ["25%+", "Improved data accuracy", "Through custom fields, validations and business rules."],
     ["50%+", "Fewer manual tasks", "Via automation, integrations and streamlined processes."],
  ]),
- "integration": ("Results from connected CRM and ERP", "What SugarAI customers achieved once ERP data reached their sellers.", [
-    ["$100K", "Recovered from one account", "A building supplies distributor, after ERP integration flagged a dormant customer."],
-    ["21%", "Company growth", "A foodservice wholesaler, using Sugar Predict on its ERP data."],
-    ["218%", "Increase in business", "An automotive dealership and parts group, after rolling out Sugar Predict to its sales team."],
-    ["23%", "More invoices year on year", "A coffee supplier, after acting on ERP buying data in Sugar Predict."],
+ "integration": ("Built to connect", "How a SugarAI integration from HLB HAMT keeps data moving between your CRM, ERP and everyday business tools.", [
+    ["1", "Customer record", "Orders, invoices, emails and meetings in one place."],
+    ["2-way", "Sync where needed", "Each system keeps the records it owns."],
+    ["100%", "Failed records flagged", "Errors are logged and retried, not lost."],
+    ["0", "Re-keying", "Data entered once flows where it's needed."],
  ]),
  "health-check": ("Results from fixing what holds a CRM back", "What SugarAI customers gained by acting on gaps they hadn't seen.", [
     ["58%", "Sales uplift", "An office products supplier, which credits Sugar Predict, among other factors, for finding overlooked opportunities."],
