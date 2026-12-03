@@ -45,11 +45,11 @@ PROVEN = {
     ["450+", "HLB HAMT professionals", "Business and technology experts behind every training plan."],
     ["120+", "Countries using SugarAI", "Your teams learn a platform used by businesses worldwide."],
  ]),
- "customization": ("Results from tailored SugarAI systems", "What customized modules and workflows delivered.", [
-    ["70%", "Shorter call wait times", "A remote tech support provider, after HLB HAMT built custom partner and customer modules."],
-    ["60%", "Year-over-year growth", "A loan brokerage running all operations on 200+ automated workflows in Sugar."],
-    ["2x", "Order throughput", "A telecoms provider, with the same team, after automating its order processes in Sugar."],
-    ["20 hours", "Saved every week", "A stem cell storage company, which runs laboratory and compliance processes in a customized Sugar system."],
+ "customization": ("Customization built to last", "How every SugarAI change we make stays clean and maintainable.", [
+    ["5", "Controlled development steps", "From requirement note to live change and user guide."],
+    ["100%", "Of changes documented", "Every change is specified, tested and recorded."],
+    ["1", "Change log for your system", "What changed, when and why, kept in one place."],
+    ["4", "Clear ownership levels", "From no-code admin changes to HLB HAMT development."],
  ]),
  "integration": ("Results from connected CRM and ERP", "What SugarAI customers achieved once ERP data reached their sellers.", [
     ["$100K", "Recovered from one account", "A building supplies distributor, after ERP integration flagged a dormant customer."],

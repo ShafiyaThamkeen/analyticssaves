@@ -87,7 +87,7 @@ EXTRA = {
         ["Learning links", "Curated Sugar University and SugarClub resources."],
     ], [2800, 6980])),
  "customization": ("Examples from our projects", "Examples", "Customization examples from our projects", "Real SugarCRM customizations HLB HAMT has delivered.",
-    ("table", ["Client", "What we built", "What changed"], [
+    ("table", ["Project", "What we built", "What changed"], [
         ["Remote tech support provider", "Partner, customer, opportunity and survey modules with automatic call routing.", "Calls reach the right agent automatically."],
         ["Financial services firm", "Loan request management, workflow automation and custom reporting.", "Loan requests tracked end to end without paper forms."],
         ["MRO distributor", "A central customer database, sales workflows and customer segmentation.", "One shared customer view for every seller."],

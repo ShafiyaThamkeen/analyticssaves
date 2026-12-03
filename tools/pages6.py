@@ -328,8 +328,8 @@ CUSTOM = number({
 "file": "SugarAI CRM - Customization & Development.docx", "folder": "SugarAI Customization", "slug": "customization",
 "doc_title": "SugarAI CRM - Customization & Development Sub-page",
 "meta": {
-  "title": "CRM Customization Services in UAE | SugarAI Development | HLB HAMT",
-  "description": "CRM customization services for SugarAI. HLB HAMT is a CRM customization partner offering CRM customization and CRM development in the UAE, built to stay upgrade-safe.",
+  "title": "CRM Customization Services in UAE | SugarAI | HLB HAMT",
+  "description": "CRM customization services for SugarAI. HLB HAMT is your CRM customization partner for CRM development in the UAE, built to stay upgrade-safe.",
   "url": "/sugarai/customization", "primary": "crm customization services",
   "secondary": "crm customization in uae, crm customization partner, crm development in uae, SugarCRM customization, SugarAI development"},
 "sections": [
@@ -342,8 +342,8 @@ CUSTOM = number({
        ["Documented", "Every change recorded, so your team can maintain it."]]),
  sec("Why SugarAI", "Why customization", "The right customization makes SugarAI fit your business",
      "Every business has processes that set it apart. Good customization supports them; too much makes a system hard to use and upgrade. As your CRM customization partner, we find the balance.",
-     [stats3([["70%", "Shorter call wait times", "A remote tech support provider, after we built custom partner and customer modules."],
-              ["70%", "Less manual paperwork", "A financial services firm, after custom workflows and reporting for loan requests."],
+     [stats3([["3", "Ways to tailor SugarAI", "Configure, extend or build, always starting with the simplest."],
+              ["6", "Areas we customize", "Modules, layouts, workflows, quotes, dashboards and industry data."],
               ["Hundreds", "Ready-made add-ons", "Available in the Sugar Marketplace, often before anything needs building."]])]),
  sec("Configure, extend or build", "Our approach", "Configure, extend or build",
      "We always start with the simplest option that meets the need.",
