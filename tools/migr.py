@@ -86,14 +86,14 @@ MIGRATION = {
  {"h": "6. Jump Start technology", "blocks": [
     ("fields", [
         ("Eyebrow", "Faster, safer migration"),
-        ("H2", "SugarAI's Jump Start migration technology"),
-        ("Intro", "Traditional migrations move data by hand. Jump Start automates the heavy lifting with SugarAI's own tools."),
+        ("H2", "Traditional migrations vs. SugarAI's Jump Start program"),
+        ("Intro", "Traditional CRM migrations can be slow, disruptive and costly because data is moved by hand. Jump Start uses SugarAI's in-house technology to sync data automatically in real time."),
     ]),
     ("sub", "Three points (heading / copy):"),
     ("items", [
         ("Automatic data-model mapping", "Tools evaluate your Salesforce or HubSpot data model and create a matching SugarAI instance."),
-        ("Real-time sync", "Data syncs automatically while both systems run in parallel, so teams stay productive."),
-        ("Hands-on guidance", "Training and support from assessment to go-live."),
+        ("Zero downtime transition", "Both systems run in parallel, so your data stays live and teams stay productive."),
+        ("Fast migration timeline", "An efficient process that reduces risk and gives faster time to value."),
     ]),
  ]},
  {"h": "7. What it takes along", "blocks": [

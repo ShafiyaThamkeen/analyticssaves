@@ -109,7 +109,7 @@ H.append(f"""<section class="band proc dk" id="process"><div class="in">{head(pr
  f'<div class="mstep"><div class="nm"><span>{e(st.split('. ',1)[0])}</span><h3>{e(st.split('. ',1)[1])}</h3></div><p>{e(w)}</p><p class="rl"><b>Your team</b>{e(r)}</p><p class="dl">{e(d)}</p></div>'
  for st,w,r,d in steps)}</div></div></section>""")
 
-H.append(f"""<section class="band" id="jumpstart"><div class="in">{head(js,"migration technology")}<div class="g3">{"".join(
+H.append(f"""<section class="band" id="jumpstart"><div class="in">{head(js,"Jump Start program")}<div class="g3">{"".join(
  f'<div class="card"><span class="ci" style="display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--teal);color:#fff;margin-bottom:12px">{I(k)}</span><h3>{e(a)}</h3><p>{e(b)}</p></div>' for k,(a,b) in zip(["db","bolt","spark"], jss))}</div></div></section>""")
 
 tgf = F(tg)
