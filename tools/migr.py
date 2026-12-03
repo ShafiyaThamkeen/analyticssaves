@@ -177,8 +177,8 @@ MIGRATION = {
     ("fields", [("Eyebrow", "Related services"), ("H2", "Explore more SugarAI services")]),
     ("sub", "Service link cards:"),
     ("table", ["Card", "Copy", "Link to"], [
-        ["Salesforce to SugarAI", "A dedicated plan for moving off Salesforce.", "/sugarai/migrate-from-salesforce"],
-        ["HubSpot to SugarAI", "Bring contacts, deals and activity across.", "/sugarai/migrate-from-hubspot"],
+        ["CRM Health Check & Audit", "Find what to keep, fix or improve before you move.", "/sugarai/health-check"],
+        ["Training & User Adoption", "Get every team using SugarAI from day one.", "/sugarai/training"],
         ["Implementation Services", "Configure SugarAI around how your teams sell.", "/sugarai/implementation"],
         ["Integration Services", "Connect SugarAI to your ERP and business systems.", "/sugarai/integration"],
     ], [2600, 4680, 2500]),
