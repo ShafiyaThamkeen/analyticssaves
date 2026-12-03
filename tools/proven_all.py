@@ -24,7 +24,7 @@ PROVEN = {
  "migration": ("Built for a safe move to SugarAI", "What stands behind every HLB HAMT migration.", [
     ["6", "Checked migration steps", "Each step is signed off before the next one begins."],
     ["5", "Types of source system", "Major CRMs, Excel spreadsheets and in-house legacy tools."],
-    ["4,000+", "Companies on SugarAI", "Your data moves to a platform businesses rely on worldwide."],
+    ["4,000+", "Companies on SugarAI", "A platform businesses rely on worldwide."],
     ["3,000+", "Clients served by HLB HAMT", "Across audit, tax, advisory and technology since 1999."],
  ]),
  "consulting": ("Results from getting CRM right", "What a clear process and the right design delivered for SugarAI customers.", [

@@ -43,7 +43,7 @@ MIGRATION = {
     ("fields", [
         ("Eyebrow", "From record to guidance"),
         ("H2", "What changes when you move to SugarAI"),
-        ("Intro", "Moving to SugarAI isn't just replacing one CRM with another. It changes the role your CRM plays."),
+        ("Intro", "Moving to SugarAI changes the role your CRM plays."),
     ]),
     ("table", ["Your current CRM", "SugarAI"], [
         ["A system of record", "A system of guidance that tells sellers what to do next"],
