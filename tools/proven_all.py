@@ -21,11 +21,11 @@ PROVEN = {
     ["44%", "Above annual sales goal", "A foam products manufacturer, after moving from Excel to Sugar Sell."],
     ["25%", "Higher sales rep productivity", "An MRO distributor, after HLB HAMT implemented SugarCRM with a central customer database."],
  ]),
- "migration": ("Results after moving to SugarAI", "What changed for businesses that left spreadsheets and old CRMs behind.", [
-    ["1,100%", "Increase in pipeline", "A large tea and beverage producer, after moving from spreadsheets to SugarAI."],
-    ["67%", "Increase in efficiency", "An advanced materials company, after replacing a homegrown CRM that only about half its sales team used."],
-    ["40%", "Less manual work", "A specialty glass manufacturer, after replacing a CRM built in the early 2000s."],
-    ["70%", "Less manual paperwork", "A financial services firm, after HLB HAMT migrated legacy data and spreadsheets into SugarCRM."],
+ "migration": ("Built for a safe move to SugarAI", "What stands behind every HLB HAMT migration.", [
+    ["6", "Checked migration steps", "Each step is signed off before the next one begins."],
+    ["5", "Types of source system", "Major CRMs, Excel spreadsheets and in-house legacy tools."],
+    ["4,000+", "Companies on SugarAI", "Your data moves to a platform businesses rely on worldwide."],
+    ["3,000+", "Clients served by HLB HAMT", "Across audit, tax, advisory and technology since 1999."],
  ]),
  "consulting": ("Results from getting CRM right", "What a clear process and the right design delivered for SugarAI customers.", [
     ["12%", "Growth in 12 months", "A medical products supplier, after using Sugar Predict to prioritise which accounts to visit."],

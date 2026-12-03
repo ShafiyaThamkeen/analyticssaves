@@ -28,7 +28,7 @@ chg = S["What changes when you move"]; chgs = B(chg, "table")[2]
 sysm = S["Systems we migrate from"]; syss = B(sysm, "table")[2]
 proc = S["Our migration process"]; steps = B(proc, "table")[2]
 js = S["Jump Start technology"]; jss = B(js, "items")[1]
-tg = S["Take the good, leave the bad"]; tgs = B(tg, "table")[2]
+tg = S["What it takes along"]; tgs = B(tg, "table")[2]
 inc = S["What's included"]; incs = B(inc, "table")[2]
 pit = S["Pitfalls we avoid"]; pits = B(pit, "table")[2]
 ai = S["Migrating for AI"]; ais = B(ai, "items")[1]
@@ -106,7 +106,7 @@ H.append(f"""<section class="band" id="systems"><div class="in">{head(sysm,"you 
  f'<div class="sy"><span class="ci">{I(k)}</span><h3>{e(a)}</h3><p>{e(b)}</p></div>' for k,(a,b) in zip(["db","db","db","db","sheet"], syss))}</div></div></section>""")
 
 H.append(f"""<section class="band proc dk" id="process"><div class="in">{head(proc,"migration process")}<div class="mflow">{"".join(
- f'<div class="mstep"><div class="nm"><span>{e(st[:2])}</span><h3>{e(st[3:])}</h3></div><p>{e(w)}</p><p class="rl"><b>Your team</b>{e(r)}</p><p class="dl">{e(d)}</p></div>'
+ f'<div class="mstep"><div class="nm"><span>{e(st.split('. ',1)[0])}</span><h3>{e(st.split('. ',1)[1])}</h3></div><p>{e(w)}</p><p class="rl"><b>Your team</b>{e(r)}</p><p class="dl">{e(d)}</p></div>'
  for st,w,r,d in steps)}</div></div></section>""")
 
 H.append(f"""<section class="band" id="jumpstart"><div class="in">{head(js,"migration technology")}<div class="g3">{"".join(

@@ -3,7 +3,7 @@ MIGRATION = {
 "doc_title": "SugarAI CRM - Migration Services Sub-page",
 "meta": {
     "title": "CRM Migration Services in UAE | Move to SugarAI | HLB HAMT",
-    "description": "CRM migration services in the UAE. HLB HAMT provides enterprise CRM migration from HubSpot, Zoho, Dynamics or Excel to SugarAI, with your history intact.",
+    "description": "CRM migration services in the UAE. HLB HAMT provides enterprise CRM migration from your existing CRMs or Excel to SugarAI, with your history intact.",
     "url": "/sugarai/migration",
     "primary": "crm migration services",
     "secondary": "crm migration in uae, enterprise crm migration services, SugarAI migration, CRM data migration, Salesforce to SugarAI migration, AI CRM migration",
@@ -75,12 +75,12 @@ MIGRATION = {
     ]),
     ("sub", "Six-step process (step / what happens / your team's role / deliverable):"),
     ("table", ["Step", "What happens", "Your team's role", "Deliverable"], [
-        ["01 Assess", "We review your current data model, custom fields, volumes and data quality. For Salesforce and HubSpot, SugarAI's tools help map the data model automatically.", "Give us access to your current system and data.", "Migration assessment"],
-        ["02 Map", "Every source field is matched to a SugarAI field, and anything that doesn't fit is agreed with you.", "Confirm how each field and record type should be used.", "Signed-off field mapping"],
-        ["03 Cleanse", "Duplicates merged, incomplete records flagged and outdated data archived.", "Decide which old records to keep or archive.", "Clean, de-duplicated data"],
-        ["04 Test with live data", "User acceptance testing on live data, with validation checks on every load.", "Check sample records and confirm they are right.", "Test sign-off"],
-        ["05 Run in parallel and cut over", "Your current CRM stays live while we prepare the final load, then we switch over in an agreed window.", "Keep working as normal until the switch.", "Live data in SugarAI"],
-        ["06 Validate and adopt", "Record counts reconciled and users trained through live clinics, instructor-led classes and self-paced modules. Switching is as easy as logging in.", "Sign off the totals and attend training.", "Reconciliation report and trained users"],
+        ["1. Assess", "We review your current data model, custom fields, volumes and data quality. For Salesforce and HubSpot, SugarAI's tools help map the data model automatically.", "Give us access to your current system and data.", "Migration assessment"],
+        ["2. Map", "Every source field is matched to a SugarAI field, and anything that doesn't fit is agreed with you.", "Confirm how each field and record type should be used.", "Signed-off field mapping"],
+        ["3. Cleanse", "Duplicates merged, incomplete records flagged and outdated data archived.", "Decide which old records to keep or archive.", "Clean, de-duplicated data"],
+        ["4. Test with live data", "User acceptance testing on live data, with validation checks on every load.", "Check sample records and confirm they are right.", "Test sign-off"],
+        ["5. Run in parallel and cut over", "Your current CRM stays live while we prepare the final load, then we switch over in an agreed window.", "Keep working as normal until the switch.", "Live data in SugarAI"],
+        ["6. Validate and adopt", "Record counts reconciled and users trained through live clinics, instructor-led classes and self-paced modules. Switching is as easy as logging in.", "Sign off the totals and attend training.", "Reconciliation report and trained users"],
     ], [1900, 4000, 2100, 1780]),
  ]},
  {"h": "6. Jump Start technology", "blocks": [
@@ -96,7 +96,7 @@ MIGRATION = {
         ("Hands-on guidance", "Training and support from assessment to go-live."),
     ]),
  ]},
- {"h": "7. Take the good, leave the bad", "blocks": [
+ {"h": "7. What it takes along", "blocks": [
     ("fields", [
         ("Eyebrow", "A fresh start"),
         ("H2", "Take the good, leave the rest behind"),
@@ -121,7 +121,7 @@ MIGRATION = {
         ["2", "Workflows", "Approvals, assignments and reminders rebuilt with SugarAI Automate."],
         ["3", "Reports and dashboards", "The reports leaders rely on, rebuilt so familiar numbers appear from day one."],
         ["4", "Integrations", "ERP, Outlook or Gmail reconnected, with 180+ ready-built ERP connectors available."],
-        ["5", "Data quality rules", "Required fields and duplicate checks, so the data stays clean after go-live."],
+        ["5", "Data quality rules", "Required fields and duplicate checks to keep the data clean after go-live."],
         ["6", "Training", "Role-based sessions showing users what is new and how the AI helps them."],
     ], [700, 2900, 6180]),
  ]},
