@@ -1,6 +1,6 @@
 """Render the AI-first Implementation draft in the hlbhamt.com SugarAI page style."""
 import html, json, sys
-sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
+sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(sys.argv[0])))
 import impl, proven_all
 proven_all.apply_to(impl.IMPLEMENTATION, "implementation")
 
