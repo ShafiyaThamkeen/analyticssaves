@@ -92,7 +92,7 @@ MIGRATION = {
     ("sub", "Three points (heading / copy):"),
     ("items", [
         ("Automatic data-model mapping", "Tools evaluate your Salesforce or HubSpot data model and create a matching SugarAI instance."),
-        ("Real-time sync", "Data syncs automatically while both systems run in parallel, so your teams stay productive."),
+        ("Real-time sync", "Data syncs automatically while both systems run in parallel, so teams stay productive."),
         ("Hands-on guidance", "Training and support from assessment to go-live."),
     ]),
  ]},
