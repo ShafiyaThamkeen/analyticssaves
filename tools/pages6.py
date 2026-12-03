@@ -182,7 +182,7 @@ SUPPORT = number({
      "After launch, new people, products and processes arrive, and SugarAI keeps releasing improvements. Managed services keep your CRM aligned with how you work, so adoption and data quality keep improving.",
      [stats3([["1", "Named contact for your CRM", "One person who knows your setup handles every request."],
               ["100%", "Of SugarAI releases reviewed", "New features are checked against your setup before your users see them."],
-              ["7", "UAE offices", "Enterprise CRM support in Dubai and across the UAE from HLB HAMT."]])]),
+              ["25+", "Years serving UAE businesses", "HLB HAMT has supported companies across the UAE since 1999."]])]),
  sec("What's included", "Scope", "What our CRM managed services cover",
      "One team handles day-to-day support and continuous improvement.",
      [("sub", "Six cards (heading / copy):"), numbered([
