@@ -34,8 +34,8 @@ PROVEN = {
     ["96%", "Customer satisfaction", "SugarAI's satisfaction rating across its customers."],
  ]),
  "support": ("A platform built to be supported", "Technical foundations your support plan runs on.", [
-    ["ISO 27001", "Certified information security", "SugarAI is certified to the international standard for managing information security."],
-    ["SOC 2", "Type II audited controls", "Independent audits cover how SugarAI protects and runs customer systems."],
+    ["1M+", "SugarAI users worldwide", "A mature platform with well-known support patterns and fixes."],
+    ["100+", "Technology specialists", "HLB HAMT specialists across CRM, ERP, data and integration."],
     ["180+", "Ready-built ERP connectors", "Standard connections that are simpler to monitor and keep in sync."],
     ["10,000+", "SugarClub community members", "A wide community of users and experts behind every SugarAI system."],
  ]),
