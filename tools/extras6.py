@@ -86,12 +86,14 @@ EXTRA = {
         ["Recorded sessions", "Recordings of live sessions where agreed."],
         ["Learning links", "Curated Sugar University and SugarClub resources."],
     ], [2800, 6980])),
- "customization": ("Examples from our projects", "Examples", "Customization examples from our projects", "Real SugarCRM customizations HLB HAMT has delivered.",
-    ("table", ["Project", "What we built", "What changed"], [
-        ["Remote tech support provider", "Partner, customer, opportunity and survey modules with automatic call routing.", "Calls reach the right agent automatically."],
-        ["Financial services firm", "Loan request management, workflow automation and custom reporting.", "Loan requests tracked end to end without paper forms."],
-        ["MRO distributor", "A central customer database, sales workflows and customer segmentation.", "One shared customer view for every seller."],
-    ], [2600, 4880, 2300])),
+ "customization": ("Tools we build with", "Tools", "The SugarAI tools behind every customization", "Native tools keep your system upgrade-compatible.",
+    ("table", ["Tool", "What we use it for"], [
+        ["Studio", "Fields, layouts, relationships and screen design."],
+        ["Module Builder", "Custom modules for business-specific records."],
+        ["SugarAI Automate", "Approvals, notifications, task assignments and escalations."],
+        ["REST APIs", "Connections to ERP, websites, email and customer portals."],
+        ["Roles and permissions", "Role-based access that supports governance and data security."],
+    ], [2800, 6980])),
  "integration": ("Three ways to connect CRM and ERP", "CRM and ERP", "Three ways to connect CRM and ERP", "Businesses usually choose between three approaches.",
     ("table", ["Approach", "What it means", "Watch out for"], [
         ["Separate CRM, custom integration", "Choose each system freely and connect them.", "Integration effort and ongoing maintenance."],

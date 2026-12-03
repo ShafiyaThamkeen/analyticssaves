@@ -45,11 +45,11 @@ PROVEN = {
     ["450+", "HLB HAMT professionals", "Business and technology experts behind every training plan."],
     ["120+", "Countries using SugarAI", "Your teams learn a platform used by businesses worldwide."],
  ]),
- "customization": ("Customization built to last", "How every SugarAI change we make stays clean and maintainable.", [
-    ["5", "Controlled development steps", "From requirement note to live change and user guide."],
-    ["100%", "Of changes documented", "Every change is specified, tested and recorded."],
-    ["1", "Change log for your system", "What changed, when and why, kept in one place."],
-    ["4", "Clear ownership levels", "From no-code admin changes to HLB HAMT development."],
+ "customization": ("The value of a CRM built around your business", "Outcomes organisations often achieve when CRM is customized to how they work.", [
+    ["40%+", "Faster process execution", "Through automated workflows and approvals."],
+    ["30%+", "Higher user adoption", "By giving each role an intuitive, focused experience."],
+    ["25%+", "Improved data accuracy", "Through custom fields, validations and business rules."],
+    ["50%+", "Fewer manual tasks", "Via automation, integrations and streamlined processes."],
  ]),
  "integration": ("Results from connected CRM and ERP", "What SugarAI customers achieved once ERP data reached their sellers.", [
     ["$100K", "Recovered from one account", "A building supplies distributor, after ERP integration flagged a dormant customer."],

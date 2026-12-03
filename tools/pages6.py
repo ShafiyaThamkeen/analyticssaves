@@ -398,6 +398,7 @@ CUSTOM = number({
     ("Can you customize an existing SugarCRM system?", "Yes. We start by reviewing what's already there, then build on it or simplify it."),
     ("Can our admins make changes later?", "Yes. Most configuration uses no-code tools, and we train your admins to use them."),
     ("Are there ready-made add-ons?", "Yes. The Sugar Marketplace has hundreds of add-ons, and we check them before building anything new."),
+    ("Can custom workflows automate approvals and notifications?", "Yes. SugarAI Automate handles approvals, notifications, task assignments and escalations, usually without custom code."),
     ("Do you provide CRM development in the UAE?", "Yes. Our SugarAI developers are based in Dubai and work with clients across the UAE."),
  ]),
 ]})
