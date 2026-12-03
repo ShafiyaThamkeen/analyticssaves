@@ -33,11 +33,11 @@ PROVEN = {
     ["20%+", "Yearly growth on target product lines", "A truck dealer, after focusing sellers with Sugar Predict."],
     ["96%", "Customer satisfaction", "SugarAI's satisfaction rating across its customers."],
  ]),
- "support": ("Results from well-run SugarAI systems", "What SugarAI customers achieved with streamlined service and support processes.", [
-    ["40%", "More cases handled", "An office supplies wholesaler, after streamlining its processes in Sugar."],
-    ["25%", "Faster technical support responses", "An electrical technology manufacturer, after centralising requests across more than 70 countries."],
-    ["93%", "Customer satisfaction", "A security services company, after integrating Sugar with its ERP for one customer view."],
-    ["74%", "More efficient reporting", "A safety equipment distributor, after moving its sales reporting into Sugar."],
+ "support": ("A platform built to be supported", "Technical foundations your support plan runs on.", [
+    ["ISO 27001", "Certified information security", "SugarAI is certified to the international standard for managing information security."],
+    ["SOC 2", "Type II audited controls", "Independent audits cover how SugarAI protects and runs customer systems."],
+    ["180+", "Ready-built ERP connectors", "Standard connections that are simpler to monitor and keep in sync."],
+    ["10,000+", "SugarClub community members", "A wide community of users and experts behind every SugarAI system."],
  ]),
  "training": ("Results from strong adoption", "Adoption SugarAI customers reached with the right training and rollout.", [
     ["30% → 95%", "CRM adoption", "An electrical materials manufacturer, after a focused push on adoption with Sugar."],
