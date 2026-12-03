@@ -247,8 +247,8 @@ TRAINING = number({
 "file": "SugarAI CRM - Training & User Adoption.docx", "folder": "SugarAI Training", "slug": "training",
 "doc_title": "SugarAI CRM - Training & User Adoption Sub-page",
 "meta": {
-  "title": "CRM Training in UAE | SugarAI Training & User Adoption | HLB HAMT",
-  "description": "CRM training in the UAE for SugarAI. HLB HAMT's SugarAI training covers sellers, managers and admins, including how to work with AI, so your team adopts the CRM.",
+  "title": "CRM Training in UAE | SugarAI Training | HLB HAMT",
+  "description": "CRM training in the UAE for SugarAI. HLB HAMT trains sellers, managers and admins, including how to work with AI, so every team adopts the CRM.",
   "url": "/sugarai/training", "primary": "crm training in uae",
   "secondary": "sugarai training, SugarCRM training, CRM user adoption, CRM admin training"},
 "sections": [
@@ -258,12 +258,12 @@ TRAINING = number({
       "Training that sticks", "Role-based, hands-on and built around your own data.",
       [["Role-based", "Sellers, managers and admins learn what they need."],
        ["AI in daily work", "Smart Prompts and Sugar Cube practised on real scenarios."],
-       ["Adoption tracked", "We measure who uses SugarAI and help those who don't."]]),
+       ["Adoption tracked", "We measure usage and support every team."]]),
  sec("Why SugarAI", "Why training matters", "Adoption decides what your CRM is worth",
-     "If only half your team uses the CRM, you only see half your business. Good SugarAI training turns a system people must use into one they want to use.",
-     [stats3([["48%", "Adoption we help you raise", "Sales reps who use their CRM consistently today."],
-              ["1M+", "SugarAI users", "Across more than 4,000 companies in 120+ countries."],
-              ["10,000+", "SugarClub community members", "A wider community for tips and best practice after training."]])]),
+     "When every team uses the CRM, you see the whole business. Good SugarAI training turns a system people must use into one they want to use.",
+     [stats3([["4", "Roles trained separately", "Sellers, managers, admins, and marketing and service teams."],
+              ["6", "Ways to learn", "Live sessions, workshops, self-paced courses, guides, videos and champions."],
+              ["3", "Places to train", "On site, at our offices or online, for groups or individuals."]])]),
  sec("Training by role", "Training by role", "SugarAI training for every role",
      "Each group learns the parts of SugarAI that matter to their work.",
      [("sub", "Four cards (tag / heading / copy):"), tagged([

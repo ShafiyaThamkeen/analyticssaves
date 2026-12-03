@@ -39,11 +39,11 @@ PROVEN = {
     ["180+", "Ready-built ERP connectors", "Standard connections that are simpler to monitor and keep in sync."],
     ["10,000+", "SugarClub community members", "A wide community of users and experts behind every SugarAI system."],
  ]),
- "training": ("Results from strong adoption", "Adoption SugarAI customers reached with the right training and rollout.", [
-    ["30% → 95%", "CRM adoption", "An electrical materials manufacturer, after a focused push on adoption with Sugar."],
-    ["100%", "User adoption across 65 reps", "A washroom products manufacturer, which trained power users as peer coaches for independent reps."],
-    ["100%", "CRM user adoption", "A car leasing company, after rolling SugarAI out to its whole team."],
-    ["90%", "CRM adoption", "A title insurance company, after automating sales and marketing in Sugar."],
+ "training": ("A training programme built for adoption", "How HLB HAMT gets every role confident on SugarAI.", [
+    ["Up to 8", "Guided onboarding sessions", "For smaller teams in their first month, with an onboarding advisor."],
+    ["24 hours", "To your welcome pack", "Guides and first steps arrive as soon as onboarding starts."],
+    ["450+", "HLB HAMT professionals", "Business and technology experts behind every training plan."],
+    ["120+", "Countries using SugarAI", "Your teams learn a platform used by businesses worldwide."],
  ]),
  "customization": ("Results from tailored SugarAI systems", "What customized modules and workflows delivered.", [
     ["70%", "Shorter call wait times", "A remote tech support provider, after HLB HAMT built custom partner and customer modules."],

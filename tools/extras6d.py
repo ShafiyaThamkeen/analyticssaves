@@ -11,7 +11,7 @@ BEN_ADD = {
    "Less risk": " Everything is documented and shared.",
  },
  "training": {
-   "Faster adoption": " Teams see value in the first week.",
+   "Faster adoption": " Teams see value early.",
    "Better data": " Complete records make reports and AI more reliable.",
    "More value from AI": " Recommendations turn into calls, quotes and orders.",
    "Confident managers": " Pipeline reviews focus on actions, not data checks.",
