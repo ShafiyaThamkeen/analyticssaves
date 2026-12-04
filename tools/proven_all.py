@@ -57,11 +57,11 @@ PROVEN = {
     ["100%", "Failed records flagged", "Errors are logged and retried, not lost."],
     ["0", "Re-keying", "Data entered once flows where it's needed."],
  ]),
- "health-check": ("Results from fixing what holds a CRM back", "What SugarAI customers gained by acting on gaps they hadn't seen.", [
-    ["58%", "Sales uplift", "An office products supplier, which credits Sugar Predict, among other factors, for finding overlooked opportunities."],
-    ["£150K", "From a single campaign", "A truck dealership, after Sugar Predict showed which customers were missing consumables."],
-    ["22%", "Database growth", "An online used car retailer, after automating how customer data is captured."],
-    ["10%", "More productivity and time saved", "A full-service truck dealership, after giving reps clearer priorities."],
+ "health-check": ("What every CRM audit includes", "A structured, evidence-based review with a clear plan at the end.", [
+    ["6", "Areas reviewed", "Configuration, data, adoption, processes, integrations and security."],
+    ["5-part", "Audit report", "Summary, scorecard, findings, AI readiness and roadmap."],
+    ["4", "AI readiness checks", "Data, ERP signals, edition fit and adoption."],
+    ["3", "User groups heard", "Sellers, managers and admins, in short interviews."],
  ]),
 }
 

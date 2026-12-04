@@ -495,8 +495,8 @@ HEALTH = number({
 "file": "SugarAI CRM - Health Check & Audit.docx", "folder": "SugarAI Health Check", "slug": "health-check",
 "doc_title": "SugarAI CRM - Health Check & Audit Sub-page",
 "meta": {
-  "title": "CRM Audit Services & CRM Assessment in UAE | SugarAI | HLB HAMT",
-  "description": "CRM audit services and CRM assessment in the UAE. HLB HAMT reviews your SugarAI or SugarCRM system, data and adoption, with a prioritised plan. Includes CRM implementation assessment.",
+  "title": "CRM Audit & Assessment in UAE | SugarAI | HLB HAMT",
+  "description": "CRM audit services and CRM assessment in the UAE. HLB HAMT reviews your SugarAI or SugarCRM system, data and adoption, with a prioritised plan.",
   "url": "/sugarai/health-check", "primary": "crm audit services, crm assessment",
   "secondary": "crm audit in uae, CRM Implementation Assessment, SugarAI CRM Assessment, SugarCRM health check"},
 "sections": [
@@ -509,8 +509,8 @@ HEALTH = number({
        ["A clear plan", "Recommendations ranked by impact and effort."]]),
  sec("Why SugarAI", "Why audit your CRM", "A CRM audit turns doubts into a plan",
      "Most CRMs drift over time. A structured review shows where data, processes and adoption have slipped, and what will make the biggest difference.",
-     [stats3([["76%", "Data quality we help you restore", "CRM users who see gaps in their CRM data."],
-              ["48%", "Adoption we help you raise", "Sales reps who use their CRM consistently today."],
+     [stats3([["2", "Ways to review", "A CRM audit for live systems, or an assessment before rollout."],
+              ["1", "Ranked roadmap", "Quick wins separated from bigger projects."],
               ["Since 1999", "Audit and advisory experience", "HLB HAMT has audited and advised businesses in the region for over 25 years."]])]),
  sec("Our CRM reviews", "Choose your review", "Two ways to review your CRM",
      "Pick the review that matches where you are.",
