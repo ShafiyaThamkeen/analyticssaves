@@ -65,7 +65,7 @@ PROVEN = {
  ]),
  "health-check": ("What every CRM audit includes", "A structured, evidence-based review with a clear plan at the end.", [
     ["100%", "Findings backed by evidence", "Each finding links to your system, data or users."],
-    ["0", "Changes to your live system", "Read-only access is usually enough."],
+    ["0", "Changes to your live system", "Read-only access is usually all we need."],
     ["2", "Ranking factors", "Every action ranked by impact and effort."],
     ["1", "Scorecard", "Configuration, data, adoption, integrations and security rated."],
  ]),
