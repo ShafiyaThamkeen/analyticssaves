@@ -30,7 +30,7 @@ def sections():
         ("table", ["Figure", "Label", "Description"], [
             ["1,000+", "Leads to start AI predictions", "All Sugar Predict needs to begin spotting buying signals."],
             ["500+", "Opportunities to learn from", "Enough history for forecasts your sellers can trust."],
-            ["3", "AI tools assessed", "Smart Prompts, Sugar Predict and Sugar Cube, checked against your data."]]], [1500, 3000, 5280])),
+            ["3", "AI tools assessed", "Smart Prompts, Sugar Predict and Sugar Cube, checked against your data."]], [1500, 3000, 5280])),
      sec("What we assess",
         F(("Eyebrow", "Scope"), ("H2", "What a CRM needs assessment covers")),
         ("sub", "Six cards (heading / copy):"),
