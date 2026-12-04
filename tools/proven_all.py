@@ -39,11 +39,11 @@ PROVEN = {
     ["180+", "Ready-built ERP connectors", "Standard connections that are simpler to monitor and keep in sync."],
     ["10,000+", "SugarClub community members", "A wide community of users and experts behind every SugarAI system."],
  ]),
- "training": ("A platform users rate highly, and a team to train them", "Independent ratings for SugarAI, and the experts behind your training.", [
-    ["9.3/10", "Customer experience score", "How verified SugarAI users rated their experience in 2026."],
-    ["Best", "Implementation rating", "Top marks for implementation from verified SugarAI customers in 2026."],
-    ["450+", "HLB HAMT professionals", "Business and technology experts behind every training plan."],
-    ["120+", "Countries using SugarAI", "Your teams learn a platform used by businesses worldwide."],
+ "training": ("Training on a connected platform", "SugarAI connects to the tools your teams already use, so training fits how they work.", [
+    ["0", "Custom code for ERP connection", "SugarAI connects CRM and ERP without custom code or third-party connectors."],
+    ["4", "Everyday tools connected", "Outlook, Gmail, Zoom and Teams, linked to each account."],
+    ["2", "Deployment options", "Cloud or on-premise, with training on your own setup."],
+    ["Open", "REST APIs", "Custom apps and portals connect, and admins learn how."],
  ]),
  "customization": ("The value of a CRM built around your business", "Outcomes organisations often achieve when CRM is customized to how they work.", [
     ["40%+", "Faster process execution", "Through automated workflows and approvals."],
