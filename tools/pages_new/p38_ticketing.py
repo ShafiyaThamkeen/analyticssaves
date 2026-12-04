@@ -90,6 +90,6 @@ N.register(N.page(
   ("Can field service jobs start from a ticket?", "Yes. When a ticket needs a site visit, skill-based scheduling in Sugar Serve assigns the right technician, and the visit is recorded on the same ticket and account."),
   ("Can different customers have different SLAs?", "Yes. Key accounts or customers with premium contracts can have faster response and resolution targets, and SugarAI applies the right clock automatically based on the account."),
   ("How quickly can we go live?", "A focused first phase covers email intake, queues, SLAs and the agent console. The portal, knowledge base and advanced automation can follow, so your team starts working tickets in SugarAI early."),
-  ("Can we add our own ticket fields?", "Yes. Ticket types, categories and custom fields can be added without code, so agents capture exactly what your team and your service reporting need, nothing more."),
+  ("Can we add our own ticket fields?", "Yes. New ticket types, categories and custom fields can all be added without any code, so agents capture exactly what your team and your service reporting need, nothing more."),
   ("Do you offer customer support ticketing software in the UAE?", "Yes. HLB HAMT implements and supports SugarAI ticketing across the UAE and the region."),
  ])))
