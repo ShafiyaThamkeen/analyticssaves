@@ -88,7 +88,7 @@ N.register(N.page(
   ("How long does custom CRM development take?", "It depends on scope. We release in phases, so your team starts using core features early while further modules follow."),
   ("How is custom development different from customization?", "Customization usually adjusts what is already there, such as fields, layouts and simple workflows. Custom development adds new capability, such as new modules, portals, complex logic or integrations. We often combine both, using configuration first and code only where it adds clear value."),
   ("Can you take over a CRM someone else customised?", "Yes. We review the existing customisations, document them, fix anything that blocks upgrades, and then continue development and support. A health check is a good first step for this."),
-  ("Who owns the custom code?", "You do. Custom modules and code built for your CRM are documented and handed over, so you are never locked in to one developer."),
-  ("Can the custom CRM work in Arabic and English?", "Yes. SugarAI supports multiple languages, so labels, layouts and templates can be set up for Arabic and English users on the same system, with each user choosing their preferred language."),
+  ("Who owns the custom code?", "You do. Custom modules and code built for your CRM are documented and handed over, so you are never locked in to one developer or supplier."),
+  ("Can the custom CRM work in Arabic and English?", "Yes. SugarAI supports multiple languages, so labels, layouts and templates can be set up for Arabic and English users on the same system, with each user choosing their own preferred display language."),
   ("Are you a CRM development company in Dubai?", "Yes. HLB HAMT develops and supports custom SugarAI CRMs for businesses in Dubai, across the UAE and the region."),
  ])))
