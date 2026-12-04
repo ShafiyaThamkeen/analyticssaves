@@ -75,4 +75,7 @@ def apply():
                 s["blocks"] = [("items", [(h, c + add.get(h, "")) for h, c in b[1]]) if b[0] == "items" else b for b in s["blocks"]]
     import integ_page
     integ_page.patch(pages)
+    import assess_page
+    if not any(p["slug"] == "assessment" for p in pages):
+        pages.append(assess_page.page())
     return pages

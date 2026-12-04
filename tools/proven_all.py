@@ -57,6 +57,12 @@ PROVEN = {
     ["100%", "Failed records flagged", "Errors are logged and retried, not lost."],
     ["0", "Re-keying", "Data entered once flows where it's needed."],
  ]),
+ "assessment": ("What every CRM assessment delivers", "A structured review with clear outputs, before any build begins.", [
+    ["5", "Deliverables in your pack", "From current-state summary to roadmap."],
+    ["4", "Teams heard", "Sales, service, marketing and finance."],
+    ["3", "Priority levels", "Must-have, should-have and could-have."],
+    ["2", "Deployment options compared", "Cloud or on-premise, against your needs."],
+ ]),
  "health-check": ("What every CRM audit includes", "A structured, evidence-based review with a clear plan at the end.", [
     ["6", "Areas reviewed", "Configuration, data, adoption, processes, integrations and security."],
     ["5-part", "Audit report", "Summary, scorecard, findings, AI readiness and roadmap."],
