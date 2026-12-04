@@ -509,9 +509,9 @@ HEALTH = number({
        ["A clear plan", "Recommendations ranked by impact and effort."]]),
  sec("Why SugarAI", "Why audit your CRM", "A CRM audit turns doubts into a plan",
      "Most CRMs drift over time. A structured review shows where data, processes and adoption have slipped, and what will make the biggest difference.",
-     [stats3([["2", "Ways to review", "A CRM audit for live systems, or an assessment before rollout."],
-              ["1", "Ranked roadmap", "Quick wins separated from bigger projects."],
-              ["Since 1999", "Audit and advisory experience", "HLB HAMT has audited and advised businesses in the region for over 25 years."]])]),
+     [stats3([["Elite", "SugarAI partner", "Your CRM reviewed by a top-tier SugarAI partner."],
+              ["Any", "Implementation partner", "We review SugarAI and SugarCRM systems, whoever implemented them."],
+              ["On site", "Or online", "Interviews and workshops wherever suits your teams."]])]),
  sec("Our CRM reviews", "Choose your review", "Two ways to review your CRM",
      "Pick the review that matches where you are.",
      [("sub", "Two cards (tag / heading / copy):"), tagged([

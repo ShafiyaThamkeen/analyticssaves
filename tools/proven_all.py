@@ -64,10 +64,10 @@ PROVEN = {
     ["2", "Deployment options compared", "Cloud or on-premise, against your needs."],
  ]),
  "health-check": ("What every CRM audit includes", "A structured, evidence-based review with a clear plan at the end.", [
-    ["6", "Areas reviewed", "Configuration, data, adoption, processes, integrations and security."],
-    ["5-part", "Audit report", "Summary, scorecard, findings, AI readiness and roadmap."],
-    ["4", "AI readiness checks", "Data, ERP signals, edition fit and adoption."],
-    ["3", "User groups heard", "Sellers, managers and admins, in short interviews."],
+    ["100%", "Findings backed by evidence", "Each finding links to your system, data or users."],
+    ["0", "Changes to your live system", "Read-only access is usually enough."],
+    ["2", "Ranking factors", "Every action ranked by impact and effort."],
+    ["1", "Scorecard", "Configuration, data, adoption, integrations and security rated."],
  ]),
 }
 
