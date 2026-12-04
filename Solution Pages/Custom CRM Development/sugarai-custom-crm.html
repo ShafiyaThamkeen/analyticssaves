@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SugarAI Custom CRM Development</title>
+<style>[hidden]{display:none!important}img{max-width:100%}</style>
+</head>
+<body style="margin:0">
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* VOICE work: preview of an hlbhamt.com SugarAI service page, AI-led
+   IDEA the HLB HAMT SugarAI page template, with SugarAI's 360 to 36 to 3.6 focus as the thread through the AI sections
+   PICTURE a focus radar on the teal band: 360 degrees of account dots narrowing to a 36 degree slice and one 3.6 degree action
+   COLOUR white, ink #111827, HLB teal #005a77, deep teal #003d51, charcoal #3b3b3b, HLB yellow #fbba00
+   TYPE Arial throughout, as the live site
+   LAYOUT laptop: copy left with graphics or cards right; phone: stacked in reading order */
+:root{color-scheme:light;--teal:#005a77;--deep:#003d51;--char:#3b3b3b;--y:#fbba00;--ink:#111827;--mute:#4b5563;--soft:#64748b;--line:#e2e8f0;--pale:#f4f8f9}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Arial,Helvetica,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+.band{padding-block:clamp(48px,6vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1040px;margin:0 auto}
+.y{color:var(--y)}
+.eb{font-size:13px;font-weight:700;color:var(--teal);margin:0 0 12px;text-transform:uppercase;letter-spacing:.03em}
+h2{font-size:clamp(26px,3vw,34px);line-height:1.2;font-weight:700}
+.sub{margin-top:16px;color:var(--mute);font-size:15px;max-width:58em}
+.dk{color:#fff}.dk .eb{color:var(--y)}.dk .sub{color:#dfe7ea}
+.draft{background:var(--y);color:#1a1a1a;font-size:14px;padding:8px max(5vw,16px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px max(5vw,16px);background:var(--deep);color:#fff}
+.logo{display:flex;align-items:center;gap:8px;font-weight:700;font-size:20px}
+.logo i{display:inline-grid;place-items:center;width:38px;height:38px;border:3px solid #fff;border-radius:50%;font-style:normal;font-size:12px}
+.menu{display:flex;gap:28px;font-size:14px}
+svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hero{background:linear-gradient(115deg,rgba(0,61,81,.97),rgba(0,90,119,.88)),repeating-linear-gradient(135deg,#0b6b8a 0 2px,transparent 2px 22px);color:#fff}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:48px;align-items:center}
+.pillt{display:inline-block;background:#fff;color:var(--ink);font-size:12px;font-weight:700;padding:6px 12px;border-radius:99px;text-transform:uppercase}
+h1{font-size:clamp(32px,3.6vw,44px);line-height:1.15;font-weight:700;margin-top:18px}
+.lead{margin-top:20px;color:#e8f0f3}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.b1,.b2,.yb{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:99px;font-size:14px;font-weight:700;text-decoration:none}
+.b1,.yb{background:var(--y);color:#1a1a1a}.b2{background:var(--deep);color:#fff}
+.yb{border-radius:6px;margin-top:22px}
+.side{background:#fff;color:var(--ink);border-radius:20px;padding:28px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.side h3{font-size:22px;line-height:1.25}
+.side>p{color:var(--mute);font-size:14px;margin-top:10px}
+.pt{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;margin-top:20px}
+.ic{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--y);color:var(--deep)}
+.pt b{display:block}.pt span{font-size:13px;color:var(--mute)}
+.anchors{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 22px;max-width:1120px;width:calc(100% - 2*max(5vw,16px));margin:16px auto;padding:16px 26px;border:1px solid var(--line);border-radius:16px;font-size:14px;font-weight:700}
+.anchors a{color:var(--teal);text-decoration:none}
+.char{background:var(--char)}
+.stats3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:40px}
+.stats3>div{padding:0 24px}.stats3>div:first-child{padding-left:0}.stats3>div+div{border-left:1px solid #5a5a5a}
+.stats3 b{display:block;font-size:46px;line-height:1}
+.stats3 strong{display:block;margin:10px 0 6px;font-size:17px}
+.stats3 span{color:#b9c0c4;font-size:14px}
+.teal{background:var(--teal)}
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;margin-top:36px}
+.fig{position:relative;min-height:400px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.stage{display:grid;grid-template-columns:82px minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid rgba(255,255,255,.22)}
+.stage:first-child{border-top:0}
+.stage .d{font-size:30px;font-weight:700;color:var(--y);line-height:1.1}
+.stage b{display:block;font-size:17px}
+.stage p{font-size:14px;color:#dfe9ed;margin-top:4px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+.fc{border:1px solid var(--line);border-radius:20px;padding:24px;background:#fff;display:flex;flex-direction:column;gap:10px}
+.fc .top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.fc .tag{font-size:13px;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.04em}
+.fc .ci{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:10px;background:var(--teal);color:#fff}
+.fc h3{font-size:19px;line-height:1.25}
+.fc p{font-size:14px;color:var(--mute)}
+.pale{background:var(--pale)}
+.sigs{margin-top:30px;display:grid;gap:12px}
+.sig{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr) minmax(0,1.1fr);gap:20px;align-items:center;background:#fff;border:1px solid var(--line);border-left:4px solid var(--y);border-radius:14px;padding:18px 22px}
+.sig b{font-size:16px}
+.sig .ex{font-size:14px;color:var(--mute)}
+.sig .act{display:flex;gap:10px;align-items:flex-start;font-size:14px;font-weight:700;color:var(--teal)}
+.sig .act svg{flex:none;margin-top:1px}
+.cubewrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px;align-items:center}
+.chat{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 30px rgba(15,23,42,.08);overflow:hidden}
+.chat .bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 18px;background:var(--deep);color:#fff;font-weight:700;font-size:14px}
+.chat .bar span{display:flex;align-items:center;gap:8px}
+.chat .bar em{font-style:normal;font-size:11px;background:var(--y);color:#1a1a1a;padding:3px 8px;border-radius:99px}
+.msgs{display:grid;gap:12px;padding:18px}
+.q{justify-self:end;max-width:85%;background:var(--teal);color:#fff;border-radius:14px 14px 4px 14px;padding:10px 14px;font-size:14px}
+.a{justify-self:start;max-width:92%;display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;font-size:14px;color:var(--ink)}
+.a .av{display:grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--y);color:var(--deep)}
+.a .av svg{width:18px;height:18px}
+.a p{background:var(--pale);border-radius:14px 14px 14px 4px;padding:10px 14px}
+.ctabox{border-radius:20px;padding:clamp(28px,4vw,48px);text-align:center;color:#fff}
+.ctabox.t{background:var(--teal)}.ctabox.d{background:var(--char)}
+.ctabox .eb{color:var(--y)}
+.ctabox h2{font-size:clamp(22px,2.6vw,30px)}
+.ctabox p{margin:14px auto 0;max-width:40em;color:#e3edf1;font-size:15px}
+.day{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:40px;position:relative}
+.day::before{content:"";position:absolute;left:0;right:0;top:20px;height:3px;background:linear-gradient(90deg,var(--teal),var(--y))}
+.dt{position:relative;padding-top:56px}
+.dt .tm{position:absolute;top:0;left:0;background:#fff;border:2px solid var(--teal);color:var(--teal);font-weight:700;font-size:14px;border-radius:99px;padding:8px 12px;line-height:1}
+.dt b{display:block;font-size:16px;line-height:1.3}
+.dt p{font-size:14px;color:var(--mute);margin-top:6px}
+.trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:34px}
+.trust div{border-top:3px solid var(--y);padding-top:16px}
+.trust .ci{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,.1);color:var(--y);margin-bottom:12px}
+.trust b{display:block;font-size:17px}
+.trust p{font-size:14px;color:#d2d7da;margin-top:6px}
+.card{border:1px solid var(--line);border-radius:20px;padding:24px;background:#fff}
+.card h3{font-size:17px;line-height:1.3}
+.card p{margin-top:10px;font-size:14px;color:var(--mute)}
+.stat4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+.stat4 div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:24px 16px;text-align:center}
+.stat4 b{display:block;font-size:44px;color:var(--y);line-height:1}
+.stat4 span{display:block;margin-top:12px;font-size:14px}
+.stat4 small{display:block;margin-top:10px;font-size:12.5px;line-height:1.45;opacity:.85}
+
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:40px;position:relative}
+.steps::before{content:"";position:absolute;left:8%;right:8%;top:26px;height:3px;background:linear-gradient(90deg,var(--teal),#3b82c4 70%,var(--y))}
+.st{position:relative;text-align:center;background:none;border:0;font:inherit;font-size:13px;color:var(--soft);cursor:pointer;padding:0}
+.st .dot{display:grid;place-items:center;width:52px;height:52px;margin:0 auto;border-radius:14px;background:#fff;border:1px solid var(--line);color:var(--teal);box-shadow:0 4px 12px rgba(15,23,42,.06)}
+.st.on .dot{background:var(--teal);color:#fff}
+.st:focus-visible .dot{outline:3px solid var(--y)}
+.st b{display:block;margin-top:12px;color:var(--teal);font-size:14px}
+.stepd{display:grid;grid-template-columns:64px minmax(0,1fr);gap:20px;align-items:center;margin-top:30px;border:1px solid var(--line);border-top:3px solid var(--y);border-radius:16px;padding:24px 28px;box-shadow:0 6px 20px rgba(15,23,42,.06)}
+.stepd .big{display:grid;place-items:center;width:64px;height:64px;border-radius:14px;background:var(--pale);color:var(--teal)}
+.stepd small{font-size:12px;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.04em}
+.stepd h3{font-size:22px;margin:4px 0 6px}
+.stepd p{color:var(--mute);font-size:15px}
+.why4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:32px}
+.wc{border:1px solid var(--line);border-top:3px solid #c9a24a;border-radius:20px;padding:24px;background:var(--pale)}
+.wc .t{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:99px;padding:4px 10px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--teal)}
+.wc h3{margin-top:16px;font-size:19px;line-height:1.3}
+.wc p{margin-top:10px;font-size:14px;color:var(--mute)}
+details{background:#fff;border:1px solid var(--line);border-radius:6px;margin-top:10px}
+summary{cursor:pointer;list-style:none;padding:14px 16px;font-size:15px;font-weight:700;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";display:grid;place-items:center;flex:none;width:24px;height:24px;border-radius:50%;background:var(--pale);color:var(--teal)}
+details[open] summary::after{content:"−"}
+details p{padding:0 16px 16px;font-size:14px;color:var(--mute)}
+@media(max-width:900px){.hero .in,.how,.cubewrap{grid-template-columns:minmax(0,1fr)}.menu{display:none}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}.stat4,.trust{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:24px}.steps::before{display:none}.day{grid-template-columns:minmax(0,1fr);gap:0}.day::before{left:20px;right:auto;top:0;bottom:0;width:3px;height:auto;background:linear-gradient(180deg,var(--teal),var(--y))}.dt{padding:0 0 22px 86px;min-height:56px}.dt .tm{top:0}.sig{grid-template-columns:minmax(0,1fr);gap:8px}}
+@media(max-width:640px){.g3,.why4,.stats3{grid-template-columns:minmax(0,1fr)}.stats3{gap:24px}.stats3>div{padding:0}.stats3>div+div{border-left:0;border-top:1px solid #5a5a5a;padding-top:20px}.anchors{justify-content:flex-start}.fig{min-height:320px}.trust{grid-template-columns:minmax(0,1fr)}.stepd{grid-template-columns:minmax(0,1fr)}}
+
+.proc{background:linear-gradient(160deg,var(--deep),var(--teal))}
+.psteps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:40px;position:relative}
+.psteps::before{content:"";position:absolute;left:8%;right:8%;top:28px;height:3px;background:linear-gradient(90deg,rgba(255,255,255,.5),var(--y))}
+.ps{position:relative;text-align:center;background:none;border:0;font:inherit;font-size:13px;color:#cfe0e7;cursor:pointer;padding:0}
+.ps .dot{display:grid;place-items:center;width:56px;height:56px;margin:0 auto;border-radius:16px;background:var(--deep);border:2px solid rgba(255,255,255,.35);color:#fff}
+.ps.on .dot{background:var(--y);border-color:var(--y);color:var(--deep)}
+.ps:focus-visible .dot{outline:3px solid #fff}
+.ps b{display:block;margin-top:12px;color:var(--y);font-size:14px}
+.pcard{margin-top:30px;background:#fff;color:var(--ink);border-radius:20px;padding:clamp(22px,3vw,34px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.pcard small{font-size:12px;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.05em}
+.pcard h3{font-size:clamp(22px,2.4vw,28px);margin:6px 0 10px}
+.pcard .wh{color:var(--mute);font-size:15px}
+.pcard aside{display:grid;gap:14px;align-content:start}
+.pcard aside div{background:var(--pale);border-radius:14px;padding:14px 16px;font-size:14px}
+.pcard aside b{display:block;font-size:12px;color:var(--teal);text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px}
+.pcard aside .dl{background:#fff7dc;border:1px solid #f3d27a}
+.pnav{display:flex;gap:10px;margin-top:16px}
+.pnav button{min-height:40px;padding:0 16px;border-radius:99px;border:1px solid rgba(255,255,255,.5);background:none;color:#fff;font:700 14px Arial;cursor:pointer}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+.opt{border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px;background:#fff}
+.opt.mid{border:2px solid var(--teal);box-shadow:0 10px 30px rgba(0,90,119,.12)}
+.opt .tl{align-self:flex-start;background:var(--y);color:#1a1a1a;font-weight:700;font-size:14px;border-radius:99px;padding:6px 14px}
+.opt h3{font-size:20px}
+.opt .bf{font-size:14px;color:var(--mute)}
+.opt .cv{font-size:14px;border-top:1px solid var(--line);padding-top:12px;margin-top:auto}
+.opt .cv b{display:block;font-size:12px;color:var(--teal);text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px}
+.scope{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.scope .card{padding:20px}
+.scope .n{display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--teal);color:#fff;font-weight:700;font-size:14px;margin-bottom:12px}
+.aiw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;margin-top:30px}
+.aip{display:grid;gap:14px}
+.aip div{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;border-bottom:1px solid rgba(255,255,255,.2);padding-bottom:14px}
+.aip .ci{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--y);color:var(--deep)}
+.aip b{display:block}.aip p{font-size:14px;color:#dfe9ed;margin-top:2px}
+.pit{margin-top:30px;display:grid;gap:12px}
+.pr{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1.2fr);gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.pr .x{display:flex;gap:10px;align-items:center;font-weight:700;color:#9b2c2c}
+.pr .x i,.pr .ok i{display:grid;place-items:center;flex:none;width:26px;height:26px;border-radius:50%;font-style:normal;font-size:14px}
+.pr .x i{background:#fde8e8;color:#c53030}
+.pr .ar{color:var(--soft)}
+.pr .ok{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--ink)}
+.pr .ok i{background:#e3f4ea;color:#2f855a}
+@media(max-width:900px){.psteps{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:22px}.psteps::before{display:none}.pcard,.aiw{grid-template-columns:minmax(0,1fr)}.opts{grid-template-columns:minmax(0,1fr)}.scope{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.scope{grid-template-columns:minmax(0,1fr)}.pr{grid-template-columns:minmax(0,1fr)}.pr .ar{display:none}}
+
+.mtabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:34px}
+.mt{display:flex;align-items:center;gap:12px;text-align:left;min-height:64px;padding:12px 18px;border-radius:14px;border:2px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06);color:#fff;font:700 16px Arial;cursor:pointer}
+.mt span{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:9px;background:rgba(255,255,255,.15);font-size:13px}
+.mt.on{background:#fff;color:var(--deep);border-color:#fff}.mt.on span{background:var(--y);color:var(--deep)}
+.mt:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.mp{margin-top:18px;background:#fff;color:var(--ink);border-radius:20px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:36px;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.mp[hidden]{display:none}
+.mi h3{font-size:clamp(22px,2.4vw,28px);line-height:1.25}
+.mb{margin-top:16px;font-size:15px;color:var(--mute)}
+.mb b{display:block;font-size:12px;color:var(--teal);text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px}
+.mtm{display:inline-block;margin-top:18px;background:#fff7dc;border:1px solid #f3d27a;border-radius:99px;padding:8px 14px;font-size:14px;font-weight:700}
+.msteps{list-style:none;margin:0;padding:0;position:relative}
+.msteps::before{content:"";position:absolute;left:17px;top:18px;bottom:18px;width:2px;background:linear-gradient(180deg,var(--teal),var(--y))}
+.msteps li{position:relative;display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;padding:0 0 16px}
+.msteps li:last-child{padding-bottom:0}
+.sn{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--teal);color:#fff;font-weight:700;font-size:14px;position:relative}
+.msteps b{display:block;font-size:16px;margin-top:6px}
+.msteps p{font-size:14px;color:var(--mute);margin-top:2px}
+@media(max-width:900px){.mp{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.mtabs{grid-template-columns:minmax(0,1fr)}}
+
+.deg{background:radial-gradient(circle at 30% 40%,#0b6f92 0,var(--deep) 60%)}
+.degw{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center;margin-top:30px}
+.deg .fig{min-height:480px}
+.stg{display:grid;gap:14px}
+.sg{display:grid;grid-template-columns:112px minmax(0,1fr);gap:18px;align-items:start;text-align:left;background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.2);border-radius:18px;padding:18px 20px;color:#fff;font:inherit;cursor:pointer}
+.sg.on{background:#fff;color:var(--ink);border-color:var(--y)}
+.sg:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.dg{font-size:46px;font-weight:700;line-height:1;color:var(--y)}
+.sg.on .dg{color:var(--teal)}
+.tx{display:grid;gap:2px}
+.lb{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#9fd0e1;margin-top:6px}
+.lb:first-child{margin-top:0}
+.sg.on .lb{color:var(--teal)}
+.mn{font-size:15px}
+.wi{font-size:14px;color:#dfe9ed}
+.sg.on .wi{color:var(--mute)}
+@media(max-width:900px){.degw{grid-template-columns:minmax(0,1fr)}.deg .fig{min-height:360px}}
+@media(max-width:480px){.sg{grid-template-columns:minmax(0,1fr);gap:8px}.dg{font-size:38px}}
+
+.advg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.av2{border:1px solid var(--line);border-radius:18px;padding:22px;background:linear-gradient(180deg,#fff,var(--pale))}
+.av2 .ci{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--y);color:var(--deep);margin-bottom:14px}
+.av2 h3{font-size:17px;line-height:1.3}
+.av2 p{margin-top:8px;font-size:14px;color:var(--mute)}
+.rh{font-size:17px;margin:28px 0 12px}
+.lk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.lc{position:relative;display:grid;gap:6px;padding:18px 44px 18px 18px;border-radius:14px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.lc b{font-size:15px;color:var(--teal)}
+.lc span{font-size:13px;color:var(--mute)}
+.lc i{position:absolute;right:14px;top:18px;color:var(--teal)}
+.lc:hover{border-color:var(--teal);box-shadow:0 6px 18px rgba(0,90,119,.1)}
+.scope{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+@media(max-width:900px){.advg{grid-template-columns:repeat(2,minmax(0,1fr))}.lk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.advg,.lk{grid-template-columns:minmax(0,1fr)}.scope{grid-template-columns:minmax(0,1fr)!important}}
+
+.stat4 small{display:block;margin-top:10px;font-size:12.5px;line-height:1.45;opacity:.85}
+
+.cmp{margin-top:30px;border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.25)}
+.cmp .row{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1fr);align-items:center}
+.cmp .row+.row{border-top:1px solid rgba(255,255,255,.18)}
+.cmp .hd{background:rgba(0,0,0,.18);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.cmp .hd div{padding:12px 20px}
+.cmp .old{padding:16px 20px;color:#c9dbe2}
+.cmp .new{padding:16px 20px;background:rgba(255,255,255,.95);color:var(--ink);font-weight:700;height:100%;display:flex;align-items:center}
+.cmp .hd .new{background:var(--y);color:var(--deep)}
+.cmp .ar{display:grid;place-items:center;color:var(--y)}
+.sysg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:30px}
+.sy{border:1px solid var(--line);border-radius:16px;padding:20px;background:#fff}
+.sy .ci{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--teal);color:#fff;margin-bottom:12px}
+.sy h3{font-size:16px;line-height:1.3}
+.sy p{margin-top:8px;font-size:13px;color:var(--mute)}
+.mflow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:36px;counter-reset:s}
+.mstep{background:#fff;color:var(--ink);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px;position:relative}
+.mstep:not(:last-child)::after{content:"";position:absolute;right:-12px;top:34px;width:12px;height:3px;background:var(--y)}
+.mstep .nm{display:flex;align-items:center;gap:10px}
+.mstep .nm span{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:9px;background:var(--y);color:var(--deep);font-weight:700;font-size:13px}
+.mstep h3{font-size:15px;line-height:1.25}
+.mstep p{font-size:13px;color:var(--mute)}
+.mstep .rl{border-top:1px solid var(--line);padding-top:8px;font-size:12.5px}
+.mstep .rl b{display:block;font-size:11px;color:var(--teal);text-transform:uppercase;letter-spacing:.05em}
+.mstep .dl{margin-top:auto;background:#fff7dc;border:1px solid #f3d27a;border-radius:10px;padding:8px 10px;font-size:12.5px;font-weight:700}
+.tgw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:30px}
+.tgc{border-radius:20px;padding:24px}
+.tgc.k{background:#e8f5ee;border:1px solid #bfe3cf}.tgc.l{background:#fdf0f0;border:1px solid #f2c9c9}
+.tgc h3{font-size:18px;margin-bottom:12px}
+.tgc ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tgc li{display:flex;gap:10px;align-items:center;font-size:15px}
+.tgc li i{display:grid;place-items:center;flex:none;width:24px;height:24px;border-radius:50%;font-style:normal;font-size:13px;font-weight:700}
+.tgc.k li i{background:#2f855a;color:#fff}.tgc.l li i{background:#c53030;color:#fff}
+.aip2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:30px}
+.aip2 div{border-top:3px solid var(--y);padding-top:14px}
+.aip2 .ci{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--y);color:var(--deep);margin-bottom:10px}
+.aip2 b{display:block;font-size:16px}.aip2 p{font-size:14px;color:#dfe9ed;margin-top:6px}
+@media(max-width:1000px){.mflow{grid-template-columns:repeat(3,minmax(0,1fr))}.mstep::after{display:none}.sysg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.aip2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.mflow,.tgw,.aip2,.sysg{grid-template-columns:minmax(0,1fr)}.cmp .row{grid-template-columns:minmax(0,1fr)}.cmp .ar{display:none}.cmp .hd .old{display:none}.cmp .hd .new{display:none}.cmp .hd{display:none}.cmp .old{padding-bottom:4px;font-size:14px}.cmp .new{padding-top:8px}}
+
+.tblw{margin-top:28px;overflow-x:auto}
+.stat4 small{display:block;margin-top:10px;font-size:12.5px;line-height:1.45;opacity:.85}
+
+.mf5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:1000px){.mf5{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.mf5{grid-template-columns:minmax(0,1fr)}}
+.tbl{border-collapse:collapse;width:100%;font-size:15px;background:#fff;border-radius:14px;overflow:hidden}
+.tbl th{background:var(--teal);color:#fff;text-align:left;font-size:13px;padding:12px 16px}
+.tbl td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl td:first-child{font-weight:700;color:var(--ink)}
+.tbl tr:last-child td{border-bottom:0}
+.para{margin-top:16px;font-size:15px;color:var(--mute)}
+.dk .para{color:#dfe7ea}
+.qa2{display:grid;gap:12px;margin-top:28px}
+.qa2 div{display:grid;grid-template-columns:minmax(0,1fr) 34px minmax(0,1.2fr);gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.qa2 b{font-size:15px}.qa2 span{font-size:14px;color:var(--mute)}.qa2 i{color:var(--teal)}
+.tg3{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:30px}
+.tgcard{border-radius:18px;padding:24px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--y)}
+.tgcard .tg{display:inline-block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--teal);background:var(--pale);border-radius:99px;padding:4px 10px}
+.tgcard h3{font-size:19px;margin-top:12px;line-height:1.3}
+.tgcard p{font-size:14px;color:var(--mute);margin-top:8px}
+@media(max-width:640px){.qa2 div{grid-template-columns:minmax(0,1fr)}.qa2 i{display:none}.tbl{font-size:14px}.tbl thead{display:none}.tbl tr{display:grid;padding:10px 0;border-bottom:1px solid var(--line)}.tbl td{border:0;padding:4px 16px}.tbl td::before{content:attr(data-l);display:block;font-size:11px;font-weight:700;text-transform:uppercase;color:var(--teal)}}
+</style>
+<div class="draft"><b>Draft for review.</b> SugarAI CRM - Custom CRM Development page for hlbhamt.com. Not live.</div>
+<div class="nav"><div class="logo"><i>HLB</i>HAMT</div><div class="menu"><span>About</span><span>Services</span><span>Industries</span><span>Careers</span><span>Contact</span><span>Insights</span></div></div>
+<section class="band hero"><div class="in"><div><span class="pillt">Custom CRM Development</span><h1>Custom CRM development without <span class="y">starting from scratch</span></h1>
+<p class="lead">A custom CRM should fit your business exactly, but building one from nothing is slow, costly and hard to maintain. HLB HAMT builds your bespoke CRM on SugarAI: custom modules, fields, layouts, workflows, portals and integrations on a proven, secure platform with AI built in. You get the fit of a custom build and the reliability of a product that keeps improving.</p><div class="btns"><a class="b1" href="#end">Plan my custom CRM</a><a class="b2" href="#end">Talk to a CRM consultant</a></div></div>
+<div class="side"><h3>Your process, built into SugarAI</h3><p>Bespoke design on an AI-ready platform.</p><div class="pt"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></span><div><b>Custom modules</b><span>Your own records, such as projects, contracts or assets.</span></div></div><div class="pt"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></span><div><b>Tailored workflows</b><span>Your approvals and steps automated in SugarBPM.</span></div></div><div class="pt"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><div><b>Upgrade-safe build</b><span>Customisations that survive every SugarAI release.</span></div></div></div></div></section>
+<nav class="anchors" aria-label="On this page"><a href="#why-sugarai">Why it matters</a><a href="#what-we-build">What we build</a><a href="#build-approach">Build approach</a><a href="#custom-vs-from-scratch">Custom vs from scratch</a><a href="#benefits">Benefits</a><a href="#how-we-develop">How we develop</a><a href="#common-pitfalls">Common pitfalls</a><a href="#proven">Proven</a></nav>
+<section class="band char dk" id="why-sugarai"><div class="in"><p class="eb">Why build on SugarAI</p><h2>Custom fit, <span class="y">product reliability</span></h2><p class="sub">Building on SugarAI gives you a bespoke CRM without owning every line of code.</p><div class="stats3"><div><b>Low-code</b><strong>Studio and SugarBPM</strong><span>Many changes made without custom code.</span></div><div><b>Open APIs</b><strong>REST and SOAP</strong><span>Connect anything your business runs.</span></div><div><b>Upgrade-safe</b><strong>Customisation</strong><span>Built to Sugar&#x27;s Module Loader guidelines.</span></div></div></div></section>
+<section class="band " id="what-we-build"><div class="in"><p class="eb">Capabilities</p><h2>What we can build into your <span class="y">SugarAI CRM</span></h2><p class="sub">Every item below is built on SugarAI capabilities available today.</p><div class="g3"><div class=card><span class=n style='display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--teal);color:#fff;font-weight:700;font-size:14px;margin-bottom:12px'>1</span><h3>Custom modules</h3><p>New record types for your business, such as projects, contracts, assets, tenders or installations, linked to accounts.</p></div><div class=card><span class=n style='display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--teal);color:#fff;font-weight:700;font-size:14px;margin-bottom:12px'>2</span><h3>Fields, layouts and views</h3><p>Screens designed around how each team works, with the fields they need and nothing more.</p></div><div class=card><span class=n style='display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--teal);color:#fff;font-weight:700;font-size:14px;margin-bottom:12px'>3</span><h3>Workflows and approvals</h3><p>SugarBPM processes for approvals, routing, reminders and escalations.</p></div><div class=card><span class=n style='display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--teal);color:#fff;font-weight:700;font-size:14px;margin-bottom:12px'>4</span><h3>Customer and partner portals</h3><p>Self-service portals where customers or partners view records, raise requests and track progress.</p></div><div class=card><span class=n style='display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--teal);color:#fff;font-weight:700;font-size:14px;margin-bottom:12px'>5</span><h3>Integrations</h3><p>Connections to ERP, finance, telephony, e-commerce and in-house systems through APIs.</p></div><div class=card><span class=n style='display:grid;place-items:center;width:32px;height:32px;border-radius:8px;background:var(--teal);color:#fff;font-weight:700;font-size:14px;margin-bottom:12px'>6</span><h3>Dashboards and reports</h3><p>Role-based dashboards and reports for each team and leader.</p></div></div></div></section>
+<section class="band deg dk" id="build-approach"><div class="in"><p class="eb">How we build</p><h2>Configuration first, code where <span class="y">it counts</span></h2><p class="sub">We use the least complex method that meets the need, so your CRM stays easy to maintain.</p><div class="aip2"><div><span class=ci><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></span><b>Studio configuration</b><p>Fields, layouts, relationships and modules without code.</p></div><div><span class=ci><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></span><b>SugarBPM</b><p>Visual workflows and business rules.</p></div><div><span class=ci><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l6-6 4 4 6-7"/><path d="M15 8h5v5"/></svg></span><b>Module Loader packages</b><p>Code customisations packaged for safe deployment.</p></div><div><span class=ci><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></span><b>APIs</b><p>REST and SOAP APIs for integrations.</p></div><div><span class=ci><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><b>Sidecar UI</b><p>Custom views and components where the interface needs it.</p></div><div><span class=ci><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg></span><b>Version control</b><p>Every change tracked and deployed through test environments.</p></div></div></div></section>
+<section class="band pale" id="custom-vs-from-scratch"><div class="in"><p class="eb">Build or buy</p><h2>Custom CRM on SugarAI vs a CRM built <span class="y">from scratch</span></h2><p class="sub">Both give you a tailored CRM. Building on SugarAI removes much of the risk.</p><div class="qa2"><div><b>Security, mobile and AI already included</b><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span>Every basic feature must be built and secured</span></div><div><b>Regular platform releases add features</b><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span>New features cost new development</span></div><div><b>Faster first release</b><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span>Longer time before first use</span></div><div><b>Wide partner and developer community</b><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i><span>Depends on the original developers</span></div></div></div></section>
+<section class="band " id="benefits"><div class="in"><p class="eb">Benefits</p><h2>What changes for <span class="y">your business</span></h2><p class="sub">A custom CRM on SugarAI fits your business and keeps improving.</p><div class="advg"><div class=av2><span class=ci><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></span><h3>Exact fit</h3><p>Modules and workflows match how you work.</p></div><div class=av2><span class=ci><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></span><h3>Lower risk</h3><p>A proven platform under your custom build.</p></div><div class=av2><span class=ci><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l6-6 4 4 6-7"/><path d="M15 8h5v5"/></svg></span><h3>AI included</h3><p>Prompts, Sugar Cube and snapshots work on custom data.</p></div><div class=av2><span class=ci><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></span><h3>Easier upgrades</h3><p>Upgrade-safe changes keep you current.</p></div><div class=av2><span class=ci><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Connected systems</h3><p>APIs link the CRM to the rest of your business.</p></div><div class=av2><span class=ci><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg></span><h3>Local partner</h3><p>HLB HAMT builds and supports it in the region.</p></div></div></div></section>
+<section class="band"><div class="in ctabox t"><p class="eb">Get started</p><h2>Plan your custom CRM</h2><p>Tell us about your process and we&#x27;ll outline a custom build on SugarAI.</p><a class="yb" href="#end">Plan my custom CRM</a></div></section>
+<section class="band proc dk" id="how-we-develop"><div class="in"><p class="eb">Our approach</p><h2>How HLB HAMT delivers custom <span class="y">CRM development</span></h2><p class="sub">A structured, iterative process with your team involved at every stage.</p><div class="mflow mf5"><div class="mstep"><div class="nm"><span>01</span><h3>Discover</h3></div><p>We document processes, data and users, and agree scope.</p><p class="rl"><b>Your team</b>Process owners</p><p class="dl">Requirements</p></div><div class="mstep"><div class="nm"><span>02</span><h3>Design</h3></div><p>We design modules, screens and workflows, and review them with you.</p><p class="rl"><b>Your team</b>Key users</p><p class="dl">Signed-off design</p></div><div class="mstep"><div class="nm"><span>03</span><h3>Build</h3></div><p>We configure and develop in short iterations.</p><p class="rl"><b>Your team</b>Feedback</p><p class="dl">Working releases</p></div><div class="mstep"><div class="nm"><span>04</span><h3>Test</h3></div><p>We test functionally and with real users.</p><p class="rl"><b>Your team</b>UAT team</p><p class="dl">Signed-off release</p></div><div class="mstep"><div class="nm"><span>05</span><h3>Deploy and support</h3></div><p>We deploy, train and support, then plan the next release.</p><p class="rl"><b>Your team</b>All users</p><p class="dl">Live CRM</p></div></div></div></section>
+<section class="band pale" id="common-pitfalls"><div class="in"><p class="eb">Getting it right</p><h2>Custom CRM mistakes we help <span class="y">you avoid</span></h2><p class="sub">Good custom work stays simple and maintainable.</p><div class="pit"><div class=pr><span class=x><i>&#10005;</i>Customising what configuration can do</span><span class=ar><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class=ok><i>&#10003;</i>We use Studio and SugarBPM before writing code.</span></div><div class=pr><span class=x><i>&#10005;</i>Code that breaks on upgrade</span><span class=ar><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class=ok><i>&#10003;</i>We follow Module Loader guidelines and test on new releases.</span></div><div class=pr><span class=x><i>&#10005;</i>Building every wish at once</span><span class=ar><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class=ok><i>&#10003;</i>We release in phases, starting with what matters most.</span></div><div class=pr><span class=x><i>&#10005;</i>No documentation</span><span class=ar><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class=ok><i>&#10003;</i>We document every customisation and hand it over.</span></div></div></div></section>
+<section class="band teal dk" id="proven"><div class="in"><p class="eb">Proven</p><h2>Custom CRM <span class="y">in numbers</span></h2><p class="sub">What our development approach covers.</p><div class="stat4"><div><b>6 build areas</b><span>Covered</span><small>Modules, screens, workflows, portals, integrations, reports.</small></div><div><b>Studio first</b><span>Build method</span><small>Configuration before code.</small></div><div><b>Tested</b><span>On each release</span><small>Customisations checked against new versions.</small></div><div><b>Documented</b><span>Every change</span><small>Full handover to your team.</small></div></div></div></section>
+<section class="band " id="related-services"><div class="in"><p class="eb">Related</p><h2>Explore more <span class="y">SugarAI pages</span></h2><div class="lk" style="margin-top:28px"><a class=lc href=#end><b>Customization &amp; Development</b><span>Modules, fields and workflows built cleanly.</span><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class=lc href=#end><b>Integration Services</b><span>Connect SugarAI to ERP, email and more.</span><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class=lc href=#end><b>SugarAI Automate</b><span>Workflow and sales process automation.</span><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class=lc href=#end><b>CRM Consulting</b><span>Plan the right CRM, editions and roadmap.</span><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div></div></section>
+<section class="band" id="end"><div class="in ctabox d"><p class="eb">Get started</p><h2>Ready for a CRM built around your business?</h2><p>Talk to our CRM consultants about custom CRM development on SugarAI.</p><a class="yb" href="#end">Talk to a CRM consultant</a></div></section>
+<section class="band" id="faq"><div class="in"><p class="eb">Common questions</p><h2>Custom CRM development <span class="y">questions, answered</span></h2><details open><summary>What is custom CRM development?</summary><p>It means building a CRM around your exact processes, data and users, with your own modules, screens, workflows and integrations.</p></details><details><summary>Why build on SugarAI instead of from scratch?</summary><p>SugarAI already provides security, mobile, reporting, AI and regular updates, so your budget goes on what is unique to your business.</p></details><details><summary>What is a bespoke CRM?</summary><p>A CRM tailored to one business. On SugarAI, it is a configured and extended platform rather than a one-off code base.</p></details><details><summary>Can you build custom modules?</summary><p>Yes. We build modules such as projects, contracts, assets or tenders, linked to accounts and contacts.</p></details><details><summary>Will customisations survive upgrades?</summary><p>Yes. We follow Sugar&#x27;s Module Loader guidelines and test customisations on new releases.</p></details><details><summary>Can SugarAI be customised without code?</summary><p>Much of it can. Studio and SugarBPM handle fields, layouts, modules and workflows without code.</p></details><details><summary>Can you build customer or partner portals?</summary><p>Yes. We build portals for customers or partners to view records, raise requests and track progress.</p></details><details><summary>Can a custom CRM connect to our other systems?</summary><p>Yes. We use SugarAI&#x27;s REST and SOAP APIs to connect ERP, finance, telephony and in-house systems.</p></details><details><summary>Do AI features work on custom data?</summary><p>Yes. Sugar Cube and reports work on custom modules and fields, and we design data so AI features can use it.</p></details><details><summary>Can we deploy on premise?</summary><p>Yes. Custom builds run in SugarCloud or on-premise Sugar Enterprise.</p></details><details><summary>How do you manage changes?</summary><p>Every change is tracked, tested in a separate environment and deployed in planned releases.</p></details><details><summary>Who maintains the CRM after launch?</summary><p>HLB HAMT offers support and managed services, and trains your admins to handle day-to-day changes.</p></details><details><summary>How long does custom CRM development take?</summary><p>It depends on scope. We release in phases, so your team starts using core features early while further modules follow.</p></details><details><summary>How is custom development different from customization?</summary><p>Customization usually adjusts what is already there, such as fields, layouts and simple workflows. Custom development adds new capability, such as new modules, portals, complex logic or integrations. We often combine both, using configuration first and code only where it adds clear value.</p></details><details><summary>Can you take over a CRM someone else customised?</summary><p>Yes. We review the existing customisations, document them, fix anything that blocks upgrades, and then continue development and support. A health check is a good first step for this.</p></details><details><summary>Who owns the custom code?</summary><p>You do. Custom modules and code built for your CRM are documented and handed over, so you are never locked in to one developer.</p></details><details><summary>Can the custom CRM work in Arabic and English?</summary><p>Yes. SugarAI supports multiple languages, so labels, layouts and templates can be set up for Arabic and English users on the same system.</p></details><details><summary>Are you a CRM development company in Dubai?</summary><p>Yes. HLB HAMT develops and supports custom SugarAI CRMs for businesses in Dubai, across the UAE and the region.</p></details></div></section>
+</body>
+</html>
