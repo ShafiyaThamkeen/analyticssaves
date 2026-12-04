@@ -263,7 +263,7 @@ TRAINING = number({
      "When every team uses the CRM, you see the whole business. Good SugarAI training turns a system people must use into one they want to use.",
      [stats3([["4", "Roles trained separately", "Sellers, managers, admins, and marketing and service teams."],
               ["6", "Ways to learn", "Live sessions, workshops, self-paced courses, guides, videos and champions."],
-              ["No. 1", "Midmarket CRM in 2026", "Ranked first of 15 vendors on verified customer feedback."]])]),
+              ["5", "Items in your training pack", "Role guides, cheat sheets, an AI quick guide, recordings and learning links."]])]),
  sec("Training by role", "Training by role", "SugarAI training for every role",
      "Each group learns the parts of SugarAI that matter to their work.",
      [("sub", "Four cards (tag / heading / copy):"), tagged([
