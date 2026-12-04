@@ -78,4 +78,8 @@ def apply():
     import assess_page
     if not any(p["slug"] == "assessment" for p in pages):
         pages.append(assess_page.page())
+    import pages_new
+    for np_ in pages_new.load():
+        if not any(p["slug"] == np_["slug"] for p in pages):
+            pages.append(np_)
     return pages
