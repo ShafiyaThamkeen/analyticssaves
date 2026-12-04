@@ -39,9 +39,9 @@ PROVEN = {
     ["180+", "Ready-built ERP connectors", "Standard connections that are simpler to monitor and keep in sync."],
     ["10,000+", "SugarClub community members", "A wide community of users and experts behind every SugarAI system."],
  ]),
- "training": ("A training programme built for adoption", "How HLB HAMT gets every role confident on SugarAI.", [
-    ["Up to 8", "Guided onboarding sessions", "For smaller teams in their first month, with an onboarding advisor."],
-    ["24 hours", "To your welcome pack", "Guides and first steps arrive as soon as onboarding starts."],
+ "training": ("A platform users rate highly, and a team to train them", "Independent ratings for SugarAI, and the experts behind your training.", [
+    ["9.3/10", "Customer experience score", "How verified SugarAI users rated their experience in 2026."],
+    ["Best", "Implementation rating", "Top marks for implementation from verified SugarAI customers in 2026."],
     ["450+", "HLB HAMT professionals", "Business and technology experts behind every training plan."],
     ["120+", "Countries using SugarAI", "Your teams learn a platform used by businesses worldwide."],
  ]),
