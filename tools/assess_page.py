@@ -28,9 +28,9 @@ def sections():
         F(("Eyebrow", "Why assess first"), ("H2", "A CRM assessment turns plans into decisions"),
           ("Intro", "A CRM readiness assessment gives every team the same picture before the project begins. Requirements are clear, the scope is right-sized and the budget is tied to outcomes.")),
         ("table", ["Figure", "Label", "Description"], [
-            ["No. 1", "Midmarket CRM in 2026", "Ranked first of 15 vendors on verified customer feedback."],
-            ["9.3/10", "Customer experience score", "Rated by verified SugarAI users."],
-            ["6 years", "Named a CRM Leader in a row", "Recognised for the value its CRM technology delivers."]], [1500, 3000, 5280])),
+            ["1,000+", "Leads to start AI predictions", "All Sugar Predict needs to begin spotting buying signals."],
+            ["500+", "Opportunities to learn from", "Enough history for forecasts your sellers can trust."],
+            ["3", "AI tools assessed", "Smart Prompts, Sugar Predict and Sugar Cube, checked against your data."]]], [1500, 3000, 5280])),
      sec("What we assess",
         F(("Eyebrow", "Scope"), ("H2", "What a CRM needs assessment covers")),
         ("sub", "Six cards (heading / copy):"),
