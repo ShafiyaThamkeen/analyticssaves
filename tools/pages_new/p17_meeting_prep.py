@@ -7,7 +7,7 @@ N.register(N.page(
  "/sugarai/ai-meeting-preparation", "ai meeting preparation",
  "sales meeting preparation, customer snapshot, account snapshot crm, ai account briefing, sales call preparation tool",
  hero=("AI Meeting Preparation", "AI meeting preparation: walk into every customer meeting ready",
-  "SugarAI prepares sellers for customer meetings in one click. An AI account snapshot pulls together orders, open deals, service cases, recent emails and meetings, key contacts and news into a short briefing or slide deck. Sellers spend minutes, not hours, getting ready for every visit and review. HLB HAMT connects the data so every snapshot is complete.",
+  "SugarAI prepares sellers for customer meetings in one click. An AI account snapshot pulls together orders, open deals, service cases, recent emails and meetings, key contacts and news into a short briefing or slide deck. Sellers spend minutes, not hours, getting ready for every visit, call and account review. HLB HAMT connects the data so every snapshot is complete.",
   "Book a meeting prep demo", "Talk to a CRM consultant",
   "Your briefing, written by AI", "Everything that matters about the account, in one page.",
   [("What they buy", "Orders, products and spending trends at a glance."),
