@@ -60,7 +60,7 @@ PROVEN = {
  "assessment": ("SugarAI's AI, proven before you commit", "Why an assessment of your data matters, and what SugarAI's AI can deliver once it is ready.", [
     ["80%", "More accurate predictions", "Sugar Predict, compared with rule-based approaches."],
     ["70%+", "Accuracy before AI goes live", "Sugar Predict switches on only once it proves accurate on your data."],
-    ["6", "Years in a row as a Leader", "Recognised for the value its sales technology delivers."],
+    ["6", "Years in a row as a CRM Leader", "Named a Leader in an independent sales technology ranking, for usability, functionality and the value customers get."],
     ["4", "Industry awards in 2026", "Including Best CRM Software Innovation and CX Solution of the Year."],
  ]),
  "health-check": ("What every CRM audit includes", "A structured, evidence-based review with a clear plan at the end.", [
