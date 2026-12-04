@@ -57,11 +57,11 @@ PROVEN = {
     ["100%", "Failed records flagged", "Errors are logged and retried, not lost."],
     ["0", "Re-keying", "Data entered once flows where it's needed."],
  ]),
- "assessment": ("What every CRM assessment delivers", "A structured review with clear outputs, before any build begins.", [
-    ["5", "Deliverables in your pack", "From current-state summary to roadmap."],
-    ["4", "Teams heard", "Sales, service, marketing and finance."],
-    ["3", "Priority levels", "Must-have, should-have and could-have."],
-    ["2", "Deployment options compared", "Cloud or on-premise, against your needs."],
+ "assessment": ("SugarAI, independently recognised", "What independent reviewers and verified users say about SugarAI in 2026.", [
+    ["9.0/10", "Overall customer score", "From verified users, ranking first among midmarket CRMs."],
+    ["4", "Industry awards in 2026", "Including Best CRM Software Innovation and CX Solution of the Year."],
+    ["Top 10", "Best Sales CRM", "Named among the leading sales CRM solutions of 2026."],
+    ["Best", "Implementation rating", "Top marks for implementation from verified customers."],
  ]),
  "health-check": ("What every CRM audit includes", "A structured, evidence-based review with a clear plan at the end.", [
     ["100%", "Findings backed by evidence", "Each finding links to your system, data or users."],
