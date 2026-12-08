@@ -2,11 +2,11 @@ import newpages as N
 B = N.body
 N.register(N.page(
  "tech-saas", "../Industry Pages/Technology & SaaS", "SugarAI CRM - Technology & SaaS.docx", "SugarAI CRM - Technology & SaaS",
- "CRM for SaaS & Technology Companies | SugarAI",
- "SugarAI is a CRM for SaaS and technology companies: subscriptions, renewals, expansion, support and AI guidance in one platform. Set up by HLB HAMT.",
+ "CRM for SaaS Companies & Tech Firms | SugarAI",
+ "SugarAI is a CRM for SaaS companies and technology firms: subscriptions, renewals, expansion, support and AI guidance in one platform. Set up by HLB HAMT.",
  "/sugarai/technology-saas", "crm for saas companies",
  "crm for technology companies, saas crm uae, crm for software companies, b2b saas crm",
- hero=("Technology & SaaS", "A CRM for SaaS and technology companies that grow by renewal",
+ hero=("Technology & SaaS", "A CRM for SaaS companies and technology firms that grow by renewal",
   "SaaS and technology companies win once and earn for years, through renewals, upgrades and expansion. SugarAI brings sales, customer success and support onto one account record, with AI that flags renewal risk and expansion chances. Whether you sell software, IT services or hardware with subscriptions, HLB HAMT sets SugarAI up around your recurring revenue model.",
   "Book a SaaS CRM demo", "Talk to a CRM consultant",
   "Every renewal, every upsell, in view", "AI that watches account health across the subscription.",
@@ -33,7 +33,7 @@ N.register(N.page(
      ("Expansion prompts", "Point to accounts ready for more users, modules or services."),
      ("Lead and account scoring", "Rank trial and inbound leads by fit and engagement."),
      ("Sugar Cube", "Ask which renewals are due next quarter and see the list."),
-     ("Meeting prep", "Snapshots before QBRs and renewal calls."),
+     ("Meeting prep", "Snapshots before quarterly business reviews (QBRs) and renewal calls."),
      ("Sentiment analysis", "Tone of calls and emails flags unhappy customers.")]),
   B("qa", "Who uses it", "By team", "How each tech team uses SugarAI",
     "One platform, shared by every customer-facing team.",
@@ -92,5 +92,6 @@ N.register(N.page(
   ("How long does a SaaS CRM rollout take?", "A focused first phase covers pipeline, renewals and support. Usage data, AI health signals and marketing journeys follow in later phases, so teams get value early."),
   ("Does SugarAI work for hardware companies with service contracts?", "Yes. Hardware sales, warranties and service contracts can sit on the same account, with renewals and field service handled in SugarAI."),
   ("What results have technology and finance companies seen on SugarAI?", "A business software company generated  million in net new revenue selling with SugarAI. A financial services provider grew 60% year over year, and another reached 90% CRM adoption."),
-  ("Do you offer SaaS CRM in the UAE?", "Yes. HLB HAMT implements and supports SugarAI for technology and SaaS companies across the UAE and the region."),
+  ("Is SugarAI a CRM for software companies?", "Yes. SugarAI works as a CRM for software companies and a B2B SaaS CRM. HLB HAMT delivers it as a SaaS CRM in the UAE and GCC."),
+  ("Do you offer SaaS CRM in the UAE?", "Yes. HLB HAMT implements and supports SugarAI for technology and SaaS companies across the UAE and GCC."),
  ])))

@@ -21,7 +21,7 @@ N.register(N.page(
  sections=([
   B("cards", "What Sugar Serve does", "Capabilities", "What Sugar Serve gives your service team",
     "Every capability below is available in Sugar Serve today.",
-    [("Case management", "Log, assign, prioritise and close cases with full history, attachments and linked products on each account."),
+    [("Case management", "Log, assign, prioritize and close cases with full history, attachments and linked products on each account."),
      ("Omnichannel intake", "Email, phone, chat and portal requests create cases automatically, so nothing is lost in an inbox."),
      ("Service level agreements", "Set response and resolution targets per customer or priority, with timers and automatic escalation."),
      ("Knowledge base", "Publish articles for agents and customers, so common questions are answered once and reused by every agent and customer."),
@@ -83,5 +83,6 @@ N.register(N.page(
   ("How does Sugar Serve help us measure service quality?", "Live dashboards show backlog, first-response time, resolution time, SLA status and workload per agent and queue. Managers can drill into any figure to the cases behind it, and the same data is available to account managers on each customer record."),
   ("Is our service data secure?", "Yes. Sugar Serve uses SSO through LDAP, SAML or OIDC, multi-factor authentication, role-based access and encryption at rest and in transit, so each agent sees only the cases and fields their role allows."),
   ("Can Sugar Serve report on customer satisfaction?", "Yes. Satisfaction results, case volumes and resolution times can be tracked per account, agent and queue, and shown on service dashboards for managers and account owners."),
-  ("Is Sugar Serve available in the UAE?", "Yes. HLB HAMT implements and supports Sugar Serve across the UAE and the wider region."),
+  ("Is Sugar Serve case management software?", "Yes. Sugar Serve is case management software and a CRM for service management, with a customer self-service portal included. HLB HAMT delivers it as customer service software in the UAE and GCC."),
+  ("Is Sugar Serve available in the UAE?", "Yes. HLB HAMT implements and supports Sugar Serve across the UAE and GCC."),
  ])))

@@ -90,5 +90,6 @@ N.register(N.page(
   ("How long does an ERP integration take?", "It depends on the ERP, data quality and flows. We start with one-way ERP context so sellers benefit early, then add more flows."),
   ("Should we use the CRM that comes with our ERP?", "It can be simple to buy, but ERP-vendor CRMs are often built for finance and operations rather than for sellers. An independent CRM such as SugarAI, connected to your ERP, usually gives sales teams better account views, guidance and adoption, while your ERP stays as it is."),
   ("Can sellers see stock and pricing on mobile?", "Yes. Once ERP data is in SugarAI, sellers can check prices, stock and recent orders on an account in Sugar Mobile while they are with the customer."),
-  ("Do you offer CRM ERP integration in the UAE?", "Yes. HLB HAMT designs, builds and supports SugarAI ERP integrations across the UAE and the region."),
+  ("Do you offer ERP integration with CRM for Dynamics, SYSPRO and Odoo?", "Yes. HLB HAMT delivers ERP integration with CRM, including Dynamics CRM integration, SYSPRO CRM integration and Odoo CRM integration, as CRM ERP integration in the UAE and GCC."),
+  ("Do you offer CRM ERP integration in the UAE?", "Yes. HLB HAMT designs, builds and supports SugarAI ERP integrations across the UAE and GCC."),
  ])))

@@ -88,5 +88,6 @@ N.register(N.page(
   ("How does this help account expansion?", "Account expansion depends on knowing what each customer could buy next. SugarAI shows that for every account every day, so expansion is part of normal selling, not an annual exercise."),
   ("Can marketing use the same insight?", "Yes. Segments built from basket gaps and similar-customer buys can feed Sugar Market campaigns, so marketing and sales promote the same products to the same accounts at the same time."),
   ("Does it work on mobile?", "Yes. Reps see cross-sell alerts and account buying history in Sugar Mobile, with offline access, so they can raise the right product during a customer visit."),
-  ("Do you offer this in the UAE?", "Yes. HLB HAMT implements and supports SugarAI cross-sell and upsell across the UAE and the region."),
+  ("Is this account expansion software?", "Yes. SugarAI's cross-sell recommendations and upsell alerts work as account expansion software inside the CRM, so growth chances appear on the account record."),
+  ("Do you offer this in the UAE?", "Yes. HLB HAMT implements and supports SugarAI cross-sell and upsell across the UAE and GCC."),
  ])))

@@ -91,6 +91,7 @@ N.register(N.page(
   ("How long does a Salesforce migration take?", "It depends on data volume, custom objects and automation. A focused first phase covers core sales data and gets your team live quickly, and further phases add ERP automation, AI features and wider workflows."),
   ("Can we migrate in stages?", "Yes. Many businesses move sales first, then service and marketing. We plan the order with you so each team keeps working without disruption."),
   ("Who owns the data after migration?", "You do. Your data moves into your own SugarAI instance, and we hand over the mapping documents so your team knows exactly where every Salesforce field now lives."),
-  ("What does SugarAI do differently from Salesforce for B2B sellers?", "SugarAI is built around the account rather than the single deal. It brings ERP orders and invoices into the CRM, flags accounts that are slipping or ready to buy more, and suggests the next best action on each record, so sellers spend less time updating fields and more time with customers."),
-  ("Do you offer Salesforce data migration in the UAE?", "Yes. HLB HAMT runs Salesforce migrations to SugarAI across the UAE and the region."),
+  ("What does SugarAI do differently from Salesforce for B2B sellers?", "SugarAI is built around the account rather than the single deal. It brings ERP orders and invoices into the CRM, flags accounts that are slipping or ready to buy more. It also suggests the next best action on each record, so sellers spend less time updating fields and more time with customers."),
+  ("Is SugarAI a Salesforce alternative in the UAE?", "Yes. HLB HAMT offers SugarAI as a Salesforce alternative in the UAE and GCC, with local migration, training and support."),
+  ("Do you offer Salesforce data migration in the UAE?", "Yes. HLB HAMT runs Salesforce migrations to SugarAI across the UAE and GCC."),
  ])))

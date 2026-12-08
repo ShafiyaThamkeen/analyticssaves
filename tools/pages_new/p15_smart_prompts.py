@@ -3,7 +3,7 @@ B = N.body
 N.register(N.page(
  "smart-prompts", "../AI Features/SugarAdvisors & Smart Prompts", "SugarAI CRM - Smart Prompts.docx", "SugarAI CRM - Smart Prompts",
  "Next Best Action CRM: SugarAdvisors & Smart Prompts",
- "SugarAdvisors and Smart Prompts give every seller a next best action in the CRM: what to do, on which account, and why. Set up by HLB HAMT.",
+ "SugarAdvisors and Smart Prompts make SugarAI a next best action CRM: what to do, on which account, and why. Set up by HLB HAMT.",
  "/sugarai/smart-prompts", "next best action crm",
  "ai next best action, ai sales recommendations, sugaradvisors, smart prompts sugarai, guided selling software",
  hero=("SugarAdvisors & Smart Prompts", "A next best action CRM that guides every seller",
@@ -83,8 +83,9 @@ N.register(N.page(
   ("Do managers see prompts too?", "Yes. Managers see prompts for their team, which helps with coaching and deal reviews."),
   ("Do we need Sugar Predict for Smart Prompts?", "No. Smart Prompts work on CRM data. Sugar Predict adds ERP buying signals for even sharper suggestions."),
   ("How soon do sellers see prompts?", "As soon as the data is connected and prompts are switched on. We then refine them over the first weeks."),
-  ("Do you set up Smart Prompts in the UAE?", "Yes. HLB HAMT implements and supports SugarAdvisors and Smart Prompts across the UAE and the region."),
+  ("Do you set up Smart Prompts in the UAE?", "Yes. HLB HAMT implements and supports SugarAdvisors and Smart Prompts across the UAE and GCC."),
   ("How do Smart Prompts help new sellers?", "New sellers often don't know which accounts to call first or what good follow-up looks like. Smart Prompts show them the next best step on every account and deal, with the reason, so they follow proven practice from their first week instead of learning by trial and error."),
-  ("What results do SugarAI customers see from guided selling?", "SugarAI customers using account insight report an average 7% improvement in win rates. One automotive components manufacturer raised its hit rate by 13%, and a truck dealer's sales reps became 10% more productive once they were better organised and better informed about their accounts."),
+  ("What results do SugarAI customers see from guided selling?", "SugarAI customers using account insight report an average 7% improvement in win rates. One automotive components manufacturer raised its hit rate by 13%, and a truck dealer's sales reps became 10% more productive once they were better organized and better informed about their accounts."),
+  ("What is AI next best action?", "AI next best action means the CRM recommends the most useful step for an account or deal. Smart Prompts SugarAI gives these AI sales recommendations on every record, with the reason for each."),
   ("Can Smart Prompts work on mobile?", "Yes. Sellers see prompts on the account and deal records in Sugar Mobile, so they can act on them between customer visits, even when they are away from their desk."),
  ])))

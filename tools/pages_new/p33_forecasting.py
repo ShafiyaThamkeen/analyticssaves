@@ -92,5 +92,6 @@ N.register(N.page(
   ("Can we forecast recurring revenue from existing customers?", "Yes. With ERP order history beside the pipeline, leaders can see expected repeat business alongside new deals, which matters for B2B companies where most revenue comes from existing accounts."),
   ("Can marketing see the pipeline it creates?", "Yes. Closed-loop reporting with Sugar Market shows which campaigns created pipeline and how much of it reached the forecast and closed."),
   ("How often should we review the forecast?", "Most B2B teams review weekly at team level and monthly with leadership. SugarAI's live roll-up means each review starts from current data instead of a fresh round of updates."),
-  ("Do you offer sales forecasting in the UAE?", "Yes. HLB HAMT implements and supports SugarAI forecasting across the UAE and the region."),
+  ("Does SugarAI include CRM forecasting?", "Yes. CRM forecasting is built into SugarAI. HLB HAMT sets up sales forecasting in the UAE and GCC around your stages and targets."),
+  ("Do you offer sales forecasting in the UAE?", "Yes. HLB HAMT implements and supports SugarAI forecasting across the UAE and GCC."),
  ])))

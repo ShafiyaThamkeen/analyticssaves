@@ -88,9 +88,10 @@ N.register(N.page(
   ("Can AI draft emails from the inbox?", "Yes, with Connect+. It drafts follow-ups from meeting content and account history, ready for the seller to edit and send."),
   ("Can we use Microsoft 365 and Google Workspace at the same time?", "Yes. Each user connects the suite they work in, so mixed teams, such as those formed after a merger, can sync to the same SugarAI accounts."),
   ("How long does set-up take?", "A focused set-up covers the connection, sync rules and training, and most users are working from their inbox within their first week."),
-  ("Do shared mailboxes work with SugarAI?", "Yes. Shared inboxes such as sales or support addresses can be connected, so customer emails sent to a team address are saved on the right account and, for service teams, can create or update cases in Sugar Serve."),
+  ("Do shared mailboxes work with SugarAI?", "Yes. Shared inboxes such as sales or support addresses can be connected, so customer emails sent to a team address are saved on the right account. For service teams, they can also create or update cases in Sugar Serve."),
   ("What happens to emails with people who are not in the CRM?", "They stay in the inbox. Sync rules save emails with known business contacts, and the seller can choose to add a new contact to SugarAI from the inbox when a new person joins the conversation."),
   ("Do managers see their team's emails?", "Managers see emails and meetings logged on the accounts and deals they can access, based on SugarAI roles. Private emails and accounts outside their team stay hidden."),
   ("Does inbox integration improve team efficiency?", "Yes. When emails, meetings and follow-ups are captured automatically, sellers spend less time on admin. SugarAI customers report efficiency gains of around 40%, and one team saved 20 hours a week through automation."),
-  ("Do you offer this integration in the UAE?", "Yes. HLB HAMT sets up and supports SugarAI integration with Microsoft 365 and Google Workspace across the UAE and the region."),
+  ("Is this an Outlook CRM integration and a Gmail CRM integration?", "Yes. SugarAI offers an Outlook CRM integration and a Gmail CRM integration, so it works as a Google Workspace CRM as well as with Microsoft 365."),
+  ("Do you offer this integration in the UAE?", "Yes. HLB HAMT sets up and supports SugarAI integration with Microsoft 365 and Google Workspace across the UAE and GCC."),
  ])))

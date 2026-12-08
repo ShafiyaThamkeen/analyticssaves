@@ -52,7 +52,7 @@ N.register(N.page(
   B("pitfalls", "Common pitfalls", "Getting it right", "ERP analytics mistakes we help you avoid",
     "ERP data only helps when reps trust it and act on it.",
     [("Product groups that don't match how reps sell", "We map product groups with sales leaders before the first load."),
-     ("One-off exports that go stale", "We automate a nightly upload so alerts always reflect the latest orders."),
+     ("One-off exports that go stale", "We automate a nightly upload so alerts reflect the latest orders."),
      ("Alerts sent with no follow-up process", "We set who acts on each alert and how it is tracked in Sugar Sell.")]),
  ]),
  benefits=("What changes for your sales team", "Sugar Predict turns existing customers into your most reliable source of growth.",
@@ -73,7 +73,7 @@ N.register(N.page(
  faq=("Sugar Predict questions, answered", [
   ("What is Sugar Predict?", "Sugar Predict is SugarAI's ERP intelligence tool. Formerly known as sales-i, it turns ERP order and invoice history into daily sales alerts and insights."),
   ("What is ERP intelligence?", "It means using the transaction data in your ERP, such as orders, invoices and products, to show sales teams where revenue is growing, slipping or being missed."),
-  ("Which ERPs does Sugar Predict work with?", "It reads data from 180+ ERPs, including SAP, Microsoft Dynamics, SYSPRO, Epicor and Sage, with no need to change your ERP."),
+  ("Which ERPs does Sugar Predict work with?", "It reads data from 180+ ERPs, with no need to change your ERP."),
   ("What data does Sugar Predict need?", "Customer, product, product group and sales files from your ERP. A contacts file is optional."),
   ("How quickly can we go live?", "Sugar Predict can be system-ready in under a week on average once your data is received."),
   ("Is Sugar Predict included in a SugarAI package?", "Yes. Sugar Predict is included in the Precision+ package, and can also run as an add-on."),
@@ -82,5 +82,6 @@ N.register(N.page(
   ("How is Sugar Predict different from a BI dashboard?", "A BI dashboard waits for someone to look at it and interpret it. Sugar Predict works out what changed for each account and sends the rep a short, ranked action list, so the insight reaches the person who can act on it."),
   ("Does Sugar Predict replace our ERP reports?", "No. Your ERP stays the system of record for orders and invoices. Sugar Predict reads that data and adds the sales view on top, so finance and operations keep their reports unchanged."),
   ("Who sees the Sugar Predict alerts?", "Each rep sees the alerts for their own accounts, and managers see their whole team or region. You decide who sees margin and pricing data through user roles, which we set up with you before launch."),
-  ("Does HLB HAMT support Sugar Predict in the UAE?", "Yes. We implement, connect and support Sugar Predict for businesses across the UAE and the region."),
+  ("What kind of ERP sales analytics does Sugar Predict give?", "It turns ERP sales analytics into customer buying insights: who is buying more or less, which products are missing and what to offer next. For distributors, that means cross-sell analytics for distributors on every account."),
+  ("Does HLB HAMT support Sugar Predict in the UAE?", "Yes. We implement, connect and support Sugar Predict for businesses across the UAE and GCC."),
  ])))

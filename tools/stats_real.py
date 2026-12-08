@@ -11,7 +11,7 @@ S = {}
 S["sugar-sell"] = ([
   ("58%", "Annual sales uplift", "An office supplies dealer, after a year selling with Sugar Sell and Sugar Predict."),
   ("4x", "Pipeline growth", "An industrial supplier, after moving its sellers onto Sugar Sell."),
-  ("+21%", "Revenue growth", "Reported by SugarAI customers selling with the platform.")],
+  ("+21%", "Revenue growth", "Shown in SugarAI\'s published customer results.")],
  ("Sugar Sell results", "What B2B sales teams achieved with Sugar Sell.", [
   ("44%", "Above annual sales goal", "An automotive components manufacturer, after moving from spreadsheets to Sugar Sell."),
   ("42%", "Pipeline growth", "The same manufacturer, with every deal tracked in one place."),
@@ -29,19 +29,19 @@ S["sugar-serve"] = ([
 S["sugar-market"] = ([
   ("95%", "Quicker campaign creation", "Reported by SugarAI customers using Sugar Market."),
   ("50%", "Less team workload", "Marketing teams automating campaigns in Sugar Market."),
-  ("25%", "Higher click-through rates", "Sugar Market customers using targeted, personalised campaigns.")],
+  ("25%", "Higher click-through rates", "Sugar Market customers using targeted, personalized campaigns.")],
  ("Marketing results", "What marketing and sales automation delivered for SugarAI customers.", [
   ("17%", "More sales from web enquiries", "A healthcare services company, after automating marketing and sales in SugarAI."),
   ("7%", "More sales by phone", "The same company, with leads followed up faster."),
   ("20 hours", "Saved every week", "Time returned to the team through automation."),
   ("22%", "Database growth", "A services business growing its marketing database with SugarAI.")]))
 S["sugar-predict"] = ([
-  ("21%", "Sales increase from alerts", "A food and beverage wholesaler acting on Sugar Predict alerts."),
-  ("8%", "Sales increase in two months", "A supplies distributor in its first two months on Sugar Predict."),
+  ("21%", "Sales increase from alerts", "A SugarAI customer acting on Sugar Predict alerts."),
+  ("8%", "Sales increase in two months", "A SugarAI customer, in its first two months on Sugar Predict."),
   ("< 1 week", "To system-ready", "On average, from receiving your ERP data.")],
  ("Sugar Predict results", "What distributors and wholesalers achieved with Sugar Predict.", [
   ("40%", "Revenue growth from existing customers", "A food and beverage wholesaler, after spotting changing buying habits early."),
-  ("20%", "Less time on reporting", "The same wholesaler, with automated reports replacing manual analysis."),
+  ("~20%", "Less time on reporting", "The same wholesaler, with automated reports replacing manual analysis."),
   ("23%", "More invoices year on year", "A coffee distributor using Sugar Predict insights."),
   ("12%", "Growth in 12 months", "A veterinary products supplier focusing visits with Sugar Predict.")]))
 S["automate"] = ([
@@ -49,13 +49,13 @@ S["automate"] = ([
   ("30%", "Productivity boost", "The same manufacturer, with routine steps handled by workflows."),
   ("40%", "Faster lead processing", "An electrical manufacturer processing trade fair leads in SugarAI.")],
  ("Automation results", "What workflow automation delivered for SugarAI customers.", [
-  ("67%", "Efficiency increase", "An advanced materials manufacturer, after standardising its process in SugarAI."),
+  ("67%", "Efficiency increase", "An advanced materials manufacturer on SugarAI."),
   ("50%", "Less admin time", "A building products manufacturer on key processes."),
   ("2x", "Order throughput", "A telecoms provider, after automating order handling."),
   ("100%", "Leads and opportunities tracked", "Every lead followed through the same process.")]))
 S["ai-features"] = ([
-  ("+21%", "Revenue growth", "Reported by SugarAI customers using AI-guided selling."),
-  ("+67%", "Efficiency increase", "Reported by SugarAI customers after adopting the platform."),
+  ("+21%", "Revenue growth", "Shown in SugarAI\'s published customer results."),
+  ("+67%", "Efficiency increase", "Shown in SugarAI\'s published customer results."),
   ("8%", "More recurring revenue per account", "Average for SugarAI customers using ERP-connected insight.")],
  ("SugarAI AI in numbers", "Results and recognition for SugarAI's AI-driven CRM.", [
   ("7%", "Higher win rates", "Average improvement for SugarAI customers using ERP-connected insight."),
@@ -64,23 +64,23 @@ S["ai-features"] = ([
   ("1M+", "SugarAI users", "Using SugarAI worldwide.")]))
 S["smart-prompts"] = ([
   ("7%", "Higher win rates", "Average improvement for SugarAI customers acting on account insight."),
-  ("13%", "Higher hit rate", "An automotive components manufacturer with guided next steps."),
-  ("10%", "More productive reps", "A truck dealer's sales team, better organised with SugarAI prompts.")],
+  ("13%", "Higher hit rate", "An automotive components manufacturer on SugarAI."),
+  ("10%", "More productive reps", "A truck dealer's sales team, better organized and informed about its accounts.")],
  None)
 S["sugar-cube"] = ([
-  ("20%", "Less time on analysis", "A food and beverage wholesaler, after replacing manual reports."),
+  ("~20%", "Less time on analysis", "A food and beverage wholesaler, after replacing manual reports."),
   ("50%", "Less admin time", "A building products manufacturer on key processes."),
-  ("+67%", "Efficiency increase", "Reported by SugarAI customers after adopting the platform.")],
+  ("+67%", "Efficiency increase", "Shown in SugarAI\'s published customer results.")],
  None)
 S["meeting-prep"] = ([
   ("5 min", "Meeting prep", "Down from 45 minutes of spreadsheet prep, with SKU trends and margin health ready."),
-  ("300%", "More customer visits", "A commercial vehicle dealer, with sellers better prepared for each call."),
-  ("$8,500", "From one sales call", "An auto parts distributor, after preparing with account insight.")],
+  ("300%", "More customer visits", "A commercial vehicle dealer's sales team, using Sugar Predict."),
+  ("+40%", "Efficiency increase", "Shown in SugarAI\'s published customer results.")],
  None)
 S["connect-plus"] = ([
   ("20 hours", "Saved every week", "A healthcare services company, after automating follow-ups in SugarAI."),
   ("30%", "Productivity boost", "A glass manufacturer, with less manual admin."),
-  ("+40%", "Efficiency increase", "Reported by SugarAI customers handling more work with the same team.")],
+  ("+40%", "Efficiency increase", "Shown in SugarAI\'s published customer results.")],
  None)
 S["cross-sell"] = ([
   ("5%", "More aftermarket sales", "A truck dealer acting on cross-sell alerts."),
@@ -106,7 +106,7 @@ S["lead-scoring"] = ([
   ("5%", "Lift in customer acquisition", "A seller crediting SugarAI insight for new-customer growth.")],
  None)
 S["ai-campaigns"] = ([
-  ("25%", "Higher click-through rates", "Sugar Market customers running targeted, personalised campaigns."),
+  ("25%", "Higher click-through rates", "Sugar Market customers running targeted, personalized campaigns."),
   ("95%", "Quicker campaign creation", "Reported by SugarAI customers using Sugar Market."),
   ("£150,000", "From one campaign", "A truck dealership targeting the right customers with the right offer.")],
  None)
@@ -122,7 +122,7 @@ S["from-salesforce"] = (S["from-salesforce"][0], ("After the move", "What busine
   ("3,000+", "HLB HAMT clients", "Served across audit, tax, advisory and technology.")]))
 S["from-excel"] = ([
   ("44%", "Above annual sales goal", "An automotive components manufacturer, after moving from Excel to SugarAI."),
-  ("9 → 1", "Systems unified", "A community services organisation, after consolidating into SugarAI."),
+  ("9 → 1", "Systems unified", "A community services organization, after consolidating into SugarAI."),
   ("16", "Locations in one CRM", "A security systems company, unified on SugarAI.")],
  ("Results after leaving spreadsheets", "What one shared CRM delivered for SugarAI customers.", [
   ("42%", "Pipeline growth", "The same manufacturer, with every deal visible."),
@@ -134,22 +134,22 @@ S["erp-integration"] = ([
   ("8%", "More recurring revenue per account", "Average for SugarAI customers combining CRM and ERP data."),
   ("7%", "Higher win rates", "Average for SugarAI customers combining CRM and ERP data.")],
  ("CRM plus ERP results", "What connected CRM and ERP data delivered for SugarAI customers.", [
-  ("21%", "Sales increase from alerts", "A food and beverage wholesaler acting on ERP-based alerts."),
+  ("21%", "Sales increase from alerts", "A SugarAI customer acting on Sugar Predict alerts."),
   ("2x", "Order throughput", "A telecoms provider, with orders flowing between systems."),
-  ("+$3.8m", "In 2 months", "An office products wholesaler using ERP-connected insight."),
+  ("+$3.8m", "In 2 months", "An office products wholesaler on SugarAI."),
   ("25%", "More productive reps", "An MRO distributor, after HLB HAMT built a central customer database.")]))
 S["m365-google"] = ([
   ("20 hours", "Saved every week", "A healthcare services company, with emails and follow-ups automated."),
-  ("+40%", "Efficiency increase", "Reported by SugarAI customers with activity captured automatically."),
+  ("+40%", "Efficiency increase", "Shown in SugarAI\'s published customer results."),
   ("1M+", "SugarAI users", "Working in SugarAI alongside their everyday tools.")],
  None)
 S["b2b-crm"] = ([
-  ("+21%", "Revenue growth", "Reported by B2B customers selling with SugarAI."),
+  ("+21%", "Revenue growth", "Shown in SugarAI\'s published customer results."),
   ("+44%", "Annual sales", "An automotive components manufacturer on SugarAI."),
   ("4,000+", "Companies", "In 120+ countries selling with SugarAI.")],
  ("B2B results", "What manufacturers and distributors achieved with SugarAI.", [
-  ("11x", "Customer base growth", "Reported by a SugarAI customer."),
-  ("+$1M", "Annual benefit", "Reported by a SugarAI customer."),
+  ("11x", "Customer base growth", "Shown in SugarAI's published customer results."),
+  ("+$1M", "Annual benefit", "Shown in SugarAI's published customer results."),
   ("60%", "Year-over-year growth", "A financial services provider growing with SugarAI."),
   ("95%", "Forecast accuracy", "A building products manufacturer on SugarAI.")]))
 S["custom-crm"] = ([
@@ -170,7 +170,7 @@ S["account-mgmt"] = ([
   ("58%", "Sales uplift", "An office supplies dealer growing existing accounts."),
   ("14%", "Growth year on year", "A commercial vehicle dealer on SugarAI."),
   ("20%", "Growth on target lines", "A truck dealer focusing on key accounts."),
-  ("12%", "Growth in 12 months", "A veterinary products supplier prioritising account visits.")]))
+  ("12%", "Growth in 12 months", "A veterinary products supplier prioritizing account visits.")]))
 S["forecasting"] = ([
   ("95%", "Forecast accuracy", "A building products manufacturer, in its best months on SugarAI."),
   ("1,100%", "Pipeline increase", "A manufacturer, with every opportunity tracked in SugarAI."),
@@ -203,7 +203,7 @@ S["ticketing"] = ([
   ("93%", "Customer satisfaction", "A security services provider running service on SugarAI."),
   ("96%", "Customer satisfaction", "SugarAI's rating across its customers."),
   ("24/7", "Support availability", "Always-on support for SugarAI customers."),
-  ("+40%", "Efficiency increase", "Reported by SugarAI customers.")]))
+  ("+40%", "Efficiency increase", "Shown in SugarAI\'s published customer results.")]))
 
 SOURCES = {
  "sugarai.com homepage": "+21% revenue, +67% efficiency, 11x customer base, +$1M annual benefit, +1,100% pipeline, +44% sales, +$3.8m in 2 months, +40% efficiency, 4,000+, 1M+, 120+, 180+, 96%",

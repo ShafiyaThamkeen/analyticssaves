@@ -3,7 +3,7 @@ B = N.body
 N.register(N.page(
  "from-hubspot", "../Migration Pages/HubSpot to SugarAI", "SugarAI CRM - HubSpot Migration.docx", "SugarAI CRM - HubSpot Migration",
  "HubSpot Migration to SugarAI | HLB HAMT",
- "Move from HubSpot to SugarAI with HLB HAMT: companies, deals, tickets, emails, lists and workflows mapped, migrated and checked by an Elite partner.",
+ "HubSpot migration to SugarAI with HLB HAMT: companies, deals, tickets, emails, lists and workflows mapped, migrated and checked by an Elite partner.",
  "/sugarai/hubspot-migration", "Hubspot migration to SugarAI",
  "hubspot to sugarcrm migration, hubspot crm alternative, migrate from hubspot",
  hero=("HubSpot to SugarAI", "HubSpot migration to SugarAI for account-led B2B teams",
@@ -91,9 +91,9 @@ N.register(N.page(
   ("What does SugarAI do differently from HubSpot for B2B sellers?", "SugarAI is built around the account. It handles parent and child accounts, brings ERP orders into the CRM, flags slipping accounts and expansion chances, and suggests the next best action on each record."),
   ("Who owns the data after migration?", "You do. Your data moves into your own SugarAI instance, and we hand over the mapping documents so your team knows where every HubSpot property now lives."),
   ("Is our data secure during the move?", "Yes. Data moves over encrypted connections, test loads go to a separate sandbox, and access is limited to the named people on the project."),
-  ("Can our HubSpot integrations be reconnected?", "Yes. We list every app connected to HubSpot, such as email, telephony, forms, chat and accounting, and reconnect the ones you need to SugarAI through its REST API, Sugar Connect or integration tools, so data keeps flowing after cutover."),
+  ("Can our HubSpot integrations be reconnected?", "Yes. We list every app connected to HubSpot, such as email, telephony, forms, chat and accounting. We then reconnect the ones you need to SugarAI through its REST API, Sugar Connect or integration tools, so data keeps flowing after cutover."),
   ("Can our website forms keep working?", "Yes. We rebuild your HubSpot forms in Sugar Market, or connect your existing website forms to SugarAI, and test each one so new leads and enquiries arrive in the CRM from the first day."),
   ("How do users learn SugarAI?", "Role-based training on your own migrated data, so sellers, service agents and marketers learn on records they already know."),
   ("What return can we expect after switching?", "It depends on your business, but one healthcare technology company saw a 139% return on investment after replacing its old CRM with SugarAI, and others have reached 100% user adoption."),
-  ("Do you offer HubSpot migration in the UAE?", "Yes. HLB HAMT runs HubSpot migrations to SugarAI across the UAE and the region."),
+  ("Do you offer HubSpot migration in the UAE?", "Yes. HLB HAMT runs HubSpot migrations to SugarAI across the UAE and GCC."),
  ])))

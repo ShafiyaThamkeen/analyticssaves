@@ -91,5 +91,6 @@ N.register(N.page(
   ("Can sellers see why a lead scored high?", "Yes. Sellers can see the fit details and the recent actions behind each score, so they know what the lead cares about before they call."),
   ("Does lead scoring work with imported leads?", "Yes. Leads imported from events, lists or other systems are scored as soon as they enter SugarAI, and their scores update as they engage."),
   ("What conversion rates do SugarAI customers achieve?", "Results vary by business, but one manufacturer managing every lead in SugarAI converts 45% of leads into opportunities while handling around 200 new leads a month."),
-  ("Do you offer AI lead scoring in the UAE?", "Yes. HLB HAMT implements and supports SugarAI lead scoring across the UAE and the region."),
+  ("Is SugarAI CRM lead scoring or separate lead scoring software?", "It is CRM lead scoring, built into SugarAI. You don't need separate lead scoring software, because scores live on the same records your sellers work."),
+  ("Do you offer AI lead scoring in the UAE?", "Yes. HLB HAMT implements and supports SugarAI lead scoring across the UAE and GCC."),
  ])))

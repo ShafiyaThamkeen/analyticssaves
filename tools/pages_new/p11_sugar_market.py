@@ -2,11 +2,11 @@ import newpages as N
 B = N.body
 N.register(N.page(
  "sugar-market", "../Product Pages/Sugar Market", "SugarAI CRM - Sugar Market.docx", "SugarAI CRM - Sugar Market",
- "Sugar Market: B2B Marketing Automation | HLB HAMT",
+ "Sugar Market: B2B Marketing Automation Software",
  "Sugar Market is B2B marketing automation software for campaigns, nurture, scoring and analytics, connected to your CRM by Elite SugarAI partner HLB HAMT.",
  "/sugarai/sugar-market", "B2B marketing automation, marketing automation software",
  "marketing automation platform, sugar market, account-based marketing software, lead scoring software, marketing automation uae",
- hero=("Sugar Market", "Sugar Market: B2B marketing automation that fills the pipeline",
+ hero=("Sugar Market", "Sugar Market: B2B marketing automation software that fills the pipeline",
   "Sugar Market is SugarAI's marketing automation platform. It runs email campaigns, nurture journeys, landing pages, forms, events and social posts from one place, scores every lead and account, and passes sales-ready leads straight into Sugar Sell. HLB HAMT sets it up so marketing and sales work from the same data.",
   "Book a Sugar Market demo", "Talk to a CRM consultant",
   "Campaigns that learn as they run", "AI insight on every lead, account and campaign.",
@@ -21,7 +21,7 @@ N.register(N.page(
  sections=([
   B("cards", "What Sugar Market does", "Capabilities", "What Sugar Market gives your marketing team",
     "Every capability below is available in Sugar Market today.",
-    [("Email marketing", "Drag-and-drop emails with personalised content, A/B testing and send-time control, tracked from send to sale."),
+    [("Email marketing", "Drag-and-drop emails with personalized content, A/B testing and send-time control, tracked from send to sale."),
      ("Nurture journeys", "Multi-step programmes that send the right message as each lead opens, clicks, visits or fills in a form."),
      ("Landing pages and forms", "Build pages and forms without developers. Every submission creates or updates a record in the CRM."),
      ("Lead and account scoring", "Points for fit and engagement show which leads and accounts are ready for sales."),
@@ -81,5 +81,6 @@ N.register(N.page(
   ("Can you move our contacts and lists from another tool?", "Yes. We migrate contacts, lists and consent records and check them before your first send."),
   ("How long before our first campaign goes out?", "Once templates, forms and the sync with Sugar Sell are in place, your first campaign can go out straight away. We build the first nurture journeys with you, so your team learns by running real campaigns."),
   ("Is our contact data secure in Sugar Market?", "Yes. Access is controlled by user roles, and consent and unsubscribe preferences are stored on each contact and respected on every send. HLB HAMT sets up permissions so each marketer sees only the lists and campaigns they work on."),
-  ("Is Sugar Market available in the UAE?", "Yes. HLB HAMT implements and supports Sugar Market for businesses across the UAE and the wider region."),
+  ("Is Sugar Market account-based marketing software?", "Yes. It works as account-based marketing software and lead scoring software, with campaigns, journeys and analytics. HLB HAMT delivers Sugar Market as marketing automation in the UAE and GCC."),
+  ("Is Sugar Market available in the UAE?", "Yes. HLB HAMT implements and supports Sugar Market for businesses across the UAE and GCC."),
  ])))

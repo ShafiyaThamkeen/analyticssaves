@@ -88,8 +88,9 @@ N.register(N.page(
   ("Can you help with security questionnaires?", "Yes. HLB HAMT helps you answer customer and auditor questions about your SugarAI set-up."),
   ("How does SSO improve CRM data security?", "With SSO, users sign in through your company identity provider, so password rules, MFA and account deactivation are managed in one place. When someone leaves, removing them from the identity provider removes their CRM access at the same time."),
   ("How should we set up roles in the CRM?", "Start from least privilege: each role sees only the accounts, records and fields it needs. Sales may see their territory, finance may see pricing, and only admins can export in bulk. We design the access model with your data owners and test it role by role."),
-  ("Does SugarAI help with GDPR data subject requests?", "Yes. Consent can be recorded on each contact, personal data can be found and exported for an access request, and records can be erased or anonymised when a valid deletion request is received."),
+  ("Does SugarAI help with GDPR data subject requests?", "Yes. Consent can be recorded on each contact, personal data can be found and exported for an access request, and records can be erased or anonymized when a valid deletion request is received."),
   ("Is the on-premise option as secure as the cloud?", "It can be, but security then depends on your own infrastructure, patching and monitoring. SugarCloud includes certified, managed operations, while on premise gives you full control. We help you weigh both."),
   ("How many sign-in options does SugarAI support?", "SugarAI supports three single sign-on protocols, LDAP, SAML and OpenID Connect, plus multi-factor authentication on all systems. That means you can connect it to the identity provider you already use and apply the same password and MFA rules everywhere."),
-  ("Do you offer secure CRM set-up in the UAE?", "Yes. HLB HAMT configures and supports secure SugarAI deployments across the UAE and the region."),
+  ("Is SugarAI an ISO 27001 CRM and a SOC 2 CRM?", "Yes. SugarAI is an ISO 27001 CRM with a SOC 2 Type 2 report. For CRM data residency in the UAE, we advise on SugarCloud regions or on-premise hosting."),
+  ("Do you offer secure CRM set-up in the UAE?", "Yes. HLB HAMT configures and supports secure SugarAI deployments across the UAE and GCC."),
  ])))

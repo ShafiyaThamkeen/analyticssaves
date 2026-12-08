@@ -89,5 +89,6 @@ N.register(N.page(
   ("How does churn prediction help forecasting?", "When at-risk accounts are flagged early, leaders can see which recurring revenue is under threat and plan for it. That makes forecasts more realistic, and it gives the team time to protect the revenue before the quarter closes."),
   ("Can marketing help retain at-risk accounts?", "Yes. At-risk segments can feed Sugar Market, so marketing can run retention campaigns, such as product updates, loyalty offers or service check-ins, alongside the account owner's personal outreach."),
   ("Does churn prediction replace account reviews?", "No. It makes them sharper. Instead of reviewing every account the same way, managers start with the ones the data shows are slipping, and spend review time on the accounts where action matters most."),
-  ("Do you offer churn prediction in the UAE?", "Yes. HLB HAMT implements and supports SugarAI churn prediction across the UAE and the region."),
+  ("Is SugarAI churn prediction software?", "Yes. SugarAI offers customer churn prediction for B2B, with declining account alerts on every account. It works as churn prediction software inside the CRM your team already uses."),
+  ("Do you offer churn prediction in the UAE?", "Yes. HLB HAMT implements and supports SugarAI churn prediction across the UAE and GCC."),
  ])))

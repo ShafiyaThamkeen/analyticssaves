@@ -21,7 +21,7 @@ N.register(N.page(
  sections=([
   B("cards", "What's in a snapshot", "Capabilities", "What an AI account snapshot includes",
     "Every element below is available in SugarAI today. Meeting preparation is part of the Premier+ package.",
-    [("Account summary", "Who the customer is, their hierarchy and locations, size and relationship history, summarised in plain language."),
+    [("Account summary", "Who the customer is, their hierarchy and locations, size and relationship history, summarized in plain language."),
      ("Buying history", "Orders, products and spending trends, with ERP data from Sugar Predict in the Precision+ package."),
      ("Open opportunities and quotes", "Deals in progress, their stage and value, and quotes waiting for a decision."),
      ("Service cases", "Open and recent cases from Sugar Serve, so sellers aren't surprised in the room."),
@@ -33,7 +33,7 @@ N.register(N.page(
      ("Just before the meeting", "Review talking points and the latest activity on mobile."),
      ("Team meetings", "Share the snapshot deck so everyone attending has the same facts."),
      ("During the meeting", "Zoom or Teams transcripts are captured through Sugar Connect."),
-     ("After the meeting", "Connect+ summarises the call and drafts the follow-up email."),
+     ("After the meeting", "Connect+ summarizes the call and drafts the follow-up email."),
      ("Next steps", "Tasks and Smart Prompts keep the actions moving.")]),
  ], [
   B("qa", "Who it helps", "By role", "How each role uses AI meeting preparation",
@@ -88,5 +88,6 @@ N.register(N.page(
   ("Do snapshots help managers prepare for account reviews?", "Yes. Managers use them to prepare quarterly and annual reviews with trends, open deals and service history in one place, without asking reps to build slides."),
   ("Can we choose what goes into the briefing?", "Yes. HLB HAMT agrees the snapshot content with your sales leaders, such as which fields, products, trends and activity matter most, so every briefing shows what your sellers actually need to discuss."),
   ("How much preparation time does a snapshot save?", "SugarAI's own example shows meeting prep dropping from about 45 minutes of spreadsheet work to around 5 minutes, with product trends and margin health already in the briefing. That time goes back into customer conversations."),
-  ("Do you support SugarAI meeting prep in the UAE?", "Yes. HLB HAMT sets up and supports SugarAI meeting preparation across the UAE and the region."),
+  ("What is a customer snapshot in SugarAI?", "A customer snapshot, also called an account snapshot CRM briefing, is an AI account briefing for sales meeting preparation. It works as a sales call preparation tool, built in one click from the account record."),
+  ("Do you support SugarAI meeting prep in the UAE?", "Yes. HLB HAMT sets up and supports SugarAI meeting preparation across the UAE and GCC."),
  ])))

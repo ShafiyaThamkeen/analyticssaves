@@ -24,7 +24,7 @@ N.register(N.page(
     [("Ask about accounts", "Find accounts by region, size, activity or buying trend, such as the top accounts with falling spend this quarter."),
      ("Ask about pipeline", "See deals by stage, owner, product or close date, and spot those stalled or overdue."),
      ("Ask about activity", "Check who has met which customers, which accounts have gone quiet and what was discussed."),
-     ("Get charts instantly", "Answers can come back as bar, line or pie charts ready to share."),
+     ("Get answers as charts", "Answers can come back as bar, line or pie charts ready to share."),
      ("Drill into the records", "Every answer links to the accounts, deals or contacts behind it."),
      ("Follow up with another question", "Refine an answer by asking the next question, as in a conversation.")]),
   B("items", "Who uses Sugar Cube", "By role", "How each role uses Sugar Cube",
@@ -87,5 +87,6 @@ N.register(N.page(
   ("How is Sugar Cube different from a chatbot?", "A general chatbot answers from public information. Sugar Cube answers from your own live CRM records, respects your user permissions, and links every answer to the accounts and deals behind it, so you can act on it straight away."),
   ("Can Sugar Cube help with forecasting and pipeline reviews?", "Yes. Managers ask for pipeline by stage, deals closing this month or deals that have slipped, and get the answer before or during the review. Every figure links back to the deals, so the team can discuss specifics, not totals."),
   ("How much time can plain-language answers save?", "Teams that replace manual reports with answers inside SugarAI save real time. One food and beverage wholesaler cut the time it spent on data analysis and reporting by around 20%, and managers spend review time on decisions rather than building spreadsheets."),
-  ("Do you support Sugar Cube in the UAE?", "Yes. HLB HAMT sets up and supports Sugar Cube for businesses across the UAE and the region."),
+  ("Is Sugar Cube an AI sales assistant?", "Yes. Sugar Cube works as an AI sales assistant and gives natural language CRM reporting: ask a question in everyday words and get the answer as a list or chart."),
+  ("Do you support Sugar Cube in the UAE?", "Yes. HLB HAMT sets up and supports Sugar Cube for businesses across the UAE and GCC."),
  ])))
