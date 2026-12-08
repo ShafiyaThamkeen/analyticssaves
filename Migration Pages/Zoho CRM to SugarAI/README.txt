@@ -2,7 +2,7 @@ SugarAI Zoho Migration - page package
 ==================================================
 
 SugarAI CRM - Zoho Migration.docx
-    Page copy in the HLB HAMT sub-page format (metadata, 13 sections, FAQ last).
+    Page copy in the HLB HAMT sub-page format (metadata, 12 sections, FAQ last).
 
 sugarai-from-zoho.html
     Standalone HTML preview of the page, laid out like the existing hlbhamt.com SugarAI pages.

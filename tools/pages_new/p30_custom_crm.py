@@ -90,5 +90,6 @@ N.register(N.page(
   ("Can you take over a CRM someone else customised?", "Yes. We review the existing customisations, document them, fix anything that blocks upgrades, and then continue development and support. A health check is a good first step for this."),
   ("Who owns the custom code?", "You do. Custom modules and code built for your CRM are documented and handed over, so you are never locked in to one developer or supplier."),
   ("Can the custom CRM work in Arabic and English?", "Yes. SugarAI supports multiple languages, so labels, layouts and templates can be set up for Arabic and English users on the same system, with each user choosing their own preferred display language."),
+  ("How fast is customization on SugarAI?", "SugarAI's configuration tools and open architecture shorten the work. Nucleus Research found that SugarAI customers cut customization timelines by approximately 50%, so tailored modules and workflows reach users sooner and cost less to change later."),
   ("Are you a CRM development company in Dubai?", "Yes. HLB HAMT develops and supports custom SugarAI CRMs for businesses in Dubai, across the UAE and the region."),
  ])))

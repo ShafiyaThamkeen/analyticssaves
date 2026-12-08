@@ -94,5 +94,6 @@ N.register(N.page(
   ("Can our Zoho integrations be reconnected?", "Yes. We list every app connected to Zoho, such as email, telephony, forms and accounting, and reconnect the ones you need to SugarAI through its REST API, Sugar Connect or integration tools."),
   ("Who owns the data after migration?", "You do. Your data moves into your own SugarAI instance, and we hand over the mapping documents so your team knows where every Zoho field now lives."),
   ("Is our data secure during the move?", "Yes. Data moves over encrypted connections, test loads go to a separate sandbox, and access is limited to the named people on the project."),
+  ("Will users actually adopt SugarAI after the move?", "Adoption is strong when users get value. SugarAI customers have reached 100% user adoption after switching, helped by role-based training on familiar data."),
   ("Do you offer CRM migration in the UAE?", "Yes. HLB HAMT runs Zoho CRM migrations to SugarAI across the UAE and the region."),
  ])))

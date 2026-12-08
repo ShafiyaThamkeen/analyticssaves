@@ -77,6 +77,11 @@ def body(kind, name, eb, h2, intro, *rest):
 
 def page(slug, folder, file, doc_title, title, desc, url, primary, secondary, hero, why, sections,
          benefits, cta1, proven, related, cta2, faq):
+    import stats_real
+    if slug in stats_real.S:
+        st, pv = stats_real.S[slug]
+        why = (why[0], why[1], why[2], st)
+        proven = pv
     eb, h1, intro, b1, b2, sh, ss, side = hero
     secs = [sec("Hero", F(("Eyebrow", eb), ("H1", h1), ("Intro paragraph", intro), ("Buttons", f"{b1} (primary) · {b2} (secondary)")),
                 ("sub", "Hero side panel"), F(("Heading", sh), ("Sub-line", ss)),
@@ -89,8 +94,9 @@ def page(slug, folder, file, doc_title, title, desc, url, primary, secondary, he
     secs.append(sec("Benefits", _head("Benefits", bh2, bintro), ("sub", "Cards (heading / copy):"), ("items", list(bitems))))
     secs.append(sec("CTA", F(("Eyebrow", "Get started"), ("H2", cta1[0]), ("Body", cta1[1]), ("Button", cta1[2]))))
     secs += after
-    secs.append(sec("Proven"))
-    proven_all.PROVEN[slug] = (proven[0], proven[1], [list(r) for r in proven[2]])
+    if proven:
+        secs.append(sec("Proven"))
+        proven_all.PROVEN[slug] = (proven[0], proven[1], [list(r) for r in proven[2]])
     secs.append(sec("Related services", _head("Related", "Explore more SugarAI pages"), ("sub", "Link cards:"),
                     ("table", ["Card", "Copy", "Link to"], [list(REL[r]) for r in related], [2600, 4680, 2500])))
     secs.append(sec("CTA", F(("Eyebrow", "Get started"), ("H2", cta2[0]), ("Body", cta2[1]), ("Button", cta2[2]))))

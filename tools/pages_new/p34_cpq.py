@@ -92,5 +92,6 @@ N.register(N.page(
   ("How does quote to cash help finance?", "Finance gets orders that match the approved quote exactly, with no re-keying, and sees approval history for every discount. That means fewer billing errors and faster invoicing."),
   ("Can stock levels show while quoting?", "Yes. With ERP integration, sellers can see availability for each product before they promise a delivery date to the customer."),
   ("Can managers see which quotes are waiting?", "Yes. SugarAI dashboards show all open quotes by status, value, owner and age, so managers can quickly follow up on any quotes that are still waiting for approval or a customer decision."),
+  ("How fast can quoting become with SugarAI?", "Faster quoting comes from one catalog, rule-based approvals and automatic order creation. One geosynthetics manufacturer brought its quote turnaround down to 14 days after streamlining quoting in SugarAI, and a telecoms provider doubled its order throughput by automating order handling."),
   ("Do you offer CPQ software in the UAE?", "Yes. HLB HAMT implements and supports SugarAI quote to cash across the UAE and the region."),
  ])))

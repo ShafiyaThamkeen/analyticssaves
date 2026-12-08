@@ -2,7 +2,7 @@ SugarAI AI-Personalized Campaigns - page package
 ==================================================
 
 SugarAI CRM - AI-Personalized Campaigns.docx
-    Page copy in the HLB HAMT sub-page format (metadata, 13 sections, FAQ last).
+    Page copy in the HLB HAMT sub-page format (metadata, 12 sections, FAQ last).
 
 sugarai-ai-campaigns.html
     Standalone HTML preview of the page, laid out like the existing hlbhamt.com SugarAI pages.

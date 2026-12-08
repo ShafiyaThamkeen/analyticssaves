@@ -91,5 +91,6 @@ N.register(N.page(
   ("Can support escalations alert the account owner?", "Yes. SugarBPM can notify the account owner and customer success manager when a key account raises an urgent case or an SLA is at risk, so the commercial relationship is protected."),
   ("How long does a SaaS CRM rollout take?", "A focused first phase covers pipeline, renewals and support. Usage data, AI health signals and marketing journeys follow in later phases, so teams get value early."),
   ("Does SugarAI work for hardware companies with service contracts?", "Yes. Hardware sales, warranties and service contracts can sit on the same account, with renewals and field service handled in SugarAI."),
+  ("What results have technology and finance companies seen on SugarAI?", "A business software company generated  million in net new revenue selling with SugarAI. A financial services provider grew 60% year over year, and another reached 90% CRM adoption."),
   ("Do you offer SaaS CRM in the UAE?", "Yes. HLB HAMT implements and supports SugarAI for technology and SaaS companies across the UAE and the region."),
  ])))

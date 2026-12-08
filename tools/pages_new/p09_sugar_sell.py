@@ -75,5 +75,6 @@ N.register(N.page(
   ("Which package should we choose?", "It depends on your needs. Advanced+ adds mail and calendar sync, Premier+ adds enrichment and AI meeting prep, and Precision+ adds Sugar Predict. Our consultants recommend the right fit."),
   ("Is Sugar Sell available in the UAE?", "Yes. HLB HAMT implements and supports Sugar Sell for businesses across the UAE and the wider region, in the cloud or on premise."),
  ("Where is Sugar Sell data hosted?", "SugarCloud runs on AWS and keeps your data in its chosen region. Access is protected by SSO through LDAP, SAML or OIDC, multi-factor authentication, role-based access control and encryption at rest and in transit."),
+  ("Can Sugar Sell handle multi-currency and multi-region selling?", "Yes. Sugar Sell supports multiple currencies, price lists and teams, so regional sales teams quote in local currency while leaders see consolidated pipeline and forecasts."),
   ("How long does a Sugar Sell rollout take?", "A focused first phase covers accounts, pipeline, quotes and dashboards, and sellers start using it straight away. ERP data, Sugar Predict and advanced automation are added in later phases as soon as each is ready."),
  ])))

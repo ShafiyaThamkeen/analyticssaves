@@ -85,5 +85,6 @@ N.register(N.page(
   ("How soon do sellers see prompts?", "As soon as the data is connected and prompts are switched on. We then refine them over the first weeks."),
   ("Do you set up Smart Prompts in the UAE?", "Yes. HLB HAMT implements and supports SugarAdvisors and Smart Prompts across the UAE and the region."),
   ("How do Smart Prompts help new sellers?", "New sellers often don't know which accounts to call first or what good follow-up looks like. Smart Prompts show them the next best step on every account and deal, with the reason, so they follow proven practice from their first week instead of learning by trial and error."),
+  ("What results do SugarAI customers see from guided selling?", "SugarAI customers using account insight report an average 7% improvement in win rates. One automotive components manufacturer raised its hit rate by 13%, and a truck dealer's sales reps became 10% more productive once they were better organised and better informed about their accounts."),
   ("Can Smart Prompts work on mobile?", "Yes. Sellers see prompts on the account and deal records in Sugar Mobile, so they can act on them between customer visits, even when they are away from their desk."),
  ])))

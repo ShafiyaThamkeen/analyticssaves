@@ -87,5 +87,6 @@ N.register(N.page(
   ("Can new account owners use snapshots for handovers?", "Yes. A snapshot gives a new owner the full picture of the account, its people and open items in minutes, which makes territory changes and holiday cover much smoother."),
   ("Do snapshots help managers prepare for account reviews?", "Yes. Managers use them to prepare quarterly and annual reviews with trends, open deals and service history in one place, without asking reps to build slides."),
   ("Can we choose what goes into the briefing?", "Yes. HLB HAMT agrees the snapshot content with your sales leaders, such as which fields, products, trends and activity matter most, so every briefing shows what your sellers actually need to discuss."),
+  ("How much preparation time does a snapshot save?", "SugarAI's own example shows meeting prep dropping from about 45 minutes of spreadsheet work to around 5 minutes, with product trends and margin health already in the briefing. That time goes back into customer conversations."),
   ("Do you support SugarAI meeting prep in the UAE?", "Yes. HLB HAMT sets up and supports SugarAI meeting preparation across the UAE and the region."),
  ])))

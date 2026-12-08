@@ -91,5 +91,6 @@ N.register(N.page(
   ("What should we ask about implementation?", "Ask how long it will take to get the CRM running with your systems connected and people trained, what it will cost, and how the vendor or partner will help. Answers vary widely between vendors, so get them in writing."),
   ("Should we try to solve everything before go-live?", "No. Teams that start small and win early see better adoption. Go live with customer data, pipeline, email and ERP context first, then add automation, AI and analytics in later phases."),
   ("Is SugarAI worth including in our shortlist?", "If you are a B2B business with complex, relationship-driven accounts, yes. SugarAI is built around the account, connects to ERP data and gives sellers AI guidance on the next best action."),
+  ("What return can a CRM deliver?", "It depends on fit and adoption. A healthcare technology company that chose SugarAI to replace its CRM saw a 139% return on investment."),
   ("Do you help businesses in the UAE choose a CRM?", "Yes. HLB HAMT supports CRM evaluations for businesses across the UAE and the region."),
  ])))

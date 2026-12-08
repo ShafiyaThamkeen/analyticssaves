@@ -82,5 +82,6 @@ N.register(N.page(
   ("Can you move our existing tickets into Sugar Serve?", "Yes. We migrate open and historical cases, contacts and knowledge articles, and validate them before go-live."),
   ("How does Sugar Serve help us measure service quality?", "Live dashboards show backlog, first-response time, resolution time, SLA status and workload per agent and queue. Managers can drill into any figure to the cases behind it, and the same data is available to account managers on each customer record."),
   ("Is our service data secure?", "Yes. Sugar Serve uses SSO through LDAP, SAML or OIDC, multi-factor authentication, role-based access and encryption at rest and in transit, so each agent sees only the cases and fields their role allows."),
+  ("Can Sugar Serve report on customer satisfaction?", "Yes. Satisfaction results, case volumes and resolution times can be tracked per account, agent and queue, and shown on service dashboards for managers and account owners."),
   ("Is Sugar Serve available in the UAE?", "Yes. HLB HAMT implements and supports Sugar Serve across the UAE and the wider region."),
  ])))

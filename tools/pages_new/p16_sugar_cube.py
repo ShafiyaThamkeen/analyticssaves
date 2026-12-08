@@ -86,5 +86,6 @@ N.register(N.page(
   ("Is Sugar Cube included in SugarAI?", "Sugar Cube is part of SugarAI's AI features. We confirm what is included in your package during the demo."),
   ("How is Sugar Cube different from a chatbot?", "A general chatbot answers from public information. Sugar Cube answers from your own live CRM records, respects your user permissions, and links every answer to the accounts and deals behind it, so you can act on it straight away."),
   ("Can Sugar Cube help with forecasting and pipeline reviews?", "Yes. Managers ask for pipeline by stage, deals closing this month or deals that have slipped, and get the answer before or during the review. Every figure links back to the deals, so the team can discuss specifics, not totals."),
+  ("How much time can plain-language answers save?", "Teams that replace manual reports with answers inside SugarAI save real time. One food and beverage wholesaler cut the time it spent on data analysis and reporting by around 20%, and managers spend review time on decisions rather than building spreadsheets."),
   ("Do you support Sugar Cube in the UAE?", "Yes. HLB HAMT sets up and supports Sugar Cube for businesses across the UAE and the region."),
  ])))

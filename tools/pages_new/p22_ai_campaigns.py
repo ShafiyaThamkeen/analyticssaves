@@ -90,5 +90,6 @@ N.register(N.page(
   ("Can landing pages be personalised too?", "Yes. Sugar Market landing pages and forms can carry the visitor's context, pre-fill known details and update the CRM on submit, so the experience stays consistent from email to page to sales follow-up."),
   ("How many segments should we start with?", "Usually three to five that matter most, such as key industries or customer stages. We add more once the first campaigns show which audiences respond best, so the work stays manageable for your team."),
   ("Does personalisation work in more than one language?", "Yes. Templates can carry content in different languages, and segments can use a language or region field, so contacts receive the version that suits them."),
+  ("What results do Sugar Market customers report?", "SugarAI customers using Sugar Market report 95% quicker campaign creation, 50% less team workload and 25% higher click-through rates, because targeted segments and reusable templates replace slow manual work."),
   ("Do you offer this in the UAE?", "Yes. HLB HAMT implements and supports SugarAI personalised marketing across the UAE and the region."),
  ])))

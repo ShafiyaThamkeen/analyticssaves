@@ -88,5 +88,6 @@ N.register(N.page(
   ("Can the AI drafts match our tone and templates?", "Yes. Sellers edit every draft before sending, and HLB HAMT sets up approved email templates and signatures, so follow-ups stay consistent with your brand while the AI handles the first version."),
   ("What happens to meetings with several customer contacts?", "Sugar Connect matches meeting attendees to contacts and accounts in SugarAI, so the transcript and summary land on the right account. Where a meeting covers more than one account, the seller can choose where it is saved."),
   ("Does it work on mobile?", "Yes. Synced emails, meetings and summaries are visible on the account in Sugar Mobile."),
+  ("How much time can automated follow-up save?", "Automating emails, follow-ups and activity logging frees up real time. One healthcare services company saved 20 hours a week through marketing and sales automation in SugarAI, time its team now spends with customers instead of on routine admin work."),
   ("Do you support Sugar Connect+ in the UAE?", "Yes. HLB HAMT sets up and supports Sugar Connect and Connect+ across the UAE and the region."),
  ])))

@@ -91,5 +91,6 @@ N.register(N.page(
   ("Do shared mailboxes work with SugarAI?", "Yes. Shared inboxes such as sales or support addresses can be connected, so customer emails sent to a team address are saved on the right account and, for service teams, can create or update cases in Sugar Serve."),
   ("What happens to emails with people who are not in the CRM?", "They stay in the inbox. Sync rules save emails with known business contacts, and the seller can choose to add a new contact to SugarAI from the inbox when a new person joins the conversation."),
   ("Do managers see their team's emails?", "Managers see emails and meetings logged on the accounts and deals they can access, based on SugarAI roles. Private emails and accounts outside their team stay hidden."),
+  ("Does inbox integration improve team efficiency?", "Yes. When emails, meetings and follow-ups are captured automatically, sellers spend less time on admin. SugarAI customers report efficiency gains of around 40%, and one team saved 20 hours a week through automation."),
   ("Do you offer this integration in the UAE?", "Yes. HLB HAMT sets up and supports SugarAI integration with Microsoft 365 and Google Workspace across the UAE and the region."),
  ])))

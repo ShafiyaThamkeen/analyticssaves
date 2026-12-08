@@ -2,7 +2,7 @@ SugarAI CRM Buyer's Guide - page package
 ==================================================
 
 SugarAI CRM - CRM Buyer's Guide.docx
-    Page copy in the HLB HAMT sub-page format (metadata, 13 sections, FAQ last).
+    Page copy in the HLB HAMT sub-page format (metadata, 12 sections, FAQ last).
 
 sugarai-buyers-guide.html
     Standalone HTML preview of the page, laid out like the existing hlbhamt.com SugarAI pages.

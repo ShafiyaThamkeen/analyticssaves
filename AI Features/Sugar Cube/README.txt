@@ -2,7 +2,7 @@ SugarAI Sugar Cube - page package
 ==================================================
 
 SugarAI CRM - Sugar Cube.docx
-    Page copy in the HLB HAMT sub-page format (metadata, 13 sections, FAQ last).
+    Page copy in the HLB HAMT sub-page format (metadata, 12 sections, FAQ last).
 
 sugarai-sugar-cube.html
     Standalone HTML preview of the page, laid out like the existing hlbhamt.com SugarAI pages.

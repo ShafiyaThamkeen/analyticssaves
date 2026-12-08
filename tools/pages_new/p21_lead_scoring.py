@@ -90,5 +90,6 @@ N.register(N.page(
   ("How long before predictive scoring is accurate?", "Predictive scoring needs a history of won and lost deals to learn from. Where that history is thin, we start with clear fit and engagement rules, then add predictive scoring as more deals close in SugarAI."),
   ("Can sellers see why a lead scored high?", "Yes. Sellers can see the fit details and the recent actions behind each score, so they know what the lead cares about before they call."),
   ("Does lead scoring work with imported leads?", "Yes. Leads imported from events, lists or other systems are scored as soon as they enter SugarAI, and their scores update as they engage."),
+  ("What conversion rates do SugarAI customers achieve?", "Results vary by business, but one manufacturer managing every lead in SugarAI converts 45% of leads into opportunities while handling around 200 new leads a month."),
   ("Do you offer AI lead scoring in the UAE?", "Yes. HLB HAMT implements and supports SugarAI lead scoring across the UAE and the region."),
  ])))

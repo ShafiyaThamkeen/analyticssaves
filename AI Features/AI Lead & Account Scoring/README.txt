@@ -2,7 +2,7 @@ SugarAI AI Lead Scoring - page package
 ==================================================
 
 SugarAI CRM - AI Lead Scoring.docx
-    Page copy in the HLB HAMT sub-page format (metadata, 13 sections, FAQ last).
+    Page copy in the HLB HAMT sub-page format (metadata, 12 sections, FAQ last).
 
 sugarai-lead-scoring.html
     Standalone HTML preview of the page, laid out like the existing hlbhamt.com SugarAI pages.

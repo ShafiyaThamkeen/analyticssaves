@@ -2,7 +2,7 @@ SugarAI AI Meeting Preparation - page package
 ==================================================
 
 SugarAI CRM - AI Meeting Preparation.docx
-    Page copy in the HLB HAMT sub-page format (metadata, 13 sections, FAQ last).
+    Page copy in the HLB HAMT sub-page format (metadata, 12 sections, FAQ last).
 
 sugarai-meeting-prep.html
     Standalone HTML preview of the page, laid out like the existing hlbhamt.com SugarAI pages.
