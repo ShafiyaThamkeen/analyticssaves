@@ -1,0 +1,199 @@
+# SugarAI CRM Products Suite
+URL: /what-we-offer/customer-relationship-management-crm/sugarai-crm-implementation/sugar-crm-products-suite/
+! Restructured into the HAMT section format (the original docx had no section numbers).
+! "Four Pillars" corrected to SugarAI's four core products: Sugar Sell, Sugar Predict, Sugar Market and Sugar Serve. Sugar Predict added; it was missing.
+! "SugarPredict" lead-scoring description and the separate "Revenue Intelligence (sales-i)" block replaced with the correct Sugar Predict description.
+! "Generative AI", "Sentiment Analysis" and "GPT" replaced with the AI features SugarAI documents: Smart Prompts, Sugar Advisors, Sugar Cube, Meeting Preparation, AI Analytics, AI Summaries, Mobile Smart Notes, AI in Sugar Connect.
+! New packages section (Standard+, Advanced+, Premier+, Precision+), without prices.
+! Sugar Enterprise wording softened: "unlimited API calls" and "full source code access" removed (not in the SugarAI documents).
+! Unsourced claims removed: "80% more accurate", "91% of CRM data incomplete", "fraction of the cost", Nucleus Research 2025.
+! Duplicate FAQ removed. All "SugarCRM" changed to SugarAI.
+
+## Section 1 | Intro with call button [UPDATED]
+### SugarAI CRM Products Suite
+### Meet SugarAI: The AI-Powered CRM Built for Precision Selling
+SugarAI, formerly SugarCRM, brings AI-driven guidance, automated workflows and a complete customer view into one platform, implemented end to end by HAMT Infotech.
+"Your CRM should work the way your business works, not the other way around."
+Customer relationships are the heartbeat of every business. Yet many companies in the UAE and the Middle East still spread customer data across spreadsheets, email chains and isolated systems, while the richest buying signals sit unused in their ERP. The result is missed opportunities, uneven customer experiences and revenue that quietly slips away. SugarAI closes that gap by turning CRM and ERP data into clear, daily guidance for every seller.
+> Explore SugarAI | Book a Free Demo
+
+## Section 2 | Services list (Quick-link scroll) [UPDATED]
+- Sugar Sell
+- Sugar Predict
+- Sugar Market
+- Sugar Serve
+- Sugar Connect
+- CRM Consulting Services
+- CRM Implementation
+- CRM Integration
+
+## Section 3 | Significance [UPDATED]
+### The HAMT Infotech Advantage: Dual AI Intelligence
+HAMT Infotech is a SugarAI partner in the UAE, delivering complete CRM solutions that change how businesses attract, retain and grow their customers. We bring deep CRM know-how together with industry knowledge in finance, real estate, hospitality, trading and professional services.
+We combine SugarAI's built-in AI with Microsoft Power BI analytics to create a dual intelligence layer: SugarAI guides sellers to the next best action inside the CRM, while Power BI gives leadership enterprise-wide reporting across CRM, ERP and finance data.
+
+## Section 4 | Services: What We Offer [UPDATED]
+### Four Core Products, One Customer Platform
+SugarAI does not box you into a one-size-fits-all solution. Start with the product you need now and add more as you grow. Used together, the products share one customer database and the same AI guidance.
+- Grow Existing Accounts (Sugar Sell): focus every seller on the accounts and deals that matter, with Smart Prompts and Sugar Cube guiding the next move.
+- Uncover Hidden Revenue (Sugar Predict): turn ERP order and invoice history into cross-sell, upsell and churn alerts.
+- Market with Precision (Sugar Market): run targeted campaigns, nurture leads and score engagement at account level.
+- Deliver Exceptional Service (Sugar Serve): resolve cases faster with omnichannel support, self-service and complete customer context.
+
+## Section 5 | Solution Portfolio: SugarAI Product Capabilities [UPDATED]
+### Sugar Sell: The Seller's Precision Selling Hub
+- Account and contact management with a complete customer view
+- Lead, opportunity, pipeline and quote management
+- Smart Prompts and Sugar Advisors for next best action guidance
+- Sugar Cube AI Assistant and Meeting Preparation
+- AI Analytics and AI Summaries
+- Forecasting and pipeline visibility
+- Business process management (workflow automation)
+- Smart Guides (Sugar Automate) for guided selling processes
+- Sugar Connect mail and calendar integration (Microsoft 365, Google)
+- Smart Maps geo mapping and Sugar Hint data enrichment and news feed
+- Mobile app with Mobile Smart Notes (iOS and Android)
+- Multiple account owners and multiple shipping addresses per account
+### Sugar Predict (formerly sales-i): Sales Insights from Your ERP
+- Connects to your ERP, with no re-platforming
+- Cross-sell and upsell recommendations powered by AI and machine learning
+- Early churn signals when order volume or frequency drops
+- Optimal reorder windows and purchase mix analysis
+- White space analysis across products, regions and reps
+- Account hierarchy support with parent and child roll-ups
+- Multi-currency support aligned to ERP exchange rates
+- One-click account snapshots and sales decks with purchase history
+- Direct conversion of recommendations into Sugar Sell opportunities
+### Sugar Market: Marketing Automation
+- Multi-channel campaign management and nurture journeys
+- Email builder with templates and testing
+- Landing pages and web forms
+- AI-driven lead and account scoring
+- Event and webinar management
+- Social and search engagement tools
+- Multi-brand campaigns from a single instance
+- Campaign ROI and attribution reporting
+### Sugar Serve: Customer Service
+- Case management with automated routing and escalation
+- Omnichannel service: voice, chat, email, messaging and portal
+- Self-service portal and knowledge base
+- SLA configuration and monitoring
+- Sugar BPM for automating repetitive service steps
+- Service console with a unified customer view
+- Sugar Cube and AI Analytics for service teams
+### Sugar Connect: CRM in Your Inbox
+- Account and contact summaries inside your email client
+- AI-drafted replies based on account and email history
+- Zoom and Microsoft Teams transcripts filed to the customer record (Connect+)
+
+## Section 6 | Deployment options [UPDATED]
+### SugarCloud and On-Premise Deployment
+SugarCloud is SugarAI's fully managed cloud environment, with continuous updates and no infrastructure to maintain. For organisations with strict data-control requirements, SugarAI also supports on-premise deployment through Sugar Enterprise. HAMT Infotech helps you choose the right model and supports migration from on-premise Sugar installations to SugarCloud.
+
+## Section 7 is not required
+
+## Section 8 is not required
+
+## Section 9 | Our capabilities: AI [UPDATED]
+### Intelligent CRM That Thinks, Guides and Acts
+SugarAI puts AI to work where sellers spend their day. Instead of another dashboard, it tells each rep what to do next and why.
+### Smart Prompts and Sugar Advisors
+Purpose-built advisors analyse territory, account, opportunity and ERP data and deliver Smart Prompts that point sellers to the right customers and next steps.
+### Sugar Cube AI Assistant
+A plain-language conversation with your CRM. Explore why a recommendation surfaced, review pipeline and account history, and ask follow-up questions.
+### Meeting Preparation
+Account context, gaps, open opportunities and recommended next steps, assembled before every customer call.
+### AI Analytics
+Ask for sales or service insights in plain language and get instant charts and summaries.
+### AI Summaries
+Living summaries of every account and contact, always up to date.
+### Mobile Smart Notes
+Photograph notes or whiteboards after a meeting; SugarAI files them to the right record and summarises them.
+### Sugar Predict Recommendations
+AI and machine learning models score product pairings and customer cohorts to recommend fewer, higher-value cross-sell and upsell actions.
+
+## Section 10 | Packages [NEW]
+### SugarAI Packages
+SugarAI's Sugar Sell packages make it clear which capabilities come with each tier.
+- Standard+: complete sales cycle management, workflow automation, analytics and mobile.
+- Advanced+: everything in Standard+, plus Sugar Connect, Smart Maps, AI Summaries, Smart Prompts, Sugar Cube AI Assistant, AI Analytics and Meeting Preparation.
+- Premier+: everything in Advanced+, plus Sugar Hint, Smart Guides (Sugar Automate) and Discover.
+- Advanced Precision+ and Premier Precision+: Sugar Sell bundled with Sugar Predict for ERP-powered retention, cross-sell and reorder intelligence.
+HAMT Infotech recommends the right package and helps you scale as your needs grow.
+
+## Section 11 | Why choose [UPDATED]
+### The Value of SugarAI CRM
+Independent analysts, real users and measurable business outcomes tell the story better than any feature checklist.
+- SugarAI named a Leader in sales force automation for 2026
+- 4,000+ customers and more than 1 million users in 120+ countries
+- 180+ ERP integrations
+- 96% customer satisfaction
+(Figures as published by SugarAI.)
+
+## Section 12 | Industries we focus on [UPDATED]
+### CRM Solutions by Industry (as card links)
+Every industry has its own customer engagement patterns. We configure SugarAI to match the workflows, compliance needs and growth goals of each sector.
+- CRM for Retail
+- CRM for Manufacturing
+- CRM for Trading and Distribution
+- CRM for Logistics
+- CRM for Hospitality
+- CRM for Education
+- CRM for BFSI
+- CRM for Real Estate
+
+## Section 13 is not required
+
+## Section 14 | Process [UPDATED]
+### Our CRM Engagement Approach (as infographic)
+HAMT Infotech delivers complete SugarAI consulting services across strategy, implementation, customization, integration, training and managed support for organisations across the UAE and the Middle East.
+- CRM Strategy & Roadmap
+- SugarAI CRM Implementation
+- CRM Customization & Development
+- CRM Integration Services
+- Data Migration & Cleansing
+- CRM Training & Adoption
+- Managed CRM Support
+
+## Section 15 | Migration [UPDATED]
+### Switching to SugarAI? We Make Migration Smooth
+Already using another CRM, or running Sugar on-premise? HAMT Infotech moves your data, maps your processes and validates every record so your teams start on SugarAI with clean, trusted information. We migrate from:
+- Salesforce
+- HubSpot
+- Microsoft Dynamics
+- Zoho CRM
+- Oracle CRM
+- On-premise Sugar (to SugarCloud)
+- Spreadsheets
+
+## Section 16 is not required
+
+## Section 17 | Case study [NEW]
+### Customer Story: Sugar Predict
+Country Fare Foodservice, one of the UK's leading food and beverage wholesalers, uses Sugar Predict to spot shifts in customer buying habits early. SugarAI reports 40% additional revenue from existing customers, 21% overall company growth and 20% efficiency gains from automated reports.
+
+## Section 18 is not required
+
+## Section 19 | Call box
+### See SugarAI with Your Own Data
+> Book a Free Demo
+
+## Section 20 | Insights
+
+## Section 21 | Client testimonials
+
+## Section 22 | FAQs [UPDATED]
+Q: Do I need to buy Sugar Sell, Predict, Market and Serve together?
+A: No. Each product can be purchased on its own. Many clients start with Sugar Sell and add Sugar Predict, Sugar Market or Sugar Serve as their needs grow. Used together, they share one customer database, which makes collaboration and hand-offs easier.
+Q: What AI features does SugarAI include?
+A: Sugar Sell Advanced+ and Premier+ include Smart Prompts, Sugar Cube AI Assistant, Meeting Preparation, AI Summaries and AI Analytics. Sugar Predict adds AI recommendations from ERP data, and Sugar Market adds AI-driven lead and account scoring.
+Q: What is the difference between Sugar Sell and Sugar Predict?
+A: Sugar Sell manages accounts, pipeline and selling activity using CRM data. Sugar Predict, formerly sales-i, reads ERP order and invoice data to show what customers actually buy, then recommends cross-sell, upsell and retention actions inside Sugar Sell.
+Q: Is SugarAI available in the cloud and on-premise?
+A: Yes. SugarCloud is the fully managed cloud option. Sugar Enterprise supports on-premise deployment for organisations with strict data-control needs. We help you choose and can migrate on-premise installations to SugarCloud.
+Q: How does SugarAI handle data security?
+A: SugarAI uses a defence-in-depth security framework with role-based access, audit logging and encryption. HAMT Infotech configures roles, teams and visibility rules to match your governance and data protection requirements.
+Q: Do I need a data scientist to use SugarAI's AI?
+A: No. The AI works inside everyday screens. Sellers receive Smart Prompts and ask Sugar Cube questions in plain language, with no models to build or reports to write.
+Q: Does SugarAI offer a mobile app?
+A: Yes. SugarAI's iOS and Android apps give field teams access to accounts, deals and activities, and Mobile Smart Notes files photos of notes and whiteboards straight to the right record.
