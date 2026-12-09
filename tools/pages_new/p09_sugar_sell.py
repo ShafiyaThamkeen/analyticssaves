@@ -26,7 +26,7 @@ N.register(N.page(
      ("Quotes and product catalog", "Build quotes from a shared catalog with price lists and discounts, then convert accepted quotes into orders."),
      ("Forecasting", "Rep, manager and team forecasts roll up from live pipeline data, with commit and best-case views."),
      ("Activities, email and calendar", "Calls, meetings, tasks and emails log against the right account. Advanced+ adds mail and calendar integration."),
-     ("Mobile selling", "Sugar Mobile gives field sellers accounts, notes and next steps on the road, with offline access and MDM support.")]),
+     ("Mobile selling", "Sugar Mobile gives field sellers accounts, notes and next steps on the road, with MDM support.")]),
   B("items", "AI in Sugar Sell", "AI built in", "The AI tools sellers use every day",
     "SugarAI combines predictive, generative and sentiment AI inside the same screens sellers already work in.",
     [("SugarAdvisors and Smart Prompts", "Context-aware prompts suggest the next best action, such as calling a quiet account, sending a quote follow-up or bringing in a manager."),

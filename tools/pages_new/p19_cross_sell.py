@@ -28,7 +28,7 @@ N.register(N.page(
      ("Upsell signals", "Highlights accounts with growing spend or engagement that are ready for a larger range or contract."),
      ("Smart Prompts", "Turns each opportunity into a next best action on the account, with the reason.")]),
   B("items", "How it works", "Behind the alerts", "The data behind each recommendation",
-    "Recommendations come from real buying behaviour, not guesswork.",
+    "Recommendations come from real buying behavior, not guesswork.",
     [("ERP order history", "Products, quantities, dates and values from your ERP through Sugar Predict."),
      ("Product groups", "Categories and related products, so suggestions make commercial sense."),
      ("Customer segments", "Similar accounts by industry, size or region for comparison."),
@@ -87,7 +87,7 @@ N.register(N.page(
   ("Can we exclude products or accounts?", "Yes. HLB HAMT can set rules to leave out discontinued lines, restricted products or accounts managed under special agreements, so every suggestion is one your sellers can actually make."),
   ("How does this help account expansion?", "Account expansion depends on knowing what each customer could buy next. SugarAI shows that for every account every day, so expansion is part of normal selling, not an annual exercise."),
   ("Can marketing use the same insight?", "Yes. Segments built from basket gaps and similar-customer buys can feed Sugar Market campaigns, so marketing and sales promote the same products to the same accounts at the same time."),
-  ("Does it work on mobile?", "Yes. Reps see cross-sell alerts and account buying history in Sugar Mobile, with offline access, so they can raise the right product during a customer visit."),
+  ("Does it work on mobile?", "Yes. Reps see cross-sell alerts and account buying history in Sugar Mobile, so they can raise the right product during a customer visit."),
   ("Is this account expansion software?", "Yes. SugarAI's cross-sell recommendations and upsell alerts work as account expansion software inside the CRM, so growth chances appear on the account record."),
   ("Do you offer this in the UAE?", "Yes. HLB HAMT implements and supports SugarAI cross-sell and upsell across the UAE and GCC."),
  ])))

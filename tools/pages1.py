@@ -115,7 +115,7 @@ IMPLEMENTATION = {
     ("fields", [
         ("Eyebrow", "Proven"),
         ("H2", "Results businesses report on SugarAI"),
-        ("Intro", "SugarAI is used by thousands of mid-sized and enterprise businesses worldwide."),
+        ("Intro", "SugarAI is an enterprise AI CRM used by thousands of businesses worldwide."),
     ]),
     ("sub", "Stat row:"),
     STATS_GENERAL,

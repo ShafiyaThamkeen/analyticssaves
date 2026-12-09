@@ -31,7 +31,7 @@ N.register(N.page(
     "Smart Prompts combine your CRM data with AI to choose the most useful next step.",
     [("Account and deal data", "Stages, amounts, dates, products and owners on every record."),
      ("Activity signals", "Emails, meetings, calls and tasks, including Zoom and Teams transcripts through Sugar Connect."),
-     ("Buying behaviour", "With Sugar Predict, order and invoice history from your ERP."),
+     ("Buying behavior", "With Sugar Predict, order and invoice history from your ERP."),
      ("Service history", "Open cases from Sugar Serve, so sellers know about issues before they call."),
      ("Your sales process", "Prompts follow the stages and rules your business uses."),
      ("Seller feedback", "Sellers act on or dismiss prompts, which keeps guidance relevant.")]),
