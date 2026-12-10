@@ -19,13 +19,7 @@ URL: /what-we-offer/customer-relationship-management-crm/
 
 ## Section 3 | Significance (WHY US)
 ### Turn Every Customer Interaction into a Business Opportunity
-Customer expectations are evolving, but many businesses still struggle with disconnected data, inconsistent customer experiences, and limited visibility across sales, marketing, and service teams. At HAMT Infotech, we help organisations build intelligent CRM ecosystems that bring people, processes, and customer insights together, enabling stronger relationships, faster decisions, and sustainable business growth.
-With SugarAI, your CRM does more than store records. It reads your CRM, ERP and market data, highlights the accounts and deals that need attention, and recommends what to do next, inside the screens your teams already use.
-- Know which accounts and deals deserve attention today
-- Spot customers who are buying less before they leave
-- Find cross-sell and upsell opportunities hidden in order history
-- Prepare for every meeting in minutes, not hours
-- Get answers about pipeline and performance in plain language
+Customer expectations are evolving, but many businesses still struggle with disconnected data, inconsistent customer experiences, and limited visibility across sales, marketing, and service teams. At HAMT Infotech, we help organisations build intelligent CRM ecosystems on SugarAI, the AI-powered CRM that brings people, processes, and customer insights together. SugarAI reads your CRM, ERP and market data, highlights the accounts and deals that need attention, and recommends the next best action, enabling stronger relationships, faster decisions, and sustainable business growth.
 > Explore CRM Services | Talk to Our CRM Experts
 
 ## Section 4 | Services (Our CRM Services)
