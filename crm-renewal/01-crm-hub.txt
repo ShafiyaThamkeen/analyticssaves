@@ -1,15 +1,12 @@
 # CRM Hub (Customer Relationship Management)
 URL: /what-we-offer/customer-relationship-management-crm/
 ! All live content is kept. Additions present SugarAI as the AI-powered CRM.
-! Added: an intro line on SugarAI, the SugarAI product suite, a SugarAI AI features section, how SugarAI works, use cases, industries, process, benefits, technology, a case study and four more FAQs.
+! Added: the SugarAI product suite, a SugarAI AI features section, how SugarAI works, use cases, industries, process, benefits, technology, a case study and four more FAQs.
 ! Added one line of supporting text under each of the five "Why Choose" headings, which had none.
 ! Naming only: "SugarCRM Partner" becomes "SugarAI Partner".
 
-## Section 1 | Intro with call button
+## Section 1 | Page title (no intro section on this page)
 ### Customer Relationship Management (CRM)
-### AI-Powered CRM with SugarAI
-SugarAI, formerly SugarCRM, is the AI-powered CRM that guides every seller to the next best action. HAMT Infotech plans, implements, integrates and supports SugarAI for businesses across the UAE and GCC.
-> Book a Free Demo
 
 ## Section 2 | Services list
 - SugarAI CRM Implementation
