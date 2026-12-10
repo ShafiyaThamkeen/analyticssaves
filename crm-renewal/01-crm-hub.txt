@@ -1,14 +1,15 @@
 # CRM Hub (Customer Relationship Management)
 URL: /what-we-offer/customer-relationship-management-crm/
-! All live content is kept. Additions present SugarAI as the AI-powered CRM.
-! Added: the SugarAI product suite, a SugarAI AI features section, how SugarAI works, use cases, industries, process, benefits, technology, a case study and four more FAQs.
-! Added one line of supporting text under each of the five "Why Choose" headings, which had none.
+! Every section now follows the layout of its section in the HAMT content structure doc. All live content is kept.
+! Added SugarAI content, presented as the AI-powered CRM: integration infographic, product portfolio, AI capabilities with SugarAI's published figures, use cases, industries with descriptions, complimentary-services call box, process, benefits, technology, case study and four FAQs.
+! Services (4) are now a tab list: each service has a short description and key points, as the structure doc shows.
+! Why choose (11) follows the doc: intro paragraph on the left, the five live points as titles on the right.
 ! Naming only: "SugarCRM Partner" becomes "SugarAI Partner".
 
-## Section 1 | Page title (no intro section on this page)
+## Section 1 | Intro section with call button (not used: page title only)
 ### Customer Relationship Management (CRM)
 
-## Section 2 | Services list
+## Section 2 | Services list (scrolling strip)
 - SugarAI CRM Implementation
 - CRM Customization & Development
 - CRM Integration Services
@@ -17,64 +18,113 @@ URL: /what-we-offer/customer-relationship-management-crm/
 - CRM Strategy & Roadmap
 - Managed CRM Support
 
-## Section 3 | Significance (WHY US)
+## Section 3 | The Significance (image left, text right)
+Label: WHY US
 ### Turn Every Customer Interaction into a Business Opportunity
 Customer expectations are evolving, but many businesses still struggle with disconnected data, inconsistent customer experiences, and limited visibility across sales, marketing, and service teams. At HAMT Infotech, we help organisations build intelligent CRM ecosystems on SugarAI, the AI-powered CRM that brings people, processes, and customer insights together. SugarAI reads your CRM, ERP and market data, highlights the accounts and deals that need attention, and recommends the next best action, enabling stronger relationships, faster decisions, and sustainable business growth.
 > Explore CRM Services | Talk to Our CRM Experts
 
-## Section 4 | Services (Our CRM Services)
+## Section 4 | Services: What We Offer (tab list on the left, detail card on the right)
+Label: OUR CRM SERVICES
 ### Comprehensive CRM Services for Every Stage of Your Journey
 Whether you're planning your CRM strategy, implementing a new platform, or enhancing an existing one, our experts provide comprehensive services that support every phase of your CRM transformation. Explore our services.
-### CRM Strategy & Roadmap
+### 01. CRM Strategy & Roadmap
 Assess your customer processes and define a phased SugarAI roadmap, including where AI will add the most value.
-### SugarAI CRM Implementation
+- Current state assessment
+- Business requirement discovery
+- Gap analysis
+- CRM vision and target operating model
+- Phased SugarAI roadmap
+### 02. SugarAI CRM Implementation
 Deploy Sugar Sell, Sugar Predict, Sugar Market and Sugar Serve with an approach sized to your users, processes and integrations.
-### CRM Customization & Development
+- Requirements and fit-gap analysis
+- SugarAI configuration and AI feature setup
+- Data migration and system integration
+- Training, go-live support and hypercare
+### 03. CRM Customization & Development
 Tailor modules, workflows, layouts and dashboards using SugarAI's no-code and low-code tools, with code only where needed.
-### CRM Integration Services
+- Custom modules, fields and layouts
+- Workflow and approval automation
+- Dashboards and reports
+- Studio and Module Builder development
+- Role-based access and security
+### 04. CRM Integration Services
 Connect SugarAI with ERP, finance, email, marketing and line-of-business systems through native connectors and REST APIs.
-### Data Migration & Cleansing
+- ERP integration
+- Accounting tool integration
+- Email and collaboration platforms
+- Marketing platforms
+- REST API and custom application integration
+### 05. Data Migration & Cleansing
 Move clean, validated data from legacy CRMs and spreadsheets so SugarAI's AI starts with information you can trust.
-### CRM Training & Adoption
+- Legacy CRM and spreadsheet migration
+- Data cleansing and standardisation
+- Deduplication and master records
+- Field and relationship mapping
+- Validation and reconciliation
+### 06. CRM Training & Adoption
 Role-based training that helps sellers, managers and admins use Smart Prompts, Sugar Cube and AI Analytics every day.
-### Managed CRM Support
+- Training for sales, marketing, service and admin teams
+- Hands-on workshops
+- User guides and process documentation
+- Super-user enablement
+- Post-go-live hypercare
+### 07. Managed CRM Support
 Ongoing administration, health checks, release adoption and optimisation after go-live.
-> Know More
+- Post-go-live support
+- Performance monitoring
+- Bug fixes and issue resolution
+- Health checks, upgrades and release support
+- Continuous optimisation
+> Request a Callback | Know More
 
-## Section 5 | Solution Portfolio [NEW]
-### The SugarAI Product Suite
+## Section 5 | Solution Portfolio (product cards) [NEW]
+Label: SUGARAI PRODUCTS
+### Our SugarAI Solutions Portfolio
 SugarAI brings four core products together on one platform, so sales, marketing and service teams share the same customer data and the same AI guidance.
 ### Sugar Sell
-The seller's precision selling hub: pipeline, account and quote management with Smart Prompts, Sugar Cube and AI Analytics guiding every rep to the next best move.
-### Sugar Predict (formerly sales-i)
-ERP-powered sales intelligence that reads order and invoice history to flag cross-sell gaps, slipping accounts and reorder windows, delivered inside Sugar Sell.
+Tag: Precision selling
+Pipeline, account and quote management with Smart Prompts, Sugar Cube and AI Analytics guiding every rep to the next best move.
+### Sugar Predict
+Tag: ERP-powered insights (formerly sales-i)
+Reads order and invoice history to flag cross-sell gaps, slipping accounts and reorder windows, delivered inside Sugar Sell.
 ### Sugar Market
-Marketing automation for campaigns, nurture journeys, landing pages, forms, events and AI-driven lead scoring.
+Tag: Marketing automation
+Campaigns, nurture journeys, landing pages, forms, events and AI-driven lead scoring.
 ### Sugar Serve
-Customer service with case management, omnichannel support, a self-service portal, knowledge base, SLA tracking and AI assistance for faster resolution.
-> View the SugarAI Products Suite
+Tag: Customer service
+Case management, omnichannel support, self-service portal, knowledge base and SLA tracking.
+> Learn more
 
-## Section 6 | How SugarAI works (Infographic) [NEW]
-### From Data to Context to Guidance
-- Unified data: CRM, ERP and market data brought together on Sugar's Precision Data Platform
-- Intelligent reasoning: the Sugar Advisor engine turns raw data into insight
-- Next action guidance: Sugar Advisors deliver Smart Prompts that tell sellers what to do next and why
+## Section 6 | Our Integration Services (infographic) [NEW]
+### SugarAI at the Centre of Your Business Systems
+SugarAI connects with the systems your teams already use, so CRM, ERP and communication data work together and feed SugarAI's AI.
+- ERP Systems: SAP, Oracle, NetSuite, Microsoft Dynamics 365
+- Email and Collaboration: Microsoft 365, Google Workspace, Zoom, Microsoft Teams
+- Accounting Tools: Tally, QuickBooks
+- Marketing and Business Apps: Sugar Market, REST API integrations
 
-## Section 7 | What we integrate (not used)
+## Section 7 | What we integrate (not used on this page)
 
-## Section 8 | Certification (Our CRM Partnership)
+## Section 8 | Certification (badge carousel)
+Label: OUR CRM PARTNERSHIP
 ### Delivering Intelligent CRM with SugarAI
 As an Elite SugarAI Authorised Partner, we help organisations unlock the full potential of AI-powered CRM through expert consulting, implementation, customisation, integration, and long-term support. Together, we deliver intelligent customer engagement solutions that enable businesses to work smarter, respond faster, and build lasting customer relationships.
-### SugarAI Partner
+- SugarAI Partner (badge)
 > Enquire now
 
-## Section 9 | Our capabilities: SugarAI AI features [NEW]
+## Section 9 | Our capabilities (figures on the left, expandable list on the right) [NEW]
+Label: WHY SUGARAI
 ### AI Built into Every Step of the Customer Journey
-SugarAI's AI works inside the screens your teams already use. No data scientists, no separate tools.
+SugarAI's AI works inside the screens your teams already use, guiding every seller from data to context to the next best action. Figures as published by SugarAI:
+- 4,000+ | Customers
+- 120+ | Countries
+- 180+ | ERP integrations
+- 96% | Customer satisfaction
 ### Smart Prompts and Sugar Advisors
 Sugar Advisors analyse territory, account, opportunity and ERP data and deliver Smart Prompts: specific recommendations showing sellers which customers and deals need attention and what to do next.
 ### Sugar Cube AI Assistant
-Ask your CRM questions in plain language. Explore the context behind each recommendation, pipeline dynamics, account history and opportunities without clicking through screens and reports.
+Ask your CRM questions in plain language and explore the context behind each recommendation, pipeline and account history without clicking through screens and reports.
 ### Meeting Preparation
 Before every call, SugarAI brings together account history, open opportunities, key contacts, gaps and recommended next steps.
 ### AI Analytics
@@ -92,7 +142,7 @@ AI and machine learning models read ERP buying patterns to recommend cross-sell 
 ### AI-Powered Marketing
 Sugar Market scores leads and accounts as they engage and personalises nurture journeys.
 
-## Section 10 | Use cases [NEW]
+## Section 10 | Use case (three image cards) [NEW]
 ### SugarAI in Action
 ### Grow Existing Accounts
 Reps receive a daily list of accounts ranked by revenue opportunity, including customers who buy one product line but not the related ones.
@@ -101,72 +151,115 @@ When a customer's order cadence stretches or volumes drop, SugarAI raises an ale
 ### Prepare Every Meeting in Minutes
 A field rep asks Sugar Cube for account history, open deals, recent issues and recommended talking points on the way to a visit.
 
-## Section 11 | Why choose
+## Section 11 | Why choose (intro on the left, icon points on the right)
 ### Why Choose HAMT Infotech
-### End-to-End CRM Expertise
-Strategy, implementation, integration, migration, training and support from one SugarAI partner.
-### AI-Driven Customer Engagement
-We configure Smart Prompts, Sugar Cube, AI Analytics and Sugar Predict so your teams use AI from day one.
-### Scalable & Future-Ready Solutions
-SugarAI grows with you, from a first sales team to sales, marketing and service on one platform.
-### High User Adoption & Change Management
-Role-based training and adoption tracking so people use the system, not work around it.
-### Focused on Measurable Business Outcomes
-Every engagement is tied to clear goals such as revenue growth, retention and time saved.
+We help you get real value from SugarAI: the right AI features configured, your systems connected, and your teams using CRM every day. [NEW]
+- End-to-End CRM Expertise
+- AI-Driven Customer Engagement
+- Scalable & Future-Ready Solutions
+- High User Adoption & Change Management
+- Focused on Measurable Business Outcomes
 
-## Section 12 | Industries we focus on [NEW]
+## Section 12 | Industry We Focus On (expanding image panels) [NEW]
+Label: INDUSTRY SOLUTIONS
 ### Industries We Focus On
-SugarAI is built for relationship-driven businesses where much of the revenue comes from existing customers. We configure SugarAI for:
-- Manufacturing
-- Trading & Distribution
-- Retail
-- Logistics
-- Hospitality
-- Education
-- BFSI
-- Real Estate
+### Manufacturing
+Connect distributor, quote and ERP order data so sales can see what each account buys and where it is slipping.
+### Trading & Distribution
+Spot reorder gaps and cross-sell openings across large customer books with Sugar Predict.
+### Retail
+Bring store, online and service interactions into one customer profile for personalised engagement.
+### Logistics
+Manage shipper accounts, quotes and service commitments in one place, with alerts when key accounts go quiet.
+### Hospitality
+Unify guest, corporate and event accounts so sales and service teams share one view.
+### Education
+Track enquiries, applications and student relationships from first contact to alumni.
+### BFSI
+Keep a complete client view with audit trails and structured service workflows.
+### Real Estate
+Capture portal and campaign leads, route them fast and track every deal stage.
 
-## Section 13 | Call Box (Connect With an Expert and contact form)
+## Section 13 | Call Box (complimentary services) [NEW]
+### Complete Support for Your SugarAI CRM Journey
+At HAMT Infotech, we deliver tailored SugarAI solutions backed by expert support, from the first assessment to long-term optimisation.
+Take advantage of our complimentary CRM services:
+### CRM Readiness Assessment
+Evaluate your customer processes, data quality and CRM maturity, and get a practical roadmap.
+### Free Demo
+See SugarAI in a demonstration tailored to your industry and business processes.
+### Proof of Concept
+Test a configured SugarAI environment with your key workflows before rolling out at scale.
+### CRM Optimisation Review
+Already using Sugar? We review performance, adoption and processes to find quick wins.
+> Get Free Expert Consultation
+
+## Section 14 | Process (numbered infographic, 01 to 04) [NEW]
+### Our SugarAI Engagement Approach
+### 01 Discover and Design
+Understand your processes, data and goals, and define the SugarAI solution, AI use cases and integrations.
+### 02 Configure and Integrate
+Set up SugarAI, configure the AI features and connect ERP, email and business systems.
+### 03 Migrate, Test and Train
+Move clean data, test with real scenarios and train every role.
+### 04 Go Live and Evolve
+Launch with hypercare, then keep improving with support, health checks and new SugarAI releases.
+
+## Section 15 | Benefits (three image cards with titles) [NEW]
+### Benefits of an AI-Powered CRM
+- Precision Selling
+- Revenue from Existing Customers
+- Less Admin, More Selling
+
+## Section 16 | Technology (chips) [NEW]
+### Technology and Integration Capabilities
+- Sugar Sell
+- Sugar Predict
+- Sugar Market
+- Sugar Serve
+- Sugar Connect
+- SugarCloud
+- REST API
+- ERP connectors
+- Microsoft 365
+- Google Workspace
+- Zoom
+- Microsoft Teams
+- Power BI
+
+## Section 17 | Case Study (result card) [NEW]
+### Customer Success with SugarAI
+Tag: Food and beverage wholesale
+### Spotting Shifts in Buying Habits with Sugar Predict
+Country Fare Foodservice, a UK wholesaler delivering 12,000 items a day, uses Sugar Predict to see when customer buying habits change and act early. (SugarAI customer story)
+- 40% | Additional revenue from existing customers
+- 21% | Overall company growth
+- 20% | More efficient with automated reports
+
+## Section 18 | Related information (not used on this page)
+
+## Connect With an Expert (contact block shown in the structure doc after Related information)
 ### Connect With an Expert
 Vimal Rama Chandran, Director - Technology Consulting Services
 He has over 20 years of experience in the IT industry and heads IT Audit & Advisory services & Digital/Automation Business Solutions projects currently.
 ### Global Footprint Local Response
-(Contact form)
+(Contact form) 
+> Enquire now
 
-## Section 14 | Process [NEW]
-### Our SugarAI Engagement Approach
-- Discover: understand your customer processes, data sources and goals
-- Design: define the SugarAI solution, AI use cases and integrations
-- Deploy: configure, migrate data, integrate and test in focused stages
-- Adopt: role-based training, go-live support and adoption tracking
-- Evolve: managed support, health checks and new SugarAI releases
+## Section 19 | Blog or other insights (article cards)
+### Insights
+### How To Use SugarAI as a Revenue Intelligence CRM Solution
+Revenue intelligence converts CRM from a mere static database into a smart revenue engine.
+### How CRM Helps Companies Growing in the UAE & GCC
+Empowering Growth: Why Small Business Owners Need CRM. Let CRM do what it does best: in today's fast-moving business environment, understanding the…
+### Empowering Growth: Why Small Business Owners Need CRM
+6 Key Benefits of SugarAI Integration with ERP. As a small business owner, your biggest challenge isn't just finding customers, it's managing them.
 
-## Section 15 | Benefits [NEW]
-### What Your Business Gains
-### Precision Selling
-Every rep knows where to focus and what to do next, guided by data instead of gut feel.
-### Revenue from Existing Customers
-Cross-sell, upsell and churn signals from ERP data turn current accounts into a growth engine.
-### Less Admin, More Selling
-Automatic data capture, AI summaries and plain-language answers give sellers time back for customers.
+## Section 20 | Client testimonials (not used on this page)
 
-## Section 16 | Technology [NEW]
-- Sugar Sell, Sugar Predict, Sugar Market, Sugar Serve, Sugar Connect, SugarCloud, REST API, ERP connectors, Microsoft 365, Google Workspace, Zoom, Microsoft Teams, Power BI
-
-## Section 17 | Case study [NEW]
-### Customer Story (SugarAI)
-Country Fare Foodservice, a UK food and beverage wholesaler, uses Sugar Predict to spot changes in customer buying habits early. SugarAI reports 40% additional revenue from existing customers, 21% overall company growth and 20% more efficiency with automated reports.
-
-## Section 18 | Related information (not used)
-
-## Section 19 | Blog or other insights
-- How To Use SugarAI as a Revenue Intelligence CRM Solution
-- How CRM Helps Companies Growing in the UAE & GCC
-- Empowering Growth: Why Small Business Owners Need CRM
-
-## Section 20 | Client testimonials (not used)
-
-## Section 21 | FAQ (Your Questions Answered)
+## Section 21 | FAQ
+Label: FAQs
+### Your Questions Answered
 Common inquiries from technical and strategic leadership regarding our engagement models.
 Q: What is CRM and how can it benefit my business?
 A: Customer Relationship Management (CRM) helps businesses manage customer information, sales activities and interactions through a centralised platform. It improves lead tracking, streamlines follow-ups, strengthens customer relationships and provides better visibility into sales performance.
