@@ -60,7 +60,7 @@ Customer service with case management, omnichannel support, a self-service porta
 - Intelligent reasoning: the Sugar Advisor engine turns raw data into insight
 - Next action guidance: Sugar Advisors deliver Smart Prompts that tell sellers what to do next and why
 
-## Section 7 is not required
+## Section 7 | What we integrate (not used)
 
 ## Section 8 | Certification (Our CRM Partnership)
 ### Delivering Intelligent CRM with SugarAI
@@ -126,10 +126,12 @@ SugarAI is built for relationship-driven businesses where much of the revenue co
 - BFSI
 - Real Estate
 
-## Section 13 | Call box (Connect With an Expert)
+## Section 13 | Call Box (Connect With an Expert and contact form)
 ### Connect With an Expert
 Vimal Rama Chandran, Director - Technology Consulting Services
 He has over 20 years of experience in the IT industry and heads IT Audit & Advisory services & Digital/Automation Business Solutions projects currently.
+### Global Footprint Local Response
+(Contact form)
 
 ## Section 14 | Process [NEW]
 ### Our SugarAI Engagement Approach
@@ -155,20 +157,16 @@ Automatic data capture, AI summaries and plain-language answers give sellers tim
 ### Customer Story (SugarAI)
 Country Fare Foodservice, a UK food and beverage wholesaler, uses Sugar Predict to spot changes in customer buying habits early. SugarAI reports 40% additional revenue from existing customers, 21% overall company growth and 20% more efficiency with automated reports.
 
-## Section 18 is not required
+## Section 18 | Related information (not used)
 
-## Section 19 | Call box
-### Global Footprint Local Response
-(Contact form)
-
-## Section 20 | Insights
+## Section 19 | Blog or other insights
 - How To Use SugarAI as a Revenue Intelligence CRM Solution
 - How CRM Helps Companies Growing in the UAE & GCC
 - Empowering Growth: Why Small Business Owners Need CRM
 
-## Section 21 | Client testimonials
+## Section 20 | Client testimonials (not used)
 
-## Section 22 | FAQs (Your Questions Answered)
+## Section 21 | FAQ (Your Questions Answered)
 Common inquiries from technical and strategic leadership regarding our engagement models.
 Q: What is CRM and how can it benefit my business?
 A: Customer Relationship Management (CRM) helps businesses manage customer information, sales activities and interactions through a centralised platform. It improves lead tracking, streamlines follow-ups, strengthens customer relationships and provides better visibility into sales performance.
