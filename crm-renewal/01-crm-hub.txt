@@ -1,7 +1,8 @@
 # CRM Hub (Customer Relationship Management)
 URL: /what-we-offer/customer-relationship-management-crm/
 ! Every section now follows the layout of its section in the HAMT content structure doc. All live content is kept.
-! Added SugarAI content, presented as the AI-powered CRM: integration infographic, product portfolio, AI capabilities with SugarAI's published figures, use cases, industries with descriptions, complimentary-services call box, process, benefits, technology, case study and four FAQs.
+! Added SugarAI content, presented as the AI-powered CRM: product portfolio, AI capabilities with SugarAI's published figures, use cases, industries with descriptions, a complimentary-services call box, six benefits and four FAQs.
+! Integration, process, technology and case study sections are NIL here; they belong on the service pages.
 ! Services (4) are now a tab list: each service has a short description and key points, as the structure doc shows.
 ! Why choose (11) follows the doc: intro paragraph on the left, the five live points as titles on the right.
 ! Naming only: "SugarCRM Partner" becomes "SugarAI Partner".
@@ -96,13 +97,7 @@ Tag: Customer service
 Case management, omnichannel support, self-service portal, knowledge base and SLA tracking.
 > Learn more
 
-## Section 6 | Our Integration Services (infographic) [NEW]
-### SugarAI at the Centre of Your Business Systems
-SugarAI connects with the systems your teams already use, so CRM, ERP and communication data work together and feed SugarAI's AI.
-- ERP Systems: SAP, Oracle, NetSuite, Microsoft Dynamics 365
-- Email and Collaboration: Microsoft 365, Google Workspace, Zoom, Microsoft Teams
-- Accounting Tools: Tally, QuickBooks
-- Marketing and Business Apps: Sugar Market, REST API integrations
+## Section 6 | Our Integration Services (infographic) (not used on this page)
 
 ## Section 7 | What we integrate (not used on this page)
 
@@ -194,47 +189,20 @@ Test a configured SugarAI environment with your key workflows before rolling out
 Already using Sugar? We review performance, adoption and processes to find quick wins.
 > Get Free Expert Consultation
 
-## Section 14 | Process (numbered infographic, 01 to 04) [NEW]
-### Our SugarAI Engagement Approach
-### 01 Discover and Design
-Understand your processes, data and goals, and define the SugarAI solution, AI use cases and integrations.
-### 02 Configure and Integrate
-Set up SugarAI, configure the AI features and connect ERP, email and business systems.
-### 03 Migrate, Test and Train
-Move clean data, test with real scenarios and train every role.
-### 04 Go Live and Evolve
-Launch with hypercare, then keep improving with support, health checks and new SugarAI releases.
+## Section 14 | Process (infographic) (not used on this page)
 
-## Section 15 | Benefits (three image cards with titles) [NEW]
+## Section 15 | Benefits (image cards with titles) [NEW]
 ### Benefits of an AI-Powered CRM
 - Precision Selling
 - Revenue from Existing Customers
 - Less Admin, More Selling
+- One Customer View Across Teams
+- Better-Prepared Meetings
+- Earlier Warning of Customer Churn
 
-## Section 16 | Technology (chips) [NEW]
-### Technology and Integration Capabilities
-- Sugar Sell
-- Sugar Predict
-- Sugar Market
-- Sugar Serve
-- Sugar Connect
-- SugarCloud
-- REST API
-- ERP connectors
-- Microsoft 365
-- Google Workspace
-- Zoom
-- Microsoft Teams
-- Power BI
+## Section 16 | Technology (chips) (not used on this page)
 
-## Section 17 | Case Study (result card) [NEW]
-### Customer Success with SugarAI
-Tag: Food and beverage wholesale
-### Spotting Shifts in Buying Habits with Sugar Predict
-Country Fare Foodservice, a UK wholesaler delivering 12,000 items a day, uses Sugar Predict to see when customer buying habits change and act early. (SugarAI customer story)
-- 40% | Additional revenue from existing customers
-- 21% | Overall company growth
-- 20% | More efficient with automated reports
+## Section 17 | Case Study (result card) (not used on this page)
 
 ## Section 18 | Related information (not used on this page)
 
@@ -269,8 +237,8 @@ Q: Can CRM integrate with our existing ERP and business applications?
 A: Yes. We integrate CRM with ERP platforms, accounting systems, websites, email platforms and other business applications. This enables smoother data exchange, reduces duplicate data entry and gives teams a more connected view of customer information.
 Q: Can CRM be customised to suit our business processes?
 A: Yes. CRM platforms can be tailored through custom modules, fields, workflows, dashboards and automation to match your specific operational requirements and industry needs.
-Q: What is SugarAI?
-A: SugarAI, formerly SugarCRM, is an AI-powered CRM for sales, marketing and service. It combines CRM, ERP and market data with AI to guide sellers to the next best action.
+Q: How is SugarAI CRM different from SugarCRM?
+A: SugarAI is the new name for SugarCRM, and the change is more than a rename. The platform has moved from a system of record, where teams log activity, to a system of guidance built on AI: Smart Prompts and Sugar Advisors recommend the next action, Sugar Cube answers questions in plain language, and Sugar Predict (formerly sales-i) brings ERP buying data into the CRM. HAMT Infotech helps existing SugarCRM users move to these AI capabilities.
 Q: What makes SugarAI an AI-powered CRM?
 A: AI is built into the daily workflow. Smart Prompts recommend next actions, Sugar Cube answers questions in plain language, AI Analytics builds charts on request, AI Summaries condense account history, and Sugar Predict turns ERP data into cross-sell and churn alerts.
 Q: What is Sugar Predict?
