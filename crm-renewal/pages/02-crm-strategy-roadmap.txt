@@ -1,0 +1,95 @@
+# CRM Strategy & Roadmap Page
+## Section 1: Intro Section
+Layout: text with call button
+H1: SugarAI CRM Strategy & Roadmap Services
+Tagline [NEW]: Build a CRM roadmap that aligns people, process, technology and AI.
+Paragraph: At HAMT Infotech, we take pride in being SugarAI partners, helping organisations evaluate their current customer engagement strategies. We pinpoint operational and technological gaps and craft a phased CRM roadmap that aligns with your business goals, user adoption targets, and long-term growth aspirations.
+Paragraph: Whether you're gearing up for your first CRM implementation, looking to replace an outdated system, or aiming to get more from SugarAI, our CRM Strategy & Roadmap service offers the clarity and structure you need, including where AI will add the most value.
+Buttons: Get Your CRM Roadmap | Book a Free Strategy Session
+## Section 2: Services List
+Layout: scrolling strip
+Services strip: SugarAI CRM Implementation · CRM Customization & Development · CRM Integration Services · Data Migration & Cleansing · CRM Training & Adoption · Managed CRM Support
+## Section 3: The Significance
+Layout: image left, text right
+Eyebrow: SIGNIFICANCE
+H2: Why CRM Strategy Matters
+Paragraph: Many CRM projects stumble because organisations prioritise the tool over the strategy. Without a well-defined roadmap, businesses face poor user adoption, disjointed processes, duplicate data, limited reporting and underused CRM investments. With an AI-powered CRM like SugarAI, strategy matters even more: AI guidance is only as good as the processes and data behind it.
+Note: We help you answer key questions such as:
+TABLE: Key question | Why it matters
+| What business objectives should the CRM support? | Keeps the CRM tied to revenue, retention and service goals |
+| Which customer engagement processes need improvement? | Shows where SugarAI can remove manual work first |
+| Where can SugarAI's AI add the most value? [NEW] | Prioritises Smart Prompts, Sugar Cube, AI Analytics and Sugar Predict use cases |
+| What integrations are required with existing systems? | Plans the ERP, email and finance links AI relies on |
+| What should be implemented now, and what can be phased later? | Keeps the roadmap realistic and funded |
+| How can user adoption be improved across departments? | Builds adoption into the plan, not after go-live |
+## Section 4: Services: What We Offer
+Layout: tab list on the left, detail card on the right
+Eyebrow: OUR SERVICES
+H2: Our CRM Strategy & Roadmap Services
+TABLE: Tab | Description | Key areas
+| 01. Current State Assessment | We examine how leads are captured, opportunities managed, interactions tracked, service requests processed and reports generated. | Sales, marketing and service workflows; lead-to-cash processes; data quality and duplication; existing CRM, ERP and tools; manual bottlenecks; reporting gaps |
+| 02. Business Requirement Discovery | Structured discussions with stakeholders to uncover challenges, desired outcomes and future expectations. | Lead, opportunity, account and case management; campaigns; approvals; notifications; dashboards; mobile; role-based access |
+| 03. Gap Analysis | We identify the gaps between where you are now and where you want your CRM to be. | Fragmented customer data; manual tracking in Excel or email; weak ERP integration; low adoption; duplicate records; data ownership |
+| 04. AI Readiness for SugarAI [NEW] | We assess whether your data and processes are ready for SugarAI's AI features. | Data completeness for Smart Prompts; ERP data for Sugar Predict; AI use-case prioritisation; adoption of Sugar Cube and AI Analytics |
+| 05. CRM Vision and Target Operating Model | We define how SugarAI will support your teams, customers and management decisions. | CRM ownership and governance; standard data structure; streamlined processes; automated workflows; integrated reporting |
+Buttons: Request a Callback
+## Section 5: NIL
+## Section 6: NIL
+## Section 7: NIL
+## Section 8: NIL
+## Section 9: Our Capabilities
+Layout: expandable list
+Eyebrow: CAPABILITIES
+H2: Our CRM Consulting Capabilities
+Intro: In addition to CRM strategy and roadmap development, we support organisations with:
+TABLE: Capability | Text
+| SugarAI implementation consulting | Plan the right SugarAI products, AI features and rollout approach |
+| CRM customization & development | Shape SugarAI around your processes |
+| CRM data migration & cleansing | Prepare clean, AI-ready data |
+| CRM integration services | Connect SugarAI with ERP and business systems |
+| CRM training & adoption | Help every role use SugarAI's AI with confidence |
+| Managed CRM support | Keep SugarAI improving after go-live |
+## Section 10: NIL
+## Section 11: NIL
+## Section 12: NIL
+## Section 13: NIL
+## Section 14: Process (Infographic)
+Layout: numbered infographic
+H2: SugarAI CRM Roadmap Design
+Intro: As SugarAI partners, we create a phased implementation roadmap that guides your organisation from planning to execution, keeping everything controlled and measurable.
+TABLE: Phase | What it covers
+| Phase 1: Foundation and Planning | CRM objectives and success criteria; process mapping; data structure and module planning; user roles; integration and reporting requirements |
+| Phase 2: Core CRM Implementation | Core SugarAI modules; lead, opportunity, account and contact setup; pipeline tracking; basic workflows and dashboards; initial training |
+| Phase 3: Automation, Integration and AI | Advanced workflow automation; ERP and email integration; marketing and service enablement; data migration; Smart Prompts and AI Analytics rollout [NEW] |
+| Phase 4: Optimisation and Continuous Improvement | Adoption review; health checks; dashboard enhancement; process optimisation; new SugarAI releases; continuous improvement planning |
+## Section 15: Benefits
+Layout: image cards with titles
+H2: Benefits of Our CRM Strategy & Roadmap Service
+Image cards (titles only): Clear Direction Before Implementation · Better Alignment With Business Goals · Improved User Adoption · Reduced Implementation Risk · Stronger Customer Visibility · AI Use Cases That Pay Off [NEW] · Improved Reporting and Forecasting
+## Section 16: NIL
+## Section 17: NIL
+## Section 18: Related Information [NEW]
+Layout: expandable list with button
+H2: Related CRM Services
+TABLE: Related page | Text
+| SugarAI CRM Implementation | Turn the roadmap into a working SugarAI system |
+| Data Migration & Cleansing | Prepare clean data before go-live |
+| CRM Training & Adoption | Plan adoption for every role |
+Buttons: Schedule a Call
+## Section 19: NIL
+## Section 20: NIL
+## Section 21: FAQ
+Eyebrow: FAQs
+H2: Frequently Asked Questions
+Q: What is a CRM Strategy & Roadmap?
+A: A CRM Strategy & Roadmap is a well-organised plan that outlines how your organisation can use CRM to enhance customer engagement, boost sales performance, streamline service delivery, improve reporting and foster internal collaboration. It pinpoints where current processes fall short, defines what your business needs and sets out a step-by-step implementation plan aligned with your goals.
+Q: Why is it important to have a CRM roadmap before implementing SugarAI?
+A: A roadmap ensures that SugarAI is tailored to your business needs rather than a generic technology rollout. It reduces implementation risk, improves user adoption, avoids unnecessary customisation and makes sure the CRM, and its AI features, meet the needs of sales, marketing, service and management.
+Q: What if we already have a CRM? Can HAMT Infotech still assist us?
+A: Absolutely. We can evaluate your current CRM setup, analyse how it is being used, identify gaps and suggest improvements. This could involve optimising processes, cleaning up data, automating workflows, enhancing reporting, planning integrations or migrating to SugarAI if that is the best fit.
+Q: What business functions can the CRM roadmap address?
+A: The roadmap can cover sales, marketing, customer service, account management, lead management, opportunity tracking, reporting, dashboards, workflow automation and integration with ERP systems, accounting software, email, calendars and other business applications.
+Q: How does HAMT Infotech facilitate user adoption?
+A: We design CRM processes that are straightforward and user-friendly. Our strategy includes stakeholder engagement, role-specific requirements, simplified workflows, training recommendations, change management planning and phased rollout support.
+Q: What are the main deliverables of the CRM Strategy & Roadmap service?
+A: Key deliverables typically include a current state assessment, a gap analysis, a summary of stakeholder requirements, an AI use-case shortlist for SugarAI and a target CRM operating model with a phased roadmap.

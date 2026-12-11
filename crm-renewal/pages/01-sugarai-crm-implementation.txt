@@ -1,0 +1,93 @@
+# SugarAI CRM Implementation & Support Page
+## Section 1: Intro Section
+Layout: text with call button
+H1: SugarAI CRM Implementation & Support
+Tagline [NEW]: Implement the AI-powered CRM your teams will actually use.
+Paragraph: At HAMT Infotech, we provide CRM implementation services that cover everything from the initial consultation to post-launch enhancements. Our approach is customised to align with your operational needs, ensuring that you achieve tangible business results throughout the entire process. We focus on SugarAI because it combines a time-aware data engine, predictive relationship intelligence and AI guidance built into every seller's workflow, with the flexibility to grow with you.
+Buttons: Book a Demo
+## Section 2: Services List
+Layout: scrolling strip
+Services strip: CRM Strategy & Roadmap · CRM Customization & Development · CRM Integration Services · Data Migration & Cleansing · CRM Training & Adoption · Managed CRM Support
+## Section 3: NIL
+## Section 4: Services: What We Offer
+Layout: tab list on the left, detail card on the right
+Eyebrow: IMPLEMENTATION SERVICES
+H2: From First Requirement to a CRM Your Teams Actually Use
+TABLE: Tab | Description | Key areas
+| 01. CRM Strategy and Requirements | We define what your CRM must do before configuring anything. | Sales, service and marketing process assessment; requirements and fit-gap analysis; data model and module design; roadmap and success measures |
+| 02. SugarAI Implementation and Configuration | We build SugarAI around your processes, using configuration before code. | Module, field, layout and role setup; sales, service and marketing workflows; Studio customisation and business rules; dashboards, reports and permissions |
+| 03. AI Feature Setup [NEW] | We switch on and tune SugarAI's AI so it works with your data from day one. | Smart Prompts and Sugar Advisors; Sugar Cube and Meeting Preparation; AI Analytics and AI Summaries; Sugar Predict recommendations from ERP data |
+| 04. Data Migration and Integration | We bring clean data in and connect SugarAI to your other systems. | Legacy CRM and spreadsheet migration; cleansing and deduplication; ERP, finance, email and marketing integration; API and middleware connections |
+| 05. Custom Development and Automation | We extend SugarAI where standard features fall short. | Custom modules, logic hooks and extensions; approval and process automation; customer portal and mobile extensions; quote, contract and document generation |
+| 06. Training, Adoption and Change Management | We make sure people use the system, not work around it. | Role-based training and quick guides; pilot groups and champions; go-live support and hypercare; adoption tracking and feedback loops |
+| 07. Support, Upgrades and Optimisation | We keep SugarAI stable, current and improving. | Managed support with defined service levels; version upgrades and patching; performance and data quality reviews; continuous enhancement backlog |
+Buttons: Request a Callback
+## Section 5: NIL
+## Section 6: NIL
+## Section 7: NIL
+## Section 8: Certification
+Layout: badge carousel
+Eyebrow: OUR CRM PARTNERSHIP
+H2: Certified SugarAI Implementation Partner
+Paragraph: HAMT Infotech is a SugarAI partner, combining CRM implementation knowledge with expertise in digital transformation, ERP consulting, IT audit, compliance and automation.
+Badges: SugarAI Logo
+## Section 9: NIL
+## Section 10: Use Case
+Layout: three image cards
+H2: SugarAI CRM Impact by Role
+TABLE: Role | What SugarAI gives them
+| CEO / Managing Director | Real-time pipeline visibility and revenue forecasting; customer acquisition cost and lifetime value metrics; cross-departmental dashboards; data-driven strategic decisions |
+| Sales / Commercial Director | AI-prioritised leads and opportunity scoring; Smart Prompts for every rep [NEW]; automated deal workflows and approvals; accurate forecasting; mobile CRM for field sales |
+| Head of Customer Service | Smart case routing and SLA monitoring; omnichannel support; knowledge base and self-service portal; CSAT and NPS tracking; Sugar Cube for faster case context [NEW] |
+## Section 11: NIL
+## Section 12: Industry We Focus On
+Layout: expanding image panels (each links to its industry page)
+H2: Industries We Focus On
+Panels: Retail · Manufacturing · Trading & Distribution · Logistics · Hospitality · Education · BFSI · Real Estate
+## Section 13: Call Box
+Layout: complimentary services
+H2: Start Your CRM Transformation with HAMT Infotech
+TABLE: Complimentary service | Text
+| CRM Assessment | Evaluate your current customer management processes, data quality and CRM maturity. We identify improvement opportunities and provide a practical roadmap. |
+| Personalised Demo | Discover the capabilities of SugarAI with a demonstration tailored to your industry, business processes and customer engagement needs. |
+| Proof of Concept | Test a configured platform that showcases key workflows and real business scenarios before implementing on a larger scale. |
+| Optimisation Review | Already using SugarAI? Our specialists evaluate system performance, user engagement and process efficiency, and find opportunities to get more from your investment. |
+Buttons: Get Free Expert Consultation
+## Section 14: Process (Infographic)
+Layout: numbered infographic
+Eyebrow: METHODOLOGY
+H2: Proven CRM Implementation Structures
+Intro [NEW]: Our three implementation paths follow SugarAI's own onboarding methodologies, from a guided quick start to a tailored, multi-phase programme.
+TABLE: Approach | Who it suits | Steps
+| QuickStart (aligned with SugarAI Guided Low Touch) | Small to medium-sized businesses, about 10 to 20 users, standard processes, few or no integrations | Rapid discovery: half-day workshop · Configure & build: pre-configured best-practice templates · Data import from spreadsheets or an existing CRM · Train & launch with 30 days of post-launch support |
+| SugarAI CRM Accelerator: 4 Weeks to Go-Live (aligned with SugarAI Hybrid Onboarding) | Sales teams that want a working system fast, then extend it in sprints | Requirements workshop and process mapping · Sugar Sell configuration with custom fields and modules · Data migration · Up to 3 workflow automations · Sales dashboards · Role-based training · 30 days post-launch support |
+| InsightStart (aligned with SugarAI Tailored Solution Approach) | Organisations with intricate processes, multi-department deployments and integrations, often 50+ users | Discovery & requirements mapping · Solution design & architecture · Configure, build & validate · Data migration & system integration · User testing & enablement · Go-live & continuous improvement |
+## Section 15: NIL
+## Section 16: NIL
+## Section 17: NIL
+## Section 18: Related Information [NEW]
+Layout: expandable list with button
+H2: Explore SugarAI and Related Services
+TABLE: Related page | Text
+| SugarAI CRM Products Suite | Sugar Sell, Sugar Predict, Sugar Market and Sugar Serve in detail |
+| CRM Strategy & Roadmap | Plan before you implement |
+| Data Migration & Cleansing | Move clean data into SugarAI |
+| CRM Integration Services | Connect SugarAI with ERP and business systems |
+Buttons: Schedule a Call
+## Section 19: NIL
+## Section 20: NIL
+## Section 21: FAQ
+Eyebrow: FAQs
+H2: Frequently Asked Questions
+Q: Why choose HAMT Infotech for SugarAI implementation?
+A: At HAMT Infotech, we blend CRM implementation knowledge with extensive expertise in digital transformation, ERP consulting, IT audits, compliance, automation and business process optimisation. Our primary goal is to drive measurable business outcomes, not just deploy software.
+Q: Do you provide training and change management?
+A: Absolutely. Our offerings include role-based user training, adoption workshops, comprehensive user guides and dedicated change management support, so your teams adopt SugarAI and its AI features and keep benefiting long term.
+Q: Do you offer support after implementation?
+A: Yes. We provide post-implementation support, annual maintenance contracts (AMC), system optimisation, user assistance, regular health checks and enhancement services so SugarAI evolves with your business.
+Q: Can SugarAI be connected with Power BI?
+A: Yes. We connect SugarAI with Power BI for advanced dashboards, sales analytics, customer insights, KPI tracking, forecasting and executive reporting beyond the standard CRM reports.
+Q: Which implementation approach is right for us? [NEW]
+A: It depends on your users, processes and integrations. QuickStart suits smaller teams with standard processes, the 4-week Accelerator gets sales teams live fast, and InsightStart suits complex, multi-department programmes. We recommend the path during a free assessment.
+Q: Do you support businesses across the UAE?
+A: We support clients throughout the UAE, including Dubai, Abu Dhabi, Sharjah, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain, as well as businesses across the broader GCC and Middle East.

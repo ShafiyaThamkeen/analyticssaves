@@ -1,0 +1,97 @@
+# Managed CRM Support Page
+## Section 1: Intro Section
+Layout: text with call button
+H1: Managed SugarAI CRM Support Services
+Paragraph: As SugarAI partners, we offer comprehensive Managed SugarAI Support Services designed to help organisations not just maintain but enhance and maximise the value of their SugarAI investment. Our services cover post-go-live support, performance monitoring, bug fixes, health checks, upgrades, user assistance, integrations and ongoing optimisation retainers.
+Paragraph: Whether you're already using SugarAI or have just completed an implementation, our managed support model keeps your CRM running smoothly, encourages user adoption and adapts to your evolving business needs.
+Buttons: Book a Support Assessment
+## Section 2: Services List
+Layout: scrolling strip
+Services strip: SugarAI CRM Implementation · CRM Strategy & Roadmap · CRM Customization & Development · CRM Integration Services · Data Migration & Cleansing · CRM Training & Adoption
+## Section 3: The Significance
+Layout: image left, text right
+Eyebrow: WHAT WE PROVIDE
+H2: End-to-End Managed Support for SugarAI
+Paragraph: SugarAI is a robust platform for managing customer relationships, sales pipelines, marketing, service requests, workflows, reporting and engagement. To unlock its full potential, businesses need continuous administration, monitoring, issue resolution and process improvement, and a partner who helps teams adopt each new SugarAI AI release. [NEW]
+Points: Stabilise SugarAI after go-live · Resolve functional and technical issues · Monitor CRM performance and usage · Improve user adoption and productivity · Maintain clean and reliable customer data · Optimise workflows, dashboards and reports · Support integrations with ERP, finance and marketing systems · Manage upgrades, enhancements and new feature rollouts · Help teams adopt new AI features such as Smart Prompts and Sugar Cube [NEW]
+## Section 4: Services: What We Offer
+Layout: tab list on the left, detail card on the right
+Eyebrow: WHAT WE DO
+H2: Our Managed SugarAI Support Services
+TABLE: Tab | Description | Key areas
+| 01. Post-Go-Live SugarAI Support | Smooth transition from project implementation to everyday operations. | User assistance and issue resolution; configuration support; module, field and layout changes; workflow support; roles and permissions; reports and dashboards; email and notifications |
+| 02. SugarAI Performance Monitoring | We watch the critical parts of your SugarAI environment to spot performance issues and improvements. | Response and loading times; workflow performance; report performance; API and integration monitoring; login issues; synchronisation; recurring errors; bottleneck analysis |
+| 03. Bug Fixes and Issue Resolution | Ticket-based support so issues are logged, prioritised, tracked and resolved systematically. | Functional and configuration errors; workflow and approval failures; report errors; access issues; email errors; sync issues; integration failures; custom module issues |
+| 04. SugarAI Health Checks | Regular checks to find configuration gaps, performance risks, security issues and data quality concerns early. | Access and roles; data quality and duplicates; workflows; integrations; reports; customisations; storage and usage; audit trails; governance readiness |
+| 05. SugarAI Upgrades and Release Support | SugarAI keeps evolving with new features, AI capabilities and security updates. We help you plan and adopt each release. | Release review; impact assessment; customisation and integration review; sandbox and UAT testing; deployment assistance; post-upgrade validation; AI feature enablement [NEW] |
+| 06. Continuous Optimisation Retainers | Help SugarAI grow with your business as processes and reporting needs change. | Process improvement; pipeline and lead management; service workflows; campaign support; automation; dashboards; data quality; integrations; adoption; periodic reviews; improvement roadmap |
+Buttons: Request a Callback
+## Section 5: NIL
+## Section 6: NIL
+## Section 7: NIL
+## Section 8: NIL
+## Section 9: Our Capabilities
+Layout: expandable list
+H2: SugarAI Functional Areas We Support
+Intro: Our managed support covers the complete SugarAI ecosystem, including:
+TABLE: Area | Text
+| Sales | Accounts, contacts, leads, opportunities, quotes and forecasting in Sugar Sell |
+| Marketing | Campaigns, forms, lead scoring and nurture in Sugar Market |
+| Service | Cases, SLAs, knowledge base and portal in Sugar Serve |
+| ERP insights | Sugar Predict data loads and recommendations [NEW] |
+| AI features | Smart Prompts, Sugar Cube, AI Analytics and AI Summaries [NEW] |
+| Administration | Users, roles, workflows, reports, integrations and data quality |
+## Section 10: NIL
+## Section 11: Why Choose
+Layout: intro on the left, icon points on the right
+H2: Benefits of Choosing Us as Your SugarAI Support Partner
+Intro: Think of SugarAI as a strategic business platform. Without the right support after implementation, organisations run into issues. Our managed support prevents them, keeping your CRM a dependable tool.
+Points (titles with icons): SugarAI Partner Expertise · Ticket-Based, Tracked Support · Proactive Health Checks · Release and AI Feature Adoption [NEW] · Flexible Support Models
+## Section 12: NIL
+## Section 13: Call Box
+Layout: complimentary services
+H2: Flexible SugarAI Support Models
+Paragraph: We offer flexible support models depending on your organisation's size, CRM maturity and support requirements.
+Note: (Support model cards from the live page go here; their text is not visible on the live page, so please confirm the models with the support team.)
+Buttons: Get Free Expert Consultation
+## Section 14: Process (Infographic)
+Layout: numbered infographic
+H2: Our Managed Support Approach
+TABLE: Step | Text
+| 01 Onboard | Review your SugarAI setup, integrations and priorities |
+| 02 Stabilise | Fix open issues and set up monitoring |
+| 03 Support | Ticket-based support with tracked resolution |
+| 04 Improve | Health checks, releases and continuous optimisation |
+## Section 15: Benefits
+Layout: image cards with titles
+H2: What You Gain
+Image cards (titles only): A Stable, Reliable CRM · Faster Issue Resolution · Higher User Adoption · Cleaner Data · Up-to-Date Releases and AI Features [NEW] · Lower Total Cost of Ownership
+## Section 16: NIL
+## Section 17: NIL
+## Section 18: Related Information [NEW]
+Layout: expandable list with button
+H2: Related CRM Services
+TABLE: Related page | Text
+| CRM Training & Adoption | Refresher training and onboarding for new users |
+| CRM Customization & Development | Enhancements beyond everyday support |
+| CRM Integration Services | Keep connected systems in sync |
+Buttons: Schedule a Call
+## Section 19: NIL
+## Section 20: NIL
+## Section 21: FAQ
+Eyebrow: FAQs
+H2: Frequently Asked Questions
+Q: What are Managed SugarAI Support Services?
+A: Ongoing assistance for your CRM, including maintenance, performance monitoring, bug fixes, health checks, upgrades, user support and continuous optimisation after go-live.
+Q: Why do we need ongoing CRM support after implementation?
+A: After go-live, users meet functional issues, workflows need tweaking, integrations need oversight and processes evolve. Ongoing support keeps SugarAI stable, effective and aligned with your business.
+Q: Can you support a SugarAI system implemented by another vendor?
+A: Absolutely. We review your current setup and provide managed support, troubleshooting, health checks and optimisation, even if another provider implemented it.
+Q: Do you provide CRM health checks?
+A: Yes. Our health checks cover configuration, user access, workflows, integrations, reports, dashboards, data quality and overall performance.
+Q: Can you improve existing reports and dashboards?
+A: Definitely. We refine existing reports and dashboards or build new ones for management, sales, service and operations.
+Q: Do you support integrations?
+A: Yes. We help integrate SugarAI with ERP systems, accounting platforms, email systems, marketing tools, websites and other business software.
+Q: Do you support upgrades and new releases?
+A: Yes. We review releases, assess impact, test, support deployment and validate everything after the upgrade, including new AI features.
