@@ -9,6 +9,7 @@ URL: /what-we-offer/customer-relationship-management-crm/
 
 ## Section 1 | Intro section with call button (not used: page title only)
 ### Customer Relationship Management (CRM)
+Powered by SugarAI, the AI CRM that guides every seller to the next best action.
 
 ## Section 2 | Services list (scrolling strip)
 - SugarAI CRM Implementation
