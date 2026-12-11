@@ -79,7 +79,16 @@ TABLE: Role | What SugarAI gives them
 | CEO / Managing Director | Real-time pipeline visibility and revenue forecasting; customer acquisition cost and lifetime value metrics; cross-departmental performance dashboards; data-driven strategic decision-making; AI Analytics answers in plain language [NEW] |
 | VP Sales / Commercial Director | AI-prioritised leads and opportunity scoring; Smart Prompts that tell each rep where to focus [NEW]; automated deal workflows and approval chains; accurate forecasting with pipeline analytics; mobile CRM for field sales teams |
 | Head of Customer Service | Smart case routing and SLA monitoring; omnichannel support (email, chat, phone, portal); knowledge base and self-service portal; CSAT and NPS tracking across accounts; Sugar Cube for instant case context [NEW] |
-## Section 11: NIL
+## Section 11: Why Choose
+Layout: intro on the left, points with text on the right
+Eyebrow: WHY US
+H2: CRM Expertise Backed by Digital Transformation Excellence
+TABLE: Point | Text
+| Focused on Digital Transformation | Our commitment goes beyond implementing CRM software. With a strong background in digital transformation, ERP consulting, automation, compliance and business process optimisation, we make sure CRM solutions meet your business needs. |
+| UAE & Middle East Expertise | Solutions tailored for the UAE and the broader Middle East, with Arabic/RTL design, data residency support aligned with PDPL, DIFC and ADGM requirements, multi-currency and multi-entity setups, and local support. |
+| Seamless Integration | Deep integration with SAP, Oracle, NetSuite, Dynamics 365, Tally, QuickBooks, Office 365 and custom APIs, connecting SugarAI to your ERP, accounting, marketing and communication systems. |
+| Advanced Analytics with Power BI | We connect SugarAI with Power BI dashboards for CRM analytics, customer insights and executive reporting. |
+| AI Delivered, Not Just Licensed [NEW] | We configure and train teams on Smart Prompts, Sugar Cube, AI Analytics and Sugar Predict, so the AI you pay for is used every day. |
 ## Section 12: Industry We Focus On
 Layout: expanding image panels
 Eyebrow: INDUSTRIES
@@ -90,7 +99,16 @@ TABLE: Industry | Panel text
 | Manufacturing and Distribution | Connect sales with orders, accounts and service: distributor management; quote-to-order handoff to ERP; installed base and warranty tracking; territory and forecast management; Sugar Predict reorder and cross-sell insights [NEW]. |
 | Healthcare and Life Sciences | Support provider, patient and partner engagement within privacy controls: provider relationships; referral and event tracking; service cases; controlled access to sensitive data. |
 | Education and Public Sector | Handle inquiries, applications and stakeholder communication: inquiry and application tracking; stakeholder records; case and request management; reporting for planning and accountability. |
-## Section 13: NIL
+## Section 13: Call Box
+Layout: complimentary services
+Eyebrow: GET STARTED
+H2: Start Your CRM Transformation with HAMT Infotech
+TABLE: Complimentary service | Text
+| CRM Readiness Assessment | Evaluate your current customer management processes, data quality and CRM maturity. We identify improvement opportunities and provide a practical roadmap, including the AI use cases that fit your data. |
+| Personalised SugarAI CRM Demonstration | Discover SugarAI with a demonstration tailored to your industry, processes and customer engagement needs, including Smart Prompts and Sugar Cube with sample data. |
+| Proof of Concept (4 Weeks) | Test a configured platform that showcases key workflows and real business scenarios, giving you confidence before implementing at scale. |
+| CRM Health & Optimisation Review | Already using SugarAI or SugarCRM? Our specialists evaluate performance, user engagement and process efficiency, and show how to adopt the latest AI features. |
+Buttons: Get a Free Consultation
 ## Section 14: Process (Infographic)
 Layout: methodology cards with steps
 Eyebrow: OUR METHODOLOGY
