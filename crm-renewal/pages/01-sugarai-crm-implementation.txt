@@ -11,10 +11,14 @@ Buttons: CRM Readiness Assessment | Book a Demo
 Layout: scrolling strip
 Services strip: SugarAI CRM Products Suite · CRM for Retail · CRM for Manufacturing · CRM for Trading and Distribution · CRM for Logistics · CRM for Hospitality · CRM for Education · CRM for BFSI · CRM for Real Estate
 ## Section 3: The Significance [NEW]
-Layout: image left, text right
+Layout: image left (360° → 36° → 3.6° graphic), text right
 Eyebrow: WHY IT MATTERS
-H2: Why AI CRM Implementation Needs the Right Partner
-Paragraph: For years, CRM promised to help sellers sell, yet many teams ended up spending their time feeding the system instead of talking to customers. SugarAI changes that by turning CRM, ERP and market data into clear next-best-action guidance. A careful implementation is what makes that guidance useful: the right data model, clean data, connected ERP and email, and AI features set up around how your teams actually work.
+H2: From 360° to 3.6°: Why AI CRM Implementation Needs the Right Partner
+Paragraph: Every CRM promises a 360° view of the customer, yet for many teams that view turns into noise, and sellers spend their time feeding the system instead of talking to customers. SugarAI narrows the 360° view to the 36° that matters and then to the 3.6° that drives action: clear next steps that grow accounts. That focus does not happen by default. It depends on a careful implementation: the right data model, clean data, connected ERP and email, and AI features set up around how your teams actually work.
+TABLE: View | Text
+| 360°: Everything | We bring your customer, sales and ERP data into one place, so sales runs from a single system. |
+| 36°: What matters | We set up the data, roles and dashboards so each team starts with the accounts and deals that matter most. |
+| 3.6°: Action | We configure SugarAI's guidance so every seller knows the next move: more time selling and more consistent results. |
 Points: Processes mapped before anything is configured · Clean, connected data that SugarAI's AI can trust · AI features switched on for the right roles from day one · Adoption planned, not left to chance · A delivery approach sized to your users and complexity
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
