@@ -1,10 +1,12 @@
 # Data Migration & Cleansing Page
 ## Section 1: Intro Section
 Layout: text with call button
+Eyebrow: DATA MIGRATION & CLEANSING
 H1: Seamless, Secure, and Accurate Migration to SugarAI CRM
-Paragraph: Our CRM Data Migration & Cleansing Services help organisations transfer customer, sales, contact, activity and relationship data from platforms like Salesforce, Microsoft Dynamics, Zoho CRM, spreadsheets and other legacy systems into SugarAI, with precision, organisation and assurance.
+Tagline [NEW]: Take the good, leave the bad: clean, connected data that SugarAI's AI can trust from day one.
+Paragraph: Our CRM Data Migration & Cleansing Services are designed to help organisations seamlessly transfer customer, sales, contact, activity and relationship data from platforms like Salesforce, Microsoft Dynamics, Zoho CRM, spreadsheets and other legacy systems into SugarAI. We do this with precision, organisation and a sense of assurance.
 Paragraph: We make sure your CRM data is validated, cleansed, deduplicated, mapped and migrated systematically, so your teams can hit the ground running with SugarAI, armed with reliable and actionable customer insights from day one.
-Buttons: Plan Your Migration
+Buttons: Request a Quote | Plan Your Migration
 ## Section 2: Services List
 Layout: scrolling strip
 Services strip: SugarAI CRM Implementation · CRM Strategy & Roadmap · CRM Customization & Development · CRM Integration Services · CRM Training & Adoption · Managed CRM Support
@@ -12,10 +14,10 @@ Services strip: SugarAI CRM Implementation · CRM Strategy & Roadmap · CRM Cust
 Layout: image left, text right
 Eyebrow: IMPORTANCE
 H2: Why CRM Data Migration Matters
-Paragraph: Many organisations face outdated, duplicate, incomplete or inconsistent customer data scattered across systems and spreadsheets. Poor data quality hinders sales decisions, engagement, marketing, reporting and CRM adoption. A successful migration isn't just about moving old data into a new system; it's about improving the quality, usability and value of your customer information. In SugarAI, it matters even more: Smart Prompts, AI Summaries and Sugar Predict recommendations are only as reliable as the data behind them. [NEW]
-Paragraph [NEW]: A migration is also the right moment to leave old problems behind. We help you carry forward what has value and leave the baggage in the old system, so SugarAI does not recreate the issues you are moving away from.
+Paragraph: Many organisations face challenges with outdated, duplicate, incomplete or inconsistent customer data scattered across various systems and spreadsheets. Poor data quality can hinder sales decisions, customer engagement, marketing efforts, management reporting and overall CRM adoption. A successful CRM migration isn't just about transferring old data into a new system; it's about enhancing the quality, usability and value of your customer information.
+Paragraph [NEW]: Every CRM holds valuable assets, and like any relationship, it can also hold baggage. Migration is the moment to move forward and leave that baggage behind, and to resist the temptation to make your new CRM look exactly like the old one. You didn't leave because everything was working, so we make sure SugarAI doesn't recreate the problems you are trying to solve.
 TABLE: Decision | Items
-| Carry forward | Customer history · Proven business processes · Critical reporting requirements · Valuable institutional knowledge |
+| Take with you | Customer history · Proven business processes · Critical reporting requirements · Valuable institutional knowledge |
 | Leave behind | Duplicate records · Obsolete workflows · Unused fields · Legacy complexity · Customisations nobody understands |
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
@@ -35,44 +37,61 @@ Buttons: Request a Callback
 ## Section 7: What We Integrate
 Layout: icon grid
 H2: Platforms We Migrate From
-Intro: We migrate contacts, accounts, opportunities, campaigns and custom objects from:
-Icons: Salesforce · Microsoft Dynamics 365 · Zoho CRM · HubSpot · Oracle CRM · On-premise Sugar (to SugarCloud) [NEW] · Excel and Google Sheets
+Intro: We migrate contacts, accounts, opportunities, campaigns, reports and custom objects from:
+Icons: Salesforce · Microsoft Dynamics 365 · Zoho CRM · HubSpot · Oracle CRM · Custom-built CRMs · On-premise Sugar (to SugarCloud) [NEW] · Excel and Google Sheets
 ## Section 8: NIL
 ## Section 9: Our Capabilities
 Layout: expandable list
 H2: What Data Can Be Migrated?
 Intro: We can assist with the migration of key CRM data, including:
 TABLE: Data | Text
-| Customer accounts and contacts | Accounts, contacts and user ownership and assignment data |
-| Leads and sales activities | Leads, opportunities and the sales pipeline |
-| Activities and history | Tasks, calls, meetings, notes, comments, emails and communication history |
-| Marketing and service | Campaign data and customer service cases |
-| Products and services | Product and service records |
-| Custom data | Custom fields, custom objects and attachments, where applicable |
+| Customer accounts | Company records with their ownership, hierarchy and status |
+| Contacts | People linked to the right accounts |
+| Leads & sales activities | Leads and the sales activity behind them |
+| Opportunities and sales pipeline | Open and closed deals with their stages |
+| Tasks, calls and meetings | Activity history linked to customers |
+| Notes and comments | The context your teams have recorded |
+| Emails and communication history | Past conversations with each customer |
+| Campaign data & customer service cases | Marketing responses and service history |
+| Products and services | Your product and service records |
+| User ownership and assignment data | Who owns each record |
+| Custom fields and custom objects | Business-specific data |
+| Attachments, where applicable | Supporting documents |
 ## Section 10: Use Case
 Layout: three image cards
+Eyebrow: SWITCH TO SUGARAI
 H2: Ready to Make the Switch?
-Intro: Switching to SugarAI is straightforward with our structured migration process. If you are using another CRM, HAMT Infotech has transitioned businesses from all major platforms to SugarAI, ensuring zero data loss and minimal disruption.
+Intro: Switching to SugarAI CRM is easy with our seamless migration process. If you're currently using another CRM, HAMT has successfully transitioned businesses from all major platforms to SugarAI, ensuring zero data loss and minimal disruption. Here's how we can assist you:
 TABLE: From | What we do
-| From Salesforce | We migrate contacts, accounts, opportunities, campaigns, reports and custom objects while preserving business relationships. Typical timeline: 4 to 8 weeks. By making the switch, you can save significantly on annual licensing costs and gain greater customisation flexibility. |
-| From Microsoft Dynamics | Comprehensive migration from Dynamics 365 or on-premises CRM. Custom entities, workflows and dashboards are mapped to their SugarAI equivalents, and Power BI keeps reporting uninterrupted. |
-| From Zoho CRM | We export and restructure Zoho modules, contacts, deals and automation rules into SugarAI, with deeper ERP integration and on-premise options as you grow. |
-| From HubSpot | Deeper customisation, complex workflow automation, on-premise options and enterprise-grade security. |
-| From Oracle | Simplify your CRM infrastructure and keep ERP integration through SugarAI's open API. |
-| From Excel or Google Sheets | Data import, workflow automation and team training for immediate adoption. |
-| From on-premise Sugar to SugarCloud [NEW] | We support the move to SugarAI's managed cloud, including the upgrade to the latest release and review of customisations. |
-## Section 11: NIL
+| From Salesforce | We migrate contacts, accounts, opportunities, campaigns, reports and custom objects while preserving all business logic and relationships. Our typical timeline for this process is 4 to 8 weeks. By making the switch, you can save significantly on annual licensing costs and enjoy greater customisation flexibility. |
+| From Microsoft Dynamics | We offer comprehensive data migration from Dynamics 365 or on-premises CRM environments. Custom entities, workflows and dashboards are mapped to their Sugar equivalents. We also integrate Power BI analytics to keep reporting uninterrupted. |
+| From Zoho CRM | Our service includes exporting and restructuring Zoho modules, contacts, deals and automation rules into SugarAI. Experience an upgrade to enterprise-grade customisation, deeper ERP integration and on-premises deployment options as your business evolves. |
+| From HubSpot | Transitioning from HubSpot CRM to SugarAI can give your business deeper customisation, complex workflow automation, on-premises solutions and enterprise-grade security that HubSpot may not offer. |
+| From Oracle CRM | Simplify your CRM infrastructure by migrating from Oracle's complex ecosystem to the intuitive SugarAI platform. Maintain ERP integration through Sugar's open API while significantly reducing implementation and administration burdens. |
+| From Spreadsheets | If you're still using Excel or Google Sheets for your sales pipeline, we can help you transition to a structured CRM setup. This involves data import, workflow automation and team training to ensure immediate adoption and return on investment. |
+## Section 11: Why Choose [NEW]
+Layout: intro on the left, points with text on the right
+Eyebrow: WHY MOVE TO SUGARAI
+H2: From a System of Record to a System of Guidance
+Intro: Most organisations don't replace their CRM because of missing features. They replace it because they are no longer getting results. The warning signs appear early: salespeople stop updating records, managers build spreadsheets to fill reporting gaps, forecast reviews become guesswork, executives lose confidence in the pipeline and customer knowledge stays trapped in inboxes and meeting notes. Moving to SugarAI changes the role your CRM plays.
+TABLE: Point | Text
+| From data entry to revenue outcomes | Traditional CRM is data-entry focused; SugarAI is focused on revenue outcomes. |
+| From manual updates to automatic insights | Instead of relying on someone remembering to update a record, SugarAI captures insights automatically. |
+| From pipeline visibility to customer intelligence | See which customers are likely to buy more and which accounts are at risk, not just what is in the pipeline. |
+| From CRM-only to CRM + ERP visibility | Bring purchase history and buying patterns into the CRM alongside every interaction. |
+| From reactive to proactive | Move from reactive management to proactive recommendations. |
+| From bolted-on AI to embedded AI | AI built into everyday workflows, so the system serves users rather than users serving the system. |
 ## Section 12: NIL
 ## Section 13: Call Box [NEW]
 Layout: complimentary services
 H2: Moving from On-Premise Sugar to SugarCloud?
-Paragraph: Running Sugar on-premise means managing servers, storage, patches, upgrades and IT resources. Moving to SugarCloud, SugarAI's fully managed cloud, reduces that burden and makes it easier to stay current with the latest SugarAI innovations, including its newest AI features.
-List heading: What the move gives you
-TABLE: Benefit | Text
-| Lower total cost of ownership | Less time and money spent on infrastructure and maintenance |
-| Stronger security posture | A managed environment with stronger identity and access controls |
-| Continuous innovation | Easier access to every new release and AI capability |
-| A guided path | Upgrade to the latest cloud version, remediation of customisations, testing in a cloud sandbox and a planned go-live cutover |
+Paragraph: Running Sugar on-premise means managing servers, storage, patches, upgrades and IT resources, which takes time and attention away from adoption and business outcomes. Moving to SugarCloud, SugarAI's fully managed cloud, reduces that burden and makes it easier to stay current with the latest SugarAI innovations, including its newest AI features.
+List heading: What the move involves
+TABLE: Step | Text
+| Discovery and scoping | Review your current version, customisations, integrations and data volume |
+| Upgrade and compatibility | Upgrade the instance to the latest cloud version and remedy any incompatibilities |
+| Customisation review | Adjust code-level customisations and third-party integrations so they run as expected in SugarCloud |
+| Test, sign off and go live | Test in a cloud sandbox, complete user acceptance testing, then a planned go-live cutover |
 Buttons: Plan Your Cloud Migration
 ## Section 14: Process (Infographic)
 Layout: numbered infographic
@@ -86,14 +105,21 @@ TABLE: Step | Text
 | 05 Final Migration | Execute the final migration into SugarAI based on the approved mapping and migration plan. |
 | 06 Post-Migration Validation | Reconcile migrated records, validate relationships, review exceptions and support business users during go-live. |
 ## Section 15: Benefits
-Layout: image cards with titles
+Layout: image cards with titles and text
 H2: Benefits of Our CRM Data Migration & Cleansing Services
-Image cards (titles only): Improved Data Quality · Reduced Duplicate Records · Stronger CRM Adoption · Reduced Migration Risk · Preserved Customer Relationships · Faster Go-Live · AI-Ready Data for SugarAI [NEW]
+TABLE: Benefit | Text
+| Improved Data Quality | Your SugarAI system starts with clean, accurate and reliable customer data. |
+| Reduced Duplicate Records | Duplicate accounts, contacts and leads are identified, merged or flagged before migration. |
+| Stronger CRM Adoption | Users are more likely to adopt SugarAI when the data is structured, relevant and easy to use. |
+| Reduced Migration Risk | A structured migration approach helps avoid data loss, incorrect mapping and business disruption. |
+| Preserved Customer Relationships | Important account, contact, opportunity and activity relationships are retained during migration. |
+| Faster Go-Live | A well-planned migration enables a smoother and faster SugarAI implementation. |
+| AI-Ready Data [NEW] | SugarAI's recommendations are only as good as the data behind them. Clean, connected records give Smart Prompts, AI summaries and account insights a reliable foundation. |
 ## Section 16: Technology
 Layout: chips
 H2: Common CRM Data Challenges We Solve
-Intro: Before migrating to a new CRM, organisations often face data challenges. Our service turns disorganised customer data into a structured SugarAI database.
-Chips: Duplicate customer records · Incomplete contact details · Incorrect customer information · Inconsistent data formats · Unstructured spreadsheet-based records · Missing ownership · Poor account-to-contact relationships · Inaccurate pipeline data · Lack of standardised industry and region values · Data scattered across teams and systems
+Intro: Before migrating to a new CRM, organisations often encounter various data-related challenges. Our service is designed to transform disorganised customer data into a structured SugarAI database.
+Chips: Duplicate customer records · Incomplete contact details · Incorrect customer information · Inconsistent data formats · Unstructured spreadsheet-based records · Missing ownership · Poor account-to-contact relationships · Inaccurate pipeline data · Lack of standardised industry and region · Data scattered across different teams and systems
 ## Section 17: NIL
 ## Section 18: Related Information [NEW]
 Layout: expandable list with button
@@ -109,22 +135,26 @@ Buttons: Schedule a Call
 Eyebrow: FAQs
 H2: Frequently Asked Questions
 Q: What is CRM data migration?
-A: CRM data migration means moving customer, contact, sales, activity and relationship information from your current CRM or spreadsheets into a new platform like SugarAI.
+A: Migrating CRM data involves moving customer, contact, sales, activity and relationship information from your current CRM system, or even a spreadsheet, into a new platform like SugarAI.
 Q: Can you migrate data from Salesforce to SugarAI?
-A: Absolutely. We handle field mapping, data cleansing, deduplication, relationship mapping and post-migration validation.
-Q: Can you migrate data from Zoho, Microsoft Dynamics or other CRMs?
-A: Yes. We support migration from Zoho CRM, Microsoft Dynamics, HubSpot, Oracle and various other systems to SugarAI.
-Q: Can you migrate customer data from Excel or CSV files?
-A: Yes. We review, cleanse, structure and migrate spreadsheet data into SugarAI.
-Q: Why is data cleansing important before migration?
-A: Cleansing removes duplicates, fixes errors, standardises formats and makes sure only accurate, useful data reaches SugarAI, which also makes SugarAI's AI recommendations more reliable.
-Q: Can historical records and relationships be migrated?
-A: Wherever technically feasible, we migrate account and contact relationships, opportunity links, tasks, notes, activities and historical records.
-Q: How do you ensure migrated data is accurate?
-A: We run validation checks, reconcile record counts, compare source and target data, report exceptions and complete a post-migration review.
-Q: Can custom fields and modules be migrated?
-A: Yes. We map custom fields and modules to SugarAI to fit your business needs and system setup.
+A: Absolutely. We can help you transition from Salesforce to SugarAI, taking care of everything from field mapping and data cleansing to deduplication, relationship mapping and validating the data after migration.
+Q: Can you migrate data from Zoho CRM or Microsoft Dynamics?
+A: For sure. We also support moving data from Zoho CRM, Microsoft Dynamics and various other CRM systems to SugarAI.
+Q: Can spreadsheet data be migrated to SugarAI?
+A: If you have customer and contact data stored in Excel or CSV files, we can help you review, cleanse, structure and migrate that data into SugarAI seamlessly.
+Q: Why is data cleansing important before CRM migration?
+A: Data cleansing is crucial as it helps eliminate duplicates, fix errors, standardise formats and ensure that only the most accurate and useful data makes its way into SugarAI.
+Q: Will customer relationships and activity history be migrated?
+A: Whenever possible and technically feasible, we can map and migrate account relationships, contact relationships, opportunity links, tasks, notes, activities and historical records into SugarAI.
+Q: How do you ensure data accuracy after migration?
+A: To ensure everything is accurate, we conduct validation checks, reconcile record counts, compare source to target data, report exceptions and perform a thorough post-migration review.
+Q: Do you support custom fields and custom modules?
+A: Yes. We can also access and map custom fields and modules to SugarAI, tailored to fit your specific business needs and system setup.
+Q: How long does a CRM migration take? [NEW]
+A: A typical migration from Salesforce takes 4 to 8 weeks. The timeline for any migration depends on your data volume, the number of customisations and the integrations involved, and we agree it with you during discovery.
 Q: Should our new CRM look exactly like our old one? [NEW]
-A: No. We migrate customer history, proven processes and critical reports, and leave behind duplicates, obsolete workflows, unused fields and customisations nobody understands, so you do not rebuild the problems you are leaving.
+A: No. We carry forward customer history, proven processes and critical reports, and leave behind duplicate records, obsolete workflows, unused fields and customisations nobody understands, so you don't rebuild the problems you are moving away from.
 Q: Can you move our on-premise Sugar system to SugarCloud? [NEW]
-A: Yes. The instance is upgraded to the latest cloud version, code-level customisations and third-party integrations are reviewed and adjusted where needed, and the system is tested in a cloud sandbox before the go-live import. The timeline depends on your current version, customisations and data volume.
+A: Yes. We upgrade the instance to the latest cloud version, review and adjust code-level customisations and third-party integrations, and test in a cloud sandbox before the go-live import. The timeline depends on your current version, customisations and data volume.
+Q: Why does clean data matter for SugarAI's AI features? [NEW]
+A: AI recommendations are only as reliable as the data they draw on. Clean, deduplicated and well-linked records mean Smart Prompts, AI summaries and account insights point your teams to the right customers and actions.
