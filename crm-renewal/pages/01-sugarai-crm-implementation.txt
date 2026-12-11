@@ -28,7 +28,7 @@ Buttons: Request a Callback
 ## Section 8: Certification
 Layout: badge carousel
 Eyebrow: OUR CRM PARTNERSHIP
-H2: Certified SugarAI Implementation Partner
+H2: Your SugarAI Implementation Partner
 Paragraph: HAMT Infotech is a SugarAI partner, combining CRM implementation knowledge with expertise in digital transformation, ERP consulting, IT audit, compliance and automation.
 Badges: SugarAI Logo
 ## Section 9: NIL
