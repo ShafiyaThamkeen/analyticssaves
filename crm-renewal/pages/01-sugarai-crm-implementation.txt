@@ -14,13 +14,11 @@ Services strip: SugarAI CRM Products Suite · CRM for Retail · CRM for Manufact
 Layout: image left (360° → 36° → 3.6° graphic), text right
 Eyebrow: WHY IT MATTERS
 H2: From 360° to 3.6°: Why AI CRM Implementation Needs the Right Partner
-Paragraph: Every CRM promises a 360° view of the customer, yet for many teams that view turns into noise, and sellers spend their time feeding the system instead of talking to customers. SugarAI narrows the 360° view to the 36° that matters and then to the 3.6° that drives action: clear next steps that grow accounts. That focus does not happen by default. It depends on a careful implementation: the right data model, clean data, connected ERP and email, and AI features set up around how your teams actually work.
+Paragraph: Every CRM promises a 360° view, but for many teams it turns into noise. SugarAI narrows it to what matters and what to do next, and a careful implementation is what makes that happen.
 TABLE: View | Text
-| 360°: Everything | We bring your customer, sales and ERP data into one place, so sales runs from a single system. |
-| 36°: What matters | We set up the data, roles and dashboards so each team starts with the accounts and deals that matter most. |
-| 3.6°: Action | We configure SugarAI's guidance so every seller knows the next move: more time selling and more consistent results. |
-Paragraph [NEW]: Moving to SugarAI is not simply replacing one CRM with another. It changes the role CRM plays in your business, from a system of record that users have to feed to a system of guidance that serves them. When sellers receive insights, account intelligence and next steps that help them win, adoption happens naturally.
-Points: Processes mapped before anything is configured · Clean, connected data that SugarAI's AI can trust · AI features switched on for the right roles from day one · Adoption planned, not left to chance · A delivery approach sized to your users and complexity
+| 360°: Everything | All customer, sales and ERP data in one place. |
+| 36°: What matters | Each team starts with the accounts and deals that matter most. |
+| 3.6°: Action | Every seller knows the next move. |
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
 Eyebrow: SUGARAI IMPLEMENTATION SERVICES
@@ -81,16 +79,7 @@ TABLE: Role | What SugarAI gives them
 | CEO / Managing Director | Real-time pipeline visibility and revenue forecasting; customer acquisition cost and lifetime value metrics; cross-departmental performance dashboards; data-driven strategic decision-making; AI Analytics answers in plain language [NEW] |
 | VP Sales / Commercial Director | AI-prioritised leads and opportunity scoring; Smart Prompts that tell each rep where to focus [NEW]; automated deal workflows and approval chains; accurate forecasting with pipeline analytics; mobile CRM for field sales teams |
 | Head of Customer Service | Smart case routing and SLA monitoring; omnichannel support (email, chat, phone, portal); knowledge base and self-service portal; CSAT and NPS tracking across accounts; Sugar Cube for instant case context [NEW] |
-## Section 11: Why Choose
-Layout: intro on the left, points with text on the right
-Eyebrow: WHY US
-H2: CRM Expertise Backed by Digital Transformation Excellence
-TABLE: Point | Text
-| Focused on Digital Transformation | Our commitment goes beyond implementing CRM software. With a strong background in digital transformation, ERP consulting, automation, compliance and business process optimisation, we make sure CRM solutions meet your business needs. |
-| UAE & Middle East Expertise | Solutions tailored for the UAE and the broader Middle East, with Arabic/RTL design, data residency support aligned with PDPL, DIFC and ADGM requirements, multi-currency and multi-entity setups, and local support. |
-| Seamless Integration | Deep integration with SAP, Oracle, NetSuite, Dynamics 365, Tally, QuickBooks, Office 365 and custom APIs, connecting SugarAI to your ERP, accounting, marketing and communication systems. |
-| Advanced Analytics with Power BI | We connect SugarAI with Power BI dashboards for CRM analytics, customer insights and executive reporting. |
-| AI Delivered, Not Just Licensed [NEW] | We configure and train teams on Smart Prompts, Sugar Cube, AI Analytics and Sugar Predict, so the AI you pay for is used every day. |
+## Section 11: NIL
 ## Section 12: Industry We Focus On
 Layout: expanding image panels
 Eyebrow: INDUSTRIES
@@ -101,41 +90,20 @@ TABLE: Industry | Panel text
 | Manufacturing and Distribution | Connect sales with orders, accounts and service: distributor management; quote-to-order handoff to ERP; installed base and warranty tracking; territory and forecast management; Sugar Predict reorder and cross-sell insights [NEW]. |
 | Healthcare and Life Sciences | Support provider, patient and partner engagement within privacy controls: provider relationships; referral and event tracking; service cases; controlled access to sensitive data. |
 | Education and Public Sector | Handle inquiries, applications and stakeholder communication: inquiry and application tracking; stakeholder records; case and request management; reporting for planning and accountability. |
-## Section 13: Call Box
-Layout: complimentary services
-Eyebrow: GET STARTED
-H2: Start Your CRM Transformation with HAMT Infotech
-TABLE: Complimentary service | Text
-| CRM Readiness Assessment | Evaluate your current customer management processes, data quality and CRM maturity. We identify improvement opportunities and provide a practical roadmap, including the AI use cases that fit your data. |
-| Personalised SugarAI CRM Demonstration | Discover SugarAI with a demonstration tailored to your industry, processes and customer engagement needs, including Smart Prompts and Sugar Cube with sample data. |
-| Proof of Concept (4 Weeks) | Test a configured platform that showcases key workflows and real business scenarios, giving you confidence before implementing at scale. |
-| CRM Health & Optimisation Review | Already using SugarAI or SugarCRM? Our specialists evaluate performance, user engagement and process efficiency, and show how to adopt the latest AI features. |
-Buttons: Get a Free Consultation
+## Section 13: NIL
 ## Section 14: Process (Infographic)
 Layout: methodology cards with steps
 Eyebrow: OUR METHODOLOGY
 H2: Proven CRM Implementation Structures
-Intro: Every CRM project is different. That's why we offer structured delivery approaches tailored to your business requirements, deployment complexity and growth plans, aligned with SugarAI's own onboarding methodologies. Choose the methodology that works for your business.
 TABLE: Methodology | Best for | Steps and scope
-| InsightStart: Enterprise AI CRM Rollouts | Growing businesses with advanced CRM requirements: multi-department rollouts, complex integrations and enterprise governance. Timeline: 8 to 24 weeks. Follows SugarAI's Tailored Solution approach: requirements and design up front, then delivery in sprints, with a defined governance model of communication, activities, tools and templates at every step. Suits business transformation across several systems, multi-region teams with complex permissions, and industry-specific data. | Discovery & requirements mapping · Solution design & architecture, including AI use cases [NEW] · Configure, build & validate with regular stakeholder reviews · Data migration & system integration · User testing & enablement · Go-live & continuous improvement |
-| QuickStart: AI-Ready CRM for SMBs | Small and medium-sized businesses wanting fast results: single-team focus, fast time-to-value, budget-friendly. Timeline: 2 to 4 weeks. Follows SugarAI's Guided onboarding: best-practice configuration with expert guidance. | Rapid discovery: half-day workshop · Configure & build: pre-configured best-practice templates in an intensive sprint · Data import with validation checks · Train & launch: hands-on training, go-live support and 30 days of post-launch assistance |
-| SugarAI Accelerator: 4 Weeks to AI-Powered Go-Live | Sales teams that want a live, AI-guided system in 4 weeks. A structured, fixed-scope engagement, then extend in sprints (SugarAI's Hybrid onboarding). Each sprint has defined deliverables and a clear plan for sequence, effort and timelines, so extra capabilities such as approval workflows, ERP connections or role-based visibility are added in a controlled way. | Requirements workshop and process mapping · Sugar Sell configuration with custom fields and modules · Data migration from existing CRM or spreadsheets · Up to 3 workflow automations · Smart Prompts and Sugar Cube set up for your sales team [NEW] · Dashboards for sales managers · Role-based training (sales and admin) · Documentation and admin guide · 30 days post-launch support |
-| Sugar Predict Fast Track [NEW] | Distributors, manufacturers and wholesalers that want ERP insights in their sellers' hands quickly. | ERP data extraction (customers, products, product groups and sales) · Data load and validation · Nightly automated refresh · Go-live with training. System-ready in about 1 week from an ERP export, or about 30 days when Sugar extracts the data for common ERPs. |
-Journey heading [NEW]: Crawl, Walk, Run: How Every SugarAI Implementation Grows
-TABLE: Stage | Text
-| Start with outcomes | Before any configuration, we agree what success looks like: better forecast accuracy, faster onboarding, higher win rates or stronger retention. These outcomes guide every decision that follows. |
-| Crawl: configure the foundation | Customer information, pipeline and forecasting, ERP context through a one-way integration, and connection to email, calendar and mobile. Start small and win early, rather than trying to perfect every process before go-live. |
-| Walk: connect and migrate | Lead-to-order automation with your ERP, customer intelligence and AI-driven recommendations. We migrate customer history, proven processes and critical reports, and leave duplicates, obsolete workflows and unused fields behind. |
-| Get people ready | Champions across teams, training for managers and stakeholders, and several learning paths for sellers: live training, self-paced content, written guides, video and peer coaching. The aim is no surprises on go-live day. |
-| Run: grow and innovate | Risk detection, growth opportunities, cross-sell and buying-pattern recommendations, account health insights and wider workflow automation, delivered as steady improvements rather than big-bang releases. |
+| InsightStart | HAMT Infotech presents InsightStart, a methodical approach to CRM implementation geared towards organizations facing intricate processes, multi-department deployments and large-scale needs. Timeline: 8 to 24 weeks. Multi-department rollouts, complex integrations, enterprise governance. | Discovery & Requirements Mapping: assess workflows, define requirements and set business objectives · Solution Design & Architecture: design the CRM data model, security, integrations and deployment roadmap · Configure, Build & Validate: configure and develop the CRM with regular stakeholder reviews · Data Migration & System Integration: migrate critical data and integrate CRM with ERP and other applications · User Testing & Enablement: conduct user testing, provide training and support user adoption · Go-Live & Continuous Improvement: deploy the CRM, monitor performance and optimize continuously |
+| QuickStart | QuickStart is HAMT Infotech's rapid CRM implementation solution, tailored for small to medium-sized businesses looking for fast results. It offers a CRM solution in a matter of days or weeks, rather than months. Timeline: 2 to 4 weeks. Single-team focus, fast time-to-value, budget-friendly. | Rapid Discovery: a focused half-day workshop to gather essential requirements, key workflows and primary outcomes · Configure & Build: pre-configured best-practice templates, customized for your business, in an intensive sprint · Data Import: smooth data migration from spreadsheets or an existing CRM, complete with validation checks · Train & Launch: hands-on training for your team, dedicated go-live support and 30 days of post-launch assistance |
+| Sugar CRM Accelerator: 4 Weeks to CRM Go-Live | Get your sales team running on SugarAI CRM in 4 weeks. From requirements workshop to live system, a structured, fixed-scope engagement designed to deliver fast time-to-value. | Requirements workshop and process mapping · Sugar Sell configuration with custom fields and modules · Data migration from existing CRM or spreadsheets · Up to 3 workflow automations · Dashboard setup for sales managers · Configured Sugar Sell environment (cloud) · Migrated and validated customer data · Custom dashboards and reports · Role-based user training (sales + admin) · Documentation and admin guide · 30 days post-launch support |
 ## Section 15: Benefits [NEW]
 Layout: image cards with titles
 H2: What a Well-Run SugarAI Implementation Delivers
 Image cards (titles only): Faster Time to Value · Higher User Adoption · Clean, Connected Data · AI Guidance from Day One · Lower Implementation Risk · Lower Cost of Ownership · Built-In Best Practices · Clear Governance at Every Step · Early Wins That Build Momentum · A CRM That Grows With You
-## Section 16: Technology [NEW]
-Layout: chips
-H2: Platforms and Tools We Implement
-Chips: Sugar Sell · Sugar Predict · Sugar Serve · Sugar Market · Sugar Connect · SugarCloud · Sugar Enterprise (on-premise) · Studio and Module Builder · REST API · Power BI · Microsoft 365 · Google Workspace
+## Section 16: NIL
 ## Section 17: NIL
 ## Section 18: Related Information [NEW]
 Layout: expandable list with button
@@ -160,9 +128,9 @@ A: Yes. We provide post-implementation support, annual maintenance contracts (AM
 Q: Can you integrate SugarAI CRM with Power BI to enable advanced analytics?
 A: Yes. We connect SugarAI with Power BI for advanced dashboards, sales analytics, customer insights, KPI tracking, forecasting and executive reporting beyond the standard CRM reports.
 Q: How long does a SugarAI implementation take? [NEW]
-A: QuickStart projects typically go live in 2 to 4 weeks, the SugarAI Accelerator in 4 weeks, and InsightStart programmes in 8 to 24 weeks, depending on users, processes and integrations.
+A: QuickStart projects typically go live in 2 to 4 weeks, the Sugar CRM Accelerator in 4 weeks, and InsightStart programmes in 8 to 24 weeks, depending on users, processes and integrations.
 Q: Which implementation methodology is right for us? [NEW]
-A: QuickStart suits smaller teams with standard processes, the 4-week Accelerator suits sales teams that need to go live fast, and InsightStart suits multi-department rollouts with complex integrations. We recommend the right path after a free readiness assessment.
+A: QuickStart suits smaller teams with standard processes, the 4-week Sugar CRM Accelerator suits sales teams that need to go live fast, and InsightStart suits multi-department rollouts with complex integrations. We recommend the right path after a free readiness assessment.
 Q: We run SugarCRM on-premise. Can you move us to SugarAI in the cloud? [NEW]
 A: Yes. We support migration from on-premise Sugar installations to SugarCloud, SugarAI's fully managed cloud, including the upgrade to the latest release and a review of customisations so they work in the cloud.
 Q: Should we implement everything at once? [NEW]
