@@ -28,7 +28,13 @@ TABLE: Tab | Description | Key areas
 Buttons: Request a Callback
 ## Section 5: NIL
 ## Section 6: NIL
-## Section 7: NIL
+## Section 7: Learning Paths for Every User [NEW]
+Layout: icon grid
+Eyebrow: HOW PEOPLE LEARN
+H2: Multiple Learning Paths, One Goal: No Surprises at Go-Live
+Intro: People learn in different ways, so we give sellers, managers and administrators several routes to confidence before rollout.
+Icons: Live training · Self-paced content · Written documentation · Video enablement · Peer coaching · Champions in every team · Manager and stakeholder sessions · SugarClub and Sugar University
+Note: By the time rollout arrives, people should feel prepared, confident and excited.
 ## Section 8: NIL
 ## Section 9: Our Capabilities
 Layout: expandable list
@@ -39,26 +45,36 @@ TABLE: Capability | Text
 | CRM Governance & Super User Enablement | Data quality standards, usage policies, duplicate prevention, super-user training, issue escalation and continuous improvement. |
 | Post-Go-Live Support and Hypercare | User query support, refresher sessions, issue tracking, process clarification, adoption monitoring and feedback review. |
 | Continued Learning [NEW] | Access to SugarClub and SugarAI's self-paced learning paths so teams keep building skills after training. |
-## Section 10: NIL
+## Section 10: Use Case [NEW]
+Layout: three image cards
+Eyebrow: MEASURE WHAT MATTERS
+H2: We Measure Impact, Not Just Logins
+TABLE: Measure | Text
+| Adoption | Feature utilisation across roles, so you can see who is using SugarAI and its AI features, and where support is needed. |
+| Sales outcomes | Sales cycle time, forecast accuracy and win rate improvement. |
+| Efficiency and growth | Administrative time saved, customer retention and account growth, and time to productivity for new sellers. |
 ## Section 11: Why Choose
 Layout: intro on the left, icon points on the right
 H2: Why Choose Us?
-Intro: As SugarAI partners, we help organisations maximise their CRM investment through tailored training, adoption strategies and ongoing support. Our approach goes beyond outlining features; we show users how SugarAI enhances their daily tasks, streamlines customer management, improves reporting and supports business objectives.
-Points (titles with icons): Role-Based Training · Training on Your Own Configuration · AI Features Covered for Every Role [NEW] · Practical Documentation · Ongoing Adoption Support
+Intro: As SugarAI partners, we help organisations maximise their CRM investment through tailored training, user adoption strategies and ongoing support. Our approach goes beyond outlining CRM features; we empower users by showing how SugarAI supports their daily work. We provide:
+Points (titles with icons): Practical and role-specific training · Hands-on workshops · Clear documentation · Business-process-focused guidance · Change-management support · Post-go-live assistance · Adoption improvement recommendations · AI features covered for every role [NEW]
 ## Section 12: NIL
 ## Section 13: NIL
 ## Section 14: Process (Infographic)
 Layout: numbered infographic
 H2: Our Approach
 TABLE: Step | Text
-| 01 Assess | Understand roles, processes and current CRM skills |
-| 02 Plan | Build a role-based training and adoption plan |
-| 03 Train | Deliver workshops, guides and AI feature sessions |
-| 04 Support and Measure | Hypercare, refresher sessions and adoption tracking |
+| 01 Understand Your CRM and Business Processes | We begin by understanding your CRM platform, user groups, business workflows, pain points and adoption challenges. |
+| 02 Define Role-Based Training Needs | We identify training requirements for each user group, including sales, marketing, service, admin, management and super users. |
+| 03 Develop Training Materials | We prepare customised training materials, user guides, process flows and practical examples aligned with your SugarAI setup. |
+| 04 Conduct Hands-On Training | We deliver interactive training sessions and workshops using real-life scenarios relevant to your business. |
+| 05 Support Adoption and Change Management | We help users transition through communication, feedback, champion support and adoption monitoring. |
+| 06 Provide Post-Go-Live Assistance | We support users after launch through refresher sessions, issue handling and continuous improvement recommendations. |
 ## Section 15: Benefits
 Layout: image cards with titles
 H2: Key Benefits
-Image cards (titles only): Higher User Adoption · Cleaner, More Complete Data · Consistent Sales and Service Processes · Reliable Reports and Dashboards · Confident Use of AI Features [NEW] · Better Return on CRM Investment
+Intro: With our CRM Training & Adoption Services, your organisation can achieve:
+Image cards (titles only): Improved CRM user adoption · Better data quality and reporting accuracy · Increased sales and service team productivity · Reduced manual work outside the CRM · Stronger alignment between sales, marketing and service · Faster onboarding of new CRM users · Better customer visibility and engagement · Improved return on CRM investment · Greater confidence among users and administrators · Sustainable CRM usage across the organisation
 ## Section 16: NIL
 ## Section 17: NIL
 ## Section 18: Related Information
@@ -86,3 +102,7 @@ Q: Do you support users after training?
 A: Yes. We provide ongoing support after launch, including refresher training, user query assistance, feedback collection, adoption tracking and improvement recommendations.
 Q: Will you train our teams on SugarAI's AI features? [NEW]
 A: Yes. We cover Smart Prompts, Sugar Cube, Meeting Preparation, AI Analytics and AI Summaries for the roles that use them, so AI becomes part of everyday work.
+Q: How do you measure whether training has worked? [NEW]
+A: We look beyond login statistics. We track feature use across roles alongside business outcomes such as sales cycle time, forecast accuracy, win rate, administrative time saved and how quickly new sellers become productive.
+Q: Why does adoption happen more naturally with SugarAI? [NEW]
+A: When sellers receive insights, account intelligence and next steps that help them win, the CRM becomes something they want to use rather than something they are required to use. Our training shows each role how to act on that guidance.

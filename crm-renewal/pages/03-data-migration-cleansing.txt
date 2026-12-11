@@ -13,6 +13,10 @@ Layout: image left, text right
 Eyebrow: IMPORTANCE
 H2: Why CRM Data Migration Matters
 Paragraph: Many organisations face outdated, duplicate, incomplete or inconsistent customer data scattered across systems and spreadsheets. Poor data quality hinders sales decisions, engagement, marketing, reporting and CRM adoption. A successful migration isn't just about moving old data into a new system; it's about improving the quality, usability and value of your customer information. In SugarAI, it matters even more: Smart Prompts, AI Summaries and Sugar Predict recommendations are only as reliable as the data behind them. [NEW]
+Paragraph [NEW]: A migration is also the right moment to leave old problems behind. We help you carry forward what has value and leave the baggage in the old system, so SugarAI does not recreate the issues you are moving away from.
+TABLE: Decision | Items
+| Carry forward | Customer history · Proven business processes · Critical reporting requirements · Valuable institutional knowledge |
+| Leave behind | Duplicate records · Obsolete workflows · Unused fields · Legacy complexity · Customisations nobody understands |
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
 Eyebrow: WHAT WE DO
@@ -37,13 +41,14 @@ Icons: Salesforce · Microsoft Dynamics 365 · Zoho CRM · HubSpot · Oracle CRM
 ## Section 9: Our Capabilities
 Layout: expandable list
 H2: What Data Can Be Migrated?
+Intro: We can assist with the migration of key CRM data, including:
 TABLE: Data | Text
-| Customer and contact data | Accounts, contacts, leads and ownership |
-| Sales data | Opportunities, pipeline stages and quotes |
-| Activities | Calls, meetings, tasks, notes and attachments |
-| Marketing data | Campaigns, lists and responses |
-| Service data | Cases and service history |
-| Custom data | Custom modules and fields |
+| Customer accounts and contacts | Accounts, contacts and user ownership and assignment data |
+| Leads and sales activities | Leads, opportunities and the sales pipeline |
+| Activities and history | Tasks, calls, meetings, notes, comments, emails and communication history |
+| Marketing and service | Campaign data and customer service cases |
+| Products and services | Product and service records |
+| Custom data | Custom fields, custom objects and attachments, where applicable |
 ## Section 10: Use Case
 Layout: three image cards
 H2: Ready to Make the Switch?
@@ -58,21 +63,37 @@ TABLE: From | What we do
 | From on-premise Sugar to SugarCloud [NEW] | We support the move to SugarAI's managed cloud, including the upgrade to the latest release and review of customisations. |
 ## Section 11: NIL
 ## Section 12: NIL
-## Section 13: NIL
+## Section 13: Call Box [NEW]
+Layout: complimentary services
+H2: Moving from On-Premise Sugar to SugarCloud?
+Paragraph: Running Sugar on-premise means managing servers, storage, patches, upgrades and IT resources. Moving to SugarCloud, SugarAI's fully managed cloud, reduces that burden and makes it easier to stay current with the latest SugarAI innovations, including its newest AI features.
+List heading: What the move gives you
+TABLE: Benefit | Text
+| Lower total cost of ownership | Less time and money spent on infrastructure and maintenance |
+| Stronger security posture | A managed environment with stronger identity and access controls |
+| Continuous innovation | Easier access to every new release and AI capability |
+| A guided path | Upgrade to the latest cloud version, remediation of customisations, testing in a cloud sandbox and a planned go-live cutover |
+Buttons: Plan Your Cloud Migration
 ## Section 14: Process (Infographic)
 Layout: numbered infographic
 H2: Migration Planning and Execution
-Intro: Our approach is structured and controlled, minimising risk and ensuring a smooth transition to SugarAI.
+Intro: Our approach to migration is structured and controlled, minimising risks and ensuring a seamless transition to SugarAI.
 TABLE: Step | Text
-| 01 Assess and Plan | Review source systems, data volumes, data quality and SugarAI target design |
-| 02 Cleanse and Map | Clean, deduplicate and map fields and relationships |
-| 03 Migrate and Validate | Trial and final loads with reconciliation and exception reports |
-| 04 Go Live and Support | Cutover, user checks and post-migration support |
+| 01 Discovery and Data Assessment | Review existing CRM systems, spreadsheets, data sources, data volume and migration objectives. |
+| 02 Data Mapping and Migration Design | Prepare a detailed mapping between source systems and SugarAI fields, modules and workflows. |
+| 03 Data Cleansing and Deduplication | Cleanse, standardise, validate and deduplicate the data before migration. |
+| 04 Business Review and Sign-Off | Review the migrated sample data and confirm whether the structure and output meet business expectations. |
+| 05 Final Migration | Execute the final migration into SugarAI based on the approved mapping and migration plan. |
+| 06 Post-Migration Validation | Reconcile migrated records, validate relationships, review exceptions and support business users during go-live. |
 ## Section 15: Benefits
 Layout: image cards with titles
 H2: Benefits of Our CRM Data Migration & Cleansing Services
-Image cards (titles only): Clean, Reliable Customer Data · Preserved Relationships and History · Faster User Adoption · Accurate Reporting from Day One · AI-Ready Data for SugarAI [NEW] · Lower Migration Risk
-## Section 16: NIL
+Image cards (titles only): Improved Data Quality · Reduced Duplicate Records · Stronger CRM Adoption · Reduced Migration Risk · Preserved Customer Relationships · Faster Go-Live · AI-Ready Data for SugarAI [NEW]
+## Section 16: Technology
+Layout: chips
+H2: Common CRM Data Challenges We Solve
+Intro: Before migrating to a new CRM, organisations often face data challenges. Our service turns disorganised customer data into a structured SugarAI database.
+Chips: Duplicate customer records · Incomplete contact details · Incorrect customer information · Inconsistent data formats · Unstructured spreadsheet-based records · Missing ownership · Poor account-to-contact relationships · Inaccurate pipeline data · Lack of standardised industry and region values · Data scattered across teams and systems
 ## Section 17: NIL
 ## Section 18: Related Information [NEW]
 Layout: expandable list with button
@@ -103,3 +124,7 @@ Q: How do you ensure migrated data is accurate?
 A: We run validation checks, reconcile record counts, compare source and target data, report exceptions and complete a post-migration review.
 Q: Can custom fields and modules be migrated?
 A: Yes. We map custom fields and modules to SugarAI to fit your business needs and system setup.
+Q: Should our new CRM look exactly like our old one? [NEW]
+A: No. We migrate customer history, proven processes and critical reports, and leave behind duplicates, obsolete workflows, unused fields and customisations nobody understands, so you do not rebuild the problems you are leaving.
+Q: Can you move our on-premise Sugar system to SugarCloud? [NEW]
+A: Yes. The instance is upgraded to the latest cloud version, code-level customisations and third-party integrations are reviewed and adjusted where needed, and the system is tested in a cloud sandbox before the go-live import. The timeline depends on your current version, customisations and data volume.

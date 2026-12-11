@@ -14,6 +14,7 @@ Layout: image left, text right
 Eyebrow: SIGNIFICANCE
 H2: Why CRM Strategy Matters
 Paragraph: Many CRM projects stumble because organisations prioritise the tool over the strategy. Without a well-defined roadmap, businesses face poor user adoption, disjointed processes, duplicate data, limited reporting and underused CRM investments. With an AI-powered CRM like SugarAI, strategy matters even more: AI guidance is only as good as the processes and data behind it.
+Paragraph [NEW]: The best CRM projects start with business value, not a feature list. Instead of asking "What features do we need?", we start with "What outcomes do we want?" and let those outcomes drive every decision that follows.
 Note: We help you answer key questions such as:
 TABLE: Key question | Why it matters
 | What business objectives should the CRM support? | Keeps the CRM tied to revenue, retention and service goals |
@@ -34,8 +35,21 @@ TABLE: Tab | Description | Key areas
 | 05. CRM Vision and Target Operating Model | We define how SugarAI will support your teams, customers and management decisions. | CRM ownership and governance; standard data structure; streamlined processes; automated workflows; integrated reporting |
 Buttons: Request a Callback
 ## Section 5: NIL
-## Section 6: NIL
-## Section 7: NIL
+## Section 6: Crawl, Walk, Run (Infographic) [NEW]
+Layout: central logo with branches
+Eyebrow: PHASED ROADMAP
+H2: A Roadmap That Builds Momentum
+Intro: Trying to perfect every process, screen, workflow and integration before go-live leads to frustration and delays. We plan your SugarAI roadmap in stages, so early wins build confidence, confidence builds adoption and adoption builds results.
+TABLE: Branch | Systems
+| Crawl: foundation | Customer information, Pipeline and forecasting, ERP context (one-way), Email, calendar and mobile |
+| Walk: connected intelligence | Lead-to-order ERP automation, Customer intelligence, AI-driven recommendations |
+| Run: growth and automation | Risk detection, Growth opportunity identification, Extensive workflow automation |
+## Section 7: Outcomes We Help You Define [NEW]
+Layout: icon grid
+Eyebrow: START WITH OUTCOMES
+H2: Business Outcomes Your CRM Roadmap Should Target
+Intro: Every roadmap we build is anchored to measurable outcomes agreed with your leadership team.
+Icons: Better forecast accuracy · Faster onboarding of new sellers · Improved seller productivity · Better customer retention · Higher win rates · Greater visibility into customer health
 ## Section 8: NIL
 ## Section 9: Our Capabilities
 Layout: expandable list
@@ -49,7 +63,14 @@ TABLE: Capability | Text
 | CRM integration services | Connect SugarAI with ERP and business systems |
 | CRM training & adoption | Help every role use SugarAI's AI with confidence |
 | Managed CRM support | Keep SugarAI improving after go-live |
-## Section 10: NIL
+## Section 10: Use Case [NEW]
+Layout: three image cards
+Eyebrow: AVOID THE COMMON TRAPS
+H2: Roadmap Mistakes We Help You Avoid
+TABLE: Mistake | How we avoid it
+| Overengineering too early | Spending months perfecting a process nobody uses. We define quick wins, deliver them, communicate them and repeat. |
+| Ignoring change management | Technology does not drive adoption, people do. Communication, enablement and support are built into the roadmap from the start. |
+| Treating AI like a feature | AI is not a checkbox on a requirements list. We plan where SugarAI's recommendations, prioritisation and next-best actions will create real value. |
 ## Section 11: NIL
 ## Section 12: NIL
 ## Section 13: NIL
@@ -65,7 +86,7 @@ TABLE: Phase | What it covers
 ## Section 15: Benefits
 Layout: image cards with titles
 H2: Benefits of Our CRM Strategy & Roadmap Service
-Image cards (titles only): Clear Direction Before Implementation · Better Alignment With Business Goals · Improved User Adoption · Reduced Implementation Risk · Stronger Customer Visibility · AI Use Cases That Pay Off [NEW] · Improved Reporting and Forecasting
+Image cards (titles only): Outcomes Defined Before Features [NEW] · Early Wins That Build Momentum [NEW] · Clear Direction Before Implementation · Better Alignment With Business Goals · Improved User Adoption · Reduced Implementation Risk · Stronger Customer Visibility · AI Use Cases That Pay Off [NEW] · Improved Reporting and Forecasting
 ## Section 16: NIL
 ## Section 17: NIL
 ## Section 18: Related Information [NEW]
@@ -93,3 +114,9 @@ Q: How does HAMT Infotech facilitate user adoption?
 A: We design CRM processes that are straightforward and user-friendly. Our strategy includes stakeholder engagement, role-specific requirements, simplified workflows, training recommendations, change management planning and phased rollout support.
 Q: What are the main deliverables of the CRM Strategy & Roadmap service?
 A: Key deliverables typically include a current state assessment, a gap analysis, a summary of stakeholder requirements, an AI use-case shortlist for SugarAI and a target CRM operating model with a phased roadmap.
+Q: Should our roadmap start with a list of CRM features? [NEW]
+A: No. We start with the outcomes you want, such as better forecast accuracy, higher win rates, faster onboarding or stronger retention. Features and phases are then chosen to deliver those outcomes.
+Q: How do we evaluate AI when planning a CRM? [NEW]
+A: Ask how the AI will make your salespeople better, not just whether it exists. Useful AI helps sellers decide who to call, which accounts need attention, where risk is emerging and which opportunities they are missing. We map these questions to SugarAI's capabilities in your roadmap.
+Q: Why plan the roadmap in phases? [NEW]
+A: A crawl, walk, run approach gets a working foundation live quickly, then adds ERP automation, AI recommendations and wider automation in planned stages. Early wins build confidence and adoption, and each phase builds on the last.

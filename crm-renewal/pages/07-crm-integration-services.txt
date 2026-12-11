@@ -43,7 +43,15 @@ Intro: Our CRM integration solutions can connect SugarAI with multiple business 
 Icons: ERP systems · Accounting software · Email and collaboration tools · Marketing automation platforms · Customer support platforms · E-commerce platforms · Business intelligence and reporting tools · Payment platforms · Customer portals · Inventory and logistics systems · Custom databases and applications · Third-party cloud platforms
 Note: We help you create a connected ecosystem where data flows accurately between departments and systems.
 ## Section 8: NIL
-## Section 9: NIL
+## Section 9: Our Capabilities [NEW]
+Layout: expandable list
+Eyebrow: CHOOSING AN ERP INTEGRATION APPROACH
+H2: Three Ways to Bring CRM and ERP Together
+Intro: Order history, purchasing patterns, product demand and customer profitability often live in ERP. Commercial teams need that context in CRM, in a form they can act on. We help you choose the right approach.
+TABLE: Capability | Text
+| Independent CRM connected to your ERP | Connect the CRM and ERP through custom development, middleware or an established connector. Gives freedom to choose the CRM and keep ERP investments, but development, mapping, testing and maintenance take time, and extra work is needed to present ERP data so sellers can act on it. |
+| CRM capabilities from your ERP vendor | Fewer vendors and systems to manage, and can suit simple sales processes. Opportunity management, automation and sales guidance may be limited as your sales process grows. |
+| CRM and ERP workflows developed together | Purchasing history and other ERP data inform account priorities and growth opportunities inside the CRM, with less bespoke development and more predictable scope and time to value. This is the approach behind Sugar Predict. |
 ## Section 10: Use Case
 Layout: three image cards
 H2: Key CRM Integration Use Cases
@@ -57,22 +65,25 @@ TABLE: Use case | Text
 ## Section 11: Why Choose
 Layout: intro on the left, icon points on the right
 H2: Why Choose Our CRM Integration Services?
-Intro: We connect your CRM with the tools you use every day, making it easier to manage customer data, automate tasks and improve team productivity. Our solutions are secure, scalable and customised to fit your business needs.
-Points (titles with icons): Expertise in SugarAI Integration · Business-Focused Implementation · Multi-System Integration Experience · Minimal Business Disruption · Custom API-Based Solutions
+Intro: We connect your CRM with the tools you use every day, making it easier to manage customer data, automate tasks and improve team productivity.
+Points (titles with icons): Expertise in SugarAI Integration · Multi-System Integration Experience · Custom API-Based Solutions · Secure and Scalable Architecture · Business-Focused Implementation · Minimal Business Disruption
 ## Section 12: NIL
 ## Section 13: NIL
 ## Section 14: Process (Infographic)
 Layout: numbered infographic
 H2: Our CRM Integration Approach
 TABLE: Step | Text
-| 01 Discovery and Requirement Assessment | We dive into your business processes, existing systems, data flows, pain points and integration goals. |
-| 02 Data Mapping and Workflow Design | We define data fields, system relationships, business rules, sync frequency, user roles and workflow logic. |
-| 03 API and Connector Development | We build secure APIs, connectors, middleware logic or custom components for your system landscape. |
-| 04 Testing, Deployment and Ongoing Support | Functional testing, data validation and UAT, then careful rollout, monitoring, issue resolution and enhancements. |
+| 01 Discovery and Requirement Assessment | We dive deep into your business processes, existing systems, data flows, pain points and integration goals. |
+| 02 Data Mapping and Workflow Design | We outline data fields, system relationships, business rules, sync frequency, user roles and workflow logic. |
+| 03 API and Connector Development | We build secure APIs, connectors, middleware logic or custom integration components for your system landscape. |
+| 04 Testing and Validation | Functional testing, data validation, error handling checks and user acceptance testing. |
+| 05 Deployment and Go-Live Support | Careful rollout with monitoring, user guidance and go-live support to keep disruption to a minimum. |
+| 06 Ongoing Support and Optimisation | Post-implementation support, performance monitoring, issue resolution and enhancements. |
 ## Section 15: Benefits
 Layout: image cards with titles
 H2: Benefits of CRM Integration
-Image cards (titles only): Eliminate Manual Data Entry · Improve Data Accuracy · Accelerate Sales & Finance Workflows · Richer AI Insights from Connected Data [NEW]
+Intro: Break down data silos and connect every customer touchpoint. CRM integration gives your teams real-time information, automated processes and greater efficiency.
+Image cards (titles only): Eliminate Manual Data Entry · Improve Data Accuracy · Accelerate Sales & Finance Workflows · Create a 360-Degree Customer View · Enhanced Customer Experience · Stronger Management Visibility · Scalable Digital Foundation · Richer AI Insights from Connected Data [NEW]
 ## Section 16: Technology
 Layout: chips
 H2: Technology and Integration Capabilities
@@ -107,3 +118,7 @@ Q: How long does CRM integration take?
 A: It depends on the number of systems, data complexity, API availability, customisation, testing scope and approvals. A straightforward integration can be completed quickly, while complex ERP or multi-system integrations need a structured plan.
 Q: Why does ERP integration matter for SugarAI's AI? [NEW]
 A: Sugar Predict reads ERP order and invoice history to recommend cross-sell, upsell and retention actions. Connecting your ERP is what makes those recommendations possible.
+Q: Which ERP integration approach is right for us? [NEW]
+A: It depends on your sales process and resources. A custom connection suits highly specialised needs with in-house technical support; ERP-vendor CRM can suit simple sales processes; and jointly developed CRM and ERP workflows suit teams that want to use purchasing data to prioritise accounts and find growth without heavy custom development.
+Q: What should we ask before committing to an ERP integration? [NEW]
+A: What development and configuration work is needed, what it will cost to build and maintain, who handles troubleshooting and updates when either system changes, and how ERP information will be shown to sellers and what they can do with it.

@@ -32,7 +32,14 @@ TABLE: Capability | Text
 | Role-Based Access & Security | Implement customised roles, permissions and access controls for governance and data security. |
 | AI-Ready Configuration [NEW] | Structure fields, account hierarchies and sales stages so Smart Prompts, AI Summaries and Sugar Predict recommendations draw on complete, consistent data. |
 | Guided Selling with Smart Guides [NEW] | Build your sales process into SugarAI so every rep follows the same steps, without waiting on IT. |
-## Section 10: NIL
+## Section 10: Use Case [NEW]
+Layout: three image cards
+Eyebrow: CUSTOMISE WITH PURPOSE
+H2: Configuration First, Code Where It Counts
+TABLE: Principle | Text
+| No-code first | Many needs, such as approval workflows, extra fields and modules for industry-specific data, or role and team visibility rules, can be met with SugarAI's no-code administrator tools. |
+| Code with discipline | Where code is required, we deliver specifications, test environments and full training, and follow upgrade-safe development practices. |
+| Don't rebuild the old CRM | We avoid recreating obsolete workflows, unused fields and customisations nobody understands. Every change should reduce effort and increase effectiveness. |
 ## Section 11: NIL
 ## Section 12: NIL
 ## Section 13: NIL
@@ -40,15 +47,20 @@ TABLE: Capability | Text
 Layout: numbered infographic
 H2: Our Approach
 TABLE: Step | Text
-| 01 Discover | Understand business objectives, workflows, pain points and user requirements |
-| 02 Design | Develop a customization strategy aligned with operational and reporting needs |
-| 03 Configure and Build | Configure modules, workflows, dashboards, integrations and user interfaces |
-| 04 Test, Deploy and Support | Validate with users, deploy safely and support enhancements over time |
+| 01 Discover | Understand business objectives, workflows, pain points and user requirements. |
+| 02 Design | Develop a customization strategy aligned with operational and reporting needs. |
+| 03 Develop | Configure modules, workflows, dashboards, integrations and user interfaces. |
+| 04 Test | Validate functionality, performance, security and user acceptance. |
+| 05 Deploy & Support | Implement changes with minimal disruption and provide ongoing support and optimisation. |
 ## Section 15: Benefits
-Layout: image cards with titles
+Layout: stat tiles
 H2: The Value of a CRM Built Around Your Business
 Intro: Organisations that invest in CRM customization often achieve measurable business outcomes by aligning technology with their operational requirements.
-Image cards (titles only): Processes That Match How You Work · Less Manual Work · Higher User Adoption · Better Reporting and Decisions · Upgrade-Safe Customisation · More Accurate AI Guidance [NEW]
+TABLE: Figure | Label
+| 40%+ | Faster Process Execution: through automated workflows and approvals |
+| 30%+ | Higher User Adoption: by providing intuitive, role-based user experiences |
+| 25%+ | Improved Data Accuracy: through custom fields, validations and business rules |
+| 50%+ | Reduction in Manual Tasks: via automation, integrations and streamlined processes |
 ## Section 16: Technology
 Layout: chips
 H2: Tools We Use
@@ -77,3 +89,7 @@ Q: Can customisation improve SugarAI's AI recommendations? [NEW]
 A: Yes. When fields, account structures and sales stages are set up consistently, Smart Prompts, AI Summaries and Sugar Predict have cleaner data to work with, so their guidance is more relevant.
 Q: Can we start with configuration and add code later? [NEW]
 A: Yes. We start with no-code and low-code configuration and add custom development only where your process needs it.
+Q: Do we need custom code to tailor SugarAI? [NEW]
+A: Often not. Approval workflows, extra modules, fields and visibility rules can usually be handled with SugarAI's no-code administrator tools. Where code is needed, we provide specifications, test environments and training.
+Q: Can you customise SugarAI in stages? [NEW]
+A: Yes. We recommend adding capabilities in planned sprints once the core system is live, with defined deliverables, sequence, effort and timelines for each sprint. This avoids overengineering and keeps the system easy to upgrade.
