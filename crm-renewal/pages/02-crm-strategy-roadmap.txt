@@ -16,13 +16,7 @@ H2: Why CRM Strategy Matters
 Paragraph: Many CRM projects stumble because organisations prioritise the tool over the strategy. Without a well-defined roadmap, businesses face poor user adoption, disjointed processes, duplicate data, limited reporting and underused CRM investments. With an AI-powered CRM like SugarAI, strategy matters even more: AI guidance is only as good as the processes and data behind it.
 Paragraph [NEW]: The best CRM projects start with business value, not a feature list. Instead of asking "What features do we need?", we start with "What outcomes do we want?" and let those outcomes drive every decision that follows.
 Note: We help you answer key questions such as:
-TABLE: Key question | Why it matters
-| What business objectives should the CRM support? | Keeps the CRM tied to revenue, retention and service goals |
-| Which customer engagement processes need improvement? | Shows where SugarAI can remove manual work first |
-| Where can SugarAI's AI add the most value? [NEW] | Prioritises Smart Prompts, Sugar Cube, AI Analytics and Sugar Predict use cases |
-| What integrations are required with existing systems? | Plans the ERP, email and finance links AI relies on |
-| What should be implemented now, and what can be phased later? | Keeps the roadmap realistic and funded |
-| How can user adoption be improved across departments? | Builds adoption into the plan, not after go-live |
+Points: What business objectives should the CRM support? · Which customer engagement processes need improvement? · What are the gaps in current sales, marketing and service operations? · How should SugarAI be configured to support your teams? · What integrations are required with existing systems? · What should be implemented now, and what can be phased later? · How can user adoption be improved across departments?
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
 Eyebrow: OUR SERVICES
