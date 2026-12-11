@@ -29,31 +29,21 @@ TABLE: Tab | Description | Key areas
 | 06. Training, Adoption and Change Management | We make sure people use the system, not work around it. | Role-based training and quick guides; pilot groups and champions; go-live support and hypercare; adoption tracking and feedback loops |
 | 07. Support, Upgrades and Optimisation | We keep SugarAI stable, current and improving. | Managed support with defined service levels; version upgrades and patching; performance and data quality reviews; continuous enhancement backlog |
 Buttons: Request a Callback
-## Section 5: Solution Portfolio
-Layout: product cards
-Eyebrow: PRODUCT CAPABILITIES
-H2: Our SugarAI CRM Product Suite
-Intro: We implement each SugarAI product on its own or together as one platform. Full details are on the SugarAI CRM Products Suite page.
-TABLE: Product | Tag | Description
-| Sugar Sell | Sales | Close deals faster with AI-driven sales intelligence: 360° account view, pipeline management, Smart Prompts, forecasting, quotes, mobile CRM and real-time dashboards. |
-| Sugar Predict [NEW] | ERP insights (formerly sales-i) | Turn ERP order and invoice history into cross-sell, upsell and churn alerts inside Sugar Sell. |
-| Sugar Serve | Service | Deliver exceptional service that builds loyalty: case management, smart routing, omnichannel support, knowledge base, self-service portal and CSAT tracking. |
-| Sugar Market | Marketing | Turn prospects into pipeline with precision marketing: multi-channel campaigns, email marketing, AI-driven lead scoring, buyer journey tracking, SEO and social tools and ROI dashboards. |
-Buttons: Explore the Products Suite
-## Section 6: AI CRM Solutions (Infographic)
-Layout: SugarAI at the centre, AI features around it
-Eyebrow: AI CRM SOLUTIONS
-H2: Smart CRM Designed to Think, Anticipate, and Respond
-Intro: While others are merely discussing AI, SugarAI puts it to work where it truly counts. AI works in the background of everyday screens so your teams can concentrate on what really matters, your customers. There's no need for data scientists.
+## Section 5: NIL
+## Section 6: AI Enablement in Your Implementation (Infographic)
+Layout: SugarAI at the centre, implementation tasks around it
+Eyebrow: AI ENABLEMENT
+H2: How We Switch On SugarAI During Implementation
+Intro: AI only delivers value when it is set up on clean data and fitted to the way your teams work. As part of every implementation, we prepare your data, configure the AI features you need and train users to act on them. There's no need for data scientists.
 TABLE: AI feature | Text
-| Smart Prompts and Sugar Advisors [NEW] | Advisors analyse territory, account, opportunity and ERP data and recommend the next best action for every seller. |
-| Sugar Cube AI Assistant [NEW] | Ask your CRM questions in plain language and get account history, pipeline context and meeting preparation in seconds. |
-| Sugar Predict (formerly sales-i) | Leverage ERP and transaction data to identify upsell opportunities, cross-sell recommendations and at-risk accounts that might go undetected manually. |
-| Generative AI | Craft tailored emails, summarise meetings, create opportunity briefs and get next-step suggestions, built on generally available large language models and integrated into your team's workflow. |
-| Sentiment Analysis | Analyses customer communications to gauge tone and emotion, spotting negative sentiment early so you can prioritise upsell with happy customers and intervene with at-risk accounts. |
-| AI Summarisation | Get instant intelligence briefs, meeting summaries and engagement insights, and understand everything about an account in seconds instead of hours. |
-| AI Analytics [NEW] | Ask a business question and get instant charts and summaries, without waiting for a report to be built. |
-| Smart Guides & Automation | AI-driven workflows that guide reps through ideal deal stages, with automated triggers that prompt the right actions at the right moments. |
+| Smart Prompts and Sugar Advisors [NEW] | We map your territories, accounts and opportunity stages so Advisors can recommend the next best action for every seller from day one. |
+| Sugar Cube AI Assistant [NEW] | We structure account history and pipeline data so users can ask the CRM questions in plain language and get reliable answers. |
+| Sugar Predict (formerly sales-i) | We connect your ERP order and invoice history so cross-sell, upsell and at-risk account alerts appear inside the CRM. |
+| Generative AI | We configure email drafting, meeting summaries and opportunity briefs inside your team's daily workflow. |
+| Sentiment Analysis | We set up sentiment tracking on customer communications so at-risk accounts are flagged early. |
+| AI Summarisation | We enable intelligence briefs and engagement summaries on the records your teams use most. |
+| AI Analytics [NEW] | We prepare the data and dashboards so managers can ask a business question and get instant charts and summaries. |
+| Smart Guides & Automation | We build guided deal stages and automated triggers that match your sales process. |
 ## Section 7: NIL
 ## Section 8: NIL
 ## Section 9: Our Capabilities
