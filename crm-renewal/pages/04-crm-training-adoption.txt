@@ -1,9 +1,11 @@
 # CRM Training & Adoption Page
 ## Section 1: Intro Section
 Layout: text with call button
-H1: Empower Your Teams to Get the Most from SugarAI CRM
+Eyebrow: CRM TRAINING & ADOPTION
+H1: Empower Your Teams to Use CRM the Right Way
+Tagline [NEW]: Training that turns SugarAI's guidance into everyday habits, for every role.
 Paragraph: Our CRM Training & Adoption Services help your sales, marketing, service and administrative teams understand how to use the CRM effectively in their day-to-day roles. Through role-based training, hands-on workshops, practical documentation and change-management support, we enable your organisation to maximise CRM value and improve business performance.
-Paragraph [NEW]: With SugarAI, training also covers the AI that works inside the CRM, so every user knows how to act on Smart Prompts, ask Sugar Cube questions and use AI Analytics with confidence.
+Paragraph [NEW]: With SugarAI, training also covers the AI that works inside the CRM, so every user knows how to act on Smart Prompts, prepare for meetings with Sugar Cube and use AI Analytics with confidence.
 Buttons: Request for a Training Session
 ## Section 2: Services List
 Layout: scrolling strip
@@ -12,19 +14,25 @@ Services strip: SugarAI CRM Implementation · CRM Strategy & Roadmap · CRM Cust
 Layout: image left, text right
 Eyebrow: SIGNIFICANCE
 H2: Why CRM Training and Adoption Matter
-Paragraph: Implementing a CRM is not just a technology project. It is a business transformation that affects how teams manage leads, customers, opportunities, campaigns, service requests, reporting and relationships. Without proper training and adoption support, organisations often face:
-Points: Low user adoption after implementation · Incorrect or incomplete customer data · Inconsistent sales and service processes · Poor reporting and unreliable dashboards · Resistance from users · Manual workarounds outside the CRM · Limited return on CRM investment · AI recommendations that go unused [NEW]
+Paragraph: Implementing a CRM is not just a technology project. It is a business transformation initiative that affects how teams manage leads, customers, opportunities, campaigns, service requests, reporting and customer relationships.
+Paragraph [NEW]: Technology doesn't drive adoption, people do. When users see how the CRM helps them win and serve customers, they want to use it rather than feel they have to.
+Paragraph: Without proper training and adoption support, organisations often face:
+Points: Low user adoption after CRM implementation · Incorrect or incomplete customer data · Inconsistent sales and service processes · Poor reporting and unreliable dashboards · Resistance from users due to a lack of confidence · Manual workarounds outside the CRM system · Limited return on CRM investment
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
 Eyebrow: WHAT WE DO
-H2: Role-Based SugarAI Training
-Intro: We provide structured CRM training and adoption support designed around your business processes, user roles and CRM maturity level.
+H2: Role-Based CRM Training and Adoption Services
+Intro: We provide structured CRM training and adoption support designed around your business processes, user roles and CRM maturity level. Different users need different types of training. We design customised training sessions based on user responsibilities and daily workflows.
 TABLE: Tab | Description | Key areas
-| 01. Training for Sales Teams | Help sales teams manage the full sales cycle, from lead capture to deal closure, with less admin. | Lead and opportunity management; pipeline tracking; quotations; forecasting dashboards; acting on Smart Prompts and Sugar Advisors [NEW]; Meeting Preparation with Sugar Cube [NEW]; Mobile Smart Notes [NEW] |
-| 02. Training for Marketing Teams | Use CRM for campaign planning, lead nurturing, segmentation and performance tracking. | Lead source tracking; campaign management; segmentation; marketing-qualified leads; handover to sales; Sugar Market lead scoring [NEW] |
-| 03. Training for Customer Service Teams | Manage requests, complaints, cases and support history efficiently. | Case and ticket management; service workflows; SLA tracking; escalations; knowledge base; Sugar Cube for case context [NEW] |
-| 04. Training for CRM Administrators | Maintain the system, support users and keep SugarAI aligned with business needs. | User and role management; field and layout configuration in Studio; workflow basics; data import and export; duplicate management; dashboards; audit trails; governance |
-| 05. Training for Managers [NEW] | Help leaders coach with data and track adoption. | AI Analytics for plain-language reporting; pipeline and team performance; adoption tracking |
+| 01. Training for Sales Teams | We help sales teams use CRM to manage the complete sales cycle more effectively, from lead capture to deal closure. The objective is to help sales users spend less time on administration and more time converting opportunities. | Lead and opportunity management; Customer and account management; Sales pipeline tracking; Follow-up activities and reminders; Quotation and proposal tracking; Forecasting and sales performance dashboards; Recording customer interactions; Managing tasks, calls, meetings, and notes; Improving data quality for sales reporting |
+| 02. Training for Marketing Teams | We train marketing teams to use CRM for campaign planning, lead nurturing, customer segmentation, and campaign performance tracking. This helps marketing teams improve campaign visibility, lead quality, and collaboration with sales. | Lead source tracking; Campaign creation and management; Customer segmentation; Email campaign coordination; Marketing-qualified lead tracking; Lead handover to sales; Campaign performance reporting; Customer engagement history; Integration with marketing automation tools, where applicable |
+| 03. Training for Customer Service Teams | Customer service teams need a CRM to manage customer requests, complaints, service cases, and support history efficiently. | Case and ticket management; Customer service workflows; Service-level tracking; Complaint and escalation management; Customer communication history; Knowledge base usage; Service dashboards and reporting; Follow-up and closure procedures; Customer satisfaction tracking |
+| 04. Training for CRM Administrators | CRM administrators play a critical role in maintaining the system, supporting users, and ensuring the CRM remains aligned with business needs. This ensures your internal team can manage routine CRM activities confidently after implementation. | User management and access control; Role and permission management; Field and layout configuration; Workflow and automation basics; Data import and export; Duplicate management; Dashboard and report configuration; Audit trails and activity monitoring; Basic troubleshooting and user support; CRM governance and change-control practices |
+| 05. Hands-On CRM Workshops | Our training is not limited to presentations. We conduct practical, hands-on workshops where users work directly within the CRM environment using real-life business scenarios. This approach helps users learn by doing and reduces dependency after go-live. | Creating and managing leads; Updating customer records; Moving opportunities through sales stages; Logging calls, meetings, and follow-ups; Creating service cases; Running reports and dashboards; Handling sample customer journeys; Practicing end-to-end CRM workflows |
+| 06. CRM Adoption, Change Management & User Enablement | Drive successful CRM adoption with structured change management, user guidance, and practical documentation that encourages consistent system usage. | User readiness & adoption planning; Change impact & stakeholder communication; User training & champion enablement; Feedback & post-go-live adoption tracking; User manuals & quick guides; SOPs & process documentation; Admin guides & governance standards; Data entry best practices |
+| 07. CRM Governance & Super User Enablement | Establish strong CRM governance and empower internal champions to improve data quality, user adoption, and long-term system success. | Data quality & governance standards; CRM usage policies & ownership; Duplicate prevention & data accuracy; Super-user training & enablement; User support & issue escalation; Feedback collection & continuous improvement |
+| 08. Post-Go-Live Support and Hypercare | After CRM launch, users often need additional support while they adjust to the new process. We provide post-go-live adoption support to ensure a smooth transition. This ensures users remain confident and engaged after the CRM goes live. | User query support; Refresher training sessions; Issue logging and tracking; Process clarification; Adoption monitoring; Feedback review; Minor training updates; Support for management reporting |
+| 09. Training on SugarAI's AI Features [NEW] | SugarAI puts AI inside the screens your teams already use. We show every role how to act on it, so the guidance turns into action rather than being ignored. | Acting on Smart Prompts from Sugar Advisors; Meeting preparation with Sugar Cube; Mobile Smart Notes for field teams; AI Analytics for plain-language reporting; AI summaries of accounts and meetings; Sugar Predict recommendations for account managers, where used |
 Buttons: Request a Callback
 ## Section 5: NIL
 ## Section 6: NIL
@@ -33,30 +41,24 @@ Layout: icon grid
 Eyebrow: HOW PEOPLE LEARN
 H2: Multiple Learning Paths, One Goal: No Surprises at Go-Live
 Intro: People learn in different ways, so we give sellers, managers and administrators several routes to confidence before rollout.
-Icons: Live training · Self-paced content · Written documentation · Video enablement · Peer coaching · Champions in every team · Manager and stakeholder sessions · SugarClub and Sugar University
+Icons: Live training · Self-paced content · Written documentation · Video enablement · Peer coaching · Champions in every team · Manager and stakeholder sessions · SugarClub, Sugar University and micro-learning paths
 Note: By the time rollout arrives, people should feel prepared, confident and excited.
 ## Section 8: NIL
-## Section 9: Our Capabilities
-Layout: expandable list
-H2: Hands-On Workshops, Adoption and Governance
-TABLE: Capability | Text
-| Hands-On CRM Workshops | Users work directly in SugarAI with real scenarios: creating leads, updating records, moving opportunities, logging activities, creating cases, running reports and following end-to-end journeys. |
-| CRM Adoption, Change Management & User Enablement | Readiness and adoption planning, stakeholder communication, champion enablement, user manuals, quick guides, SOPs and data entry best practices. |
-| CRM Governance & Super User Enablement | Data quality standards, usage policies, duplicate prevention, super-user training, issue escalation and continuous improvement. |
-| Post-Go-Live Support and Hypercare | User query support, refresher sessions, issue tracking, process clarification, adoption monitoring and feedback review. |
-| Continued Learning [NEW] | Access to SugarClub and SugarAI's self-paced learning paths so teams keep building skills after training. |
+## Section 9: NIL
 ## Section 10: Use Case [NEW]
 Layout: three image cards
 Eyebrow: MEASURE WHAT MATTERS
 H2: We Measure Impact, Not Just Logins
+Intro: Login statistics alone don't show whether training has worked. Adoption is the starting point; business outcomes are the reason you invested in a CRM.
 TABLE: Measure | Text
-| Adoption | Feature utilisation across roles, so you can see who is using SugarAI and its AI features, and where support is needed. |
+| Adoption | Feature utilisation across roles, so you can see who is using SugarAI and its AI features, and where more support is needed. |
 | Sales outcomes | Sales cycle time, forecast accuracy and win rate improvement. |
 | Efficiency and growth | Administrative time saved, customer retention and account growth, and time to productivity for new sellers. |
 ## Section 11: Why Choose
 Layout: intro on the left, icon points on the right
+Eyebrow: WHY US
 H2: Why Choose Us?
-Intro: As SugarAI partners, we help organisations maximise their CRM investment through tailored training, user adoption strategies and ongoing support. Our approach goes beyond outlining CRM features; we empower users by showing how SugarAI supports their daily work. We provide:
+Intro: As SugarAI partners, we're dedicated to helping organisations maximise their CRM investment through tailored training, user adoption strategies and ongoing support. Our approach goes beyond just outlining CRM features; we aim to empower users by showing them how the CRM can enhance their daily tasks, streamline customer management, improve reporting and align with their business objectives. We provide:
 Points (titles with icons): Practical and role-specific training · Hands-on workshops · Clear documentation · Business-process-focused guidance · Change-management support · Post-go-live assistance · Adoption improvement recommendations · AI features covered for every role [NEW]
 ## Section 12: NIL
 ## Section 13: NIL
@@ -65,44 +67,46 @@ Layout: numbered infographic
 H2: Our Approach
 TABLE: Step | Text
 | 01 Understand Your CRM and Business Processes | We begin by understanding your CRM platform, user groups, business workflows, pain points and adoption challenges. |
-| 02 Define Role-Based Training Needs | We identify training requirements for each user group, including sales, marketing, service, admin, management and super users. |
-| 03 Develop Training Materials | We prepare customised training materials, user guides, process flows and practical examples aligned with your SugarAI setup. |
+| 02 Define Role-Based Training Needs | We identify the training requirements for each user group, including sales, marketing, service, admin, management and super users. |
+| 03 Develop Training Materials | We prepare customised training materials, user guides, process flows and practical examples aligned with your CRM setup. |
 | 04 Conduct Hands-On Training | We deliver interactive training sessions and workshops using real-life scenarios relevant to your business. |
-| 05 Support Adoption and Change Management | We help users transition through communication, feedback, champion support and adoption monitoring. |
+| 05 Support Adoption and Change Management | We help users transition to the CRM through communication, feedback, champion support and adoption monitoring. |
 | 06 Provide Post-Go-Live Assistance | We support users after launch through refresher sessions, issue handling and continuous improvement recommendations. |
 ## Section 15: Benefits
 Layout: image cards with titles
 H2: Key Benefits
 Intro: With our CRM Training & Adoption Services, your organisation can achieve:
-Image cards (titles only): Improved CRM user adoption · Better data quality and reporting accuracy · Increased sales and service team productivity · Reduced manual work outside the CRM · Stronger alignment between sales, marketing and service · Faster onboarding of new CRM users · Better customer visibility and engagement · Improved return on CRM investment · Greater confidence among users and administrators · Sustainable CRM usage across the organisation
+Image cards (titles only): Improved CRM user adoption · Better data quality and reporting accuracy · Increased sales and service team productivity · Reduced manual work outside the CRM · Stronger alignment between sales, marketing and service teams · Faster onboarding of new CRM users · Better customer visibility and engagement · Improved return on CRM investment · Greater confidence among users and administrators · Sustainable CRM usage across the organisation
 ## Section 16: NIL
 ## Section 17: NIL
 ## Section 18: Related Information
 Layout: expandable list with button
 H2: Deliverables
 Note: Depending on the scope of engagement, our deliverables may include:
-Deliverables: CRM training plan · Role-based training materials · User manuals and quick reference guides · Process flow documentation · Hands-on workshop sessions · Admin training documentation · Change-management support plan · Super-user training · Adoption feedback summary · Post-training assessment · Go-live and hypercare support · Recommendations for improved CRM usage
+Deliverables: CRM training plan · Role-based training materials · User manuals and quick reference guides · CRM process flow documentation · Hands-on workshop sessions · Admin training documentation · Change-management support plan · Super-user training · Adoption feedback summary · Post-training assessment · Go-live and hypercare support · Recommendations for improved CRM usage
 Buttons: Schedule a Call
 ## Section 19: NIL
 ## Section 20: NIL
 ## Section 21: FAQ
 Eyebrow: FAQs
 H2: Frequently Asked Questions
-Q: What does CRM training include?
-A: Role-specific CRM training, interactive workshops, user manuals, quick reference guides, process documentation, change management support, super-user training and assistance after go-live.
-Q: Do you offer SugarAI-specific training?
-A: Absolutely. As SugarAI partners, we offer training that matches your SugarAI setup, user roles, workflows, dashboards, reports, AI features and business processes.
-Q: Can training be customised for different user groups?
-A: Yes. We tailor training for sales, marketing, customer service, CRM administrators, management users and internal super users or champions.
-Q: Can you create training materials based on our CRM setup?
-A: Definitely. Training materials reflect your configuration, internal workflows, customer journey, reporting needs and team responsibilities.
-Q: Do you provide user guides and documentation?
-A: Yes. We provide user guides, role-specific quick reference documents, process flows, FAQs and admin documentation.
-Q: Do you support users after training?
-A: Yes. We provide ongoing support after launch, including refresher training, user query assistance, feedback collection, adoption tracking and improvement recommendations.
-Q: Will you train our teams on SugarAI's AI features? [NEW]
-A: Yes. We cover Smart Prompts, Sugar Cube, Meeting Preparation, AI Analytics and AI Summaries for the roles that use them, so AI becomes part of everyday work.
+Q: What can we expect from your CRM Training & Adoption Services?
+A: Our offerings include role-specific CRM training, interactive workshops, user manuals, quick reference guides, process documentation, change management support, super-user training and assistance after going live.
+Q: Is your training specifically tailored for SugarAI?
+A: Absolutely. As SugarAI partners, we offer personalised training that aligns with your unique SugarAI setup, user roles, workflows, dashboards, reports and business processes.
+Q: Who should participate in the CRM training sessions?
+A: We can tailor the training for various groups, including sales teams, marketing teams, customer service representatives, CRM administrators, management users and internal super users or champions.
+Q: Can the training be adjusted to fit our business processes?
+A: Definitely. We customise the training materials to reflect your CRM configuration, internal workflows, customer journey, reporting needs and team responsibilities.
+Q: Will we receive documentation after the training?
+A: Yes. We provide comprehensive user guides, role-specific quick reference documents, process flows, FAQs and admin support documentation to ensure users can effectively navigate the CRM.
+Q: Do you offer support for CRM adoption after we go live?
+A: Yes. We provide ongoing support post-launch, including refresher training, user query assistance, feedback collection, adoption tracking and recommendations for improvement.
+Q: Do you train users on SugarAI's AI features? [NEW]
+A: Yes. We show each role how to use the AI built into SugarAI, such as acting on Smart Prompts, preparing for meetings with Sugar Cube, capturing notes on mobile and asking AI Analytics business questions in plain language.
 Q: How do you measure whether training has worked? [NEW]
 A: We look beyond login statistics. We track feature use across roles alongside business outcomes such as sales cycle time, forecast accuracy, win rate, administrative time saved and how quickly new sellers become productive.
 Q: Why does adoption happen more naturally with SugarAI? [NEW]
-A: When sellers receive insights, account intelligence and next steps that help them win, the CRM becomes something they want to use rather than something they are required to use. Our training shows each role how to act on that guidance.
+A: When salespeople receive insights, account intelligence and next steps that help them win, the CRM becomes something they want to use rather than something they're required to use. Our training shows each role how to act on that guidance.
+Q: What learning resources are available after training? [NEW]
+A: Alongside our documentation and refresher sessions, SugarAI users have access to SugarClub, Sugar University and a library of micro-learnings and curated training paths.
