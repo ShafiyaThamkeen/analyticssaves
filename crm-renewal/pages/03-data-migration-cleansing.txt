@@ -105,16 +105,9 @@ TABLE: Step | Text
 | 05 Final Migration | Execute the final migration into SugarAI based on the approved mapping and migration plan. |
 | 06 Post-Migration Validation | Reconcile migrated records, validate relationships, review exceptions and support business users during go-live. |
 ## Section 15: Benefits
-Layout: image cards with titles and text
+Layout: image cards with titles
 H2: Benefits of Our CRM Data Migration & Cleansing Services
-TABLE: Benefit | Text
-| Improved Data Quality | Your SugarAI system starts with clean, accurate and reliable customer data. |
-| Reduced Duplicate Records | Duplicate accounts, contacts and leads are identified, merged or flagged before migration. |
-| Stronger CRM Adoption | Users are more likely to adopt SugarAI when the data is structured, relevant and easy to use. |
-| Reduced Migration Risk | A structured migration approach helps avoid data loss, incorrect mapping and business disruption. |
-| Preserved Customer Relationships | Important account, contact, opportunity and activity relationships are retained during migration. |
-| Faster Go-Live | A well-planned migration enables a smoother and faster SugarAI implementation. |
-| AI-Ready Data [NEW] | SugarAI's recommendations are only as good as the data behind them. Clean, connected records give Smart Prompts, AI summaries and account insights a reliable foundation. |
+Image cards (titles only): Improved Data Quality · Reduced Duplicate Records · Stronger CRM Adoption · Reduced Migration Risk · Preserved Customer Relationships · Faster Go-Live · AI-Ready Data [NEW]
 ## Section 16: Technology
 Layout: chips
 H2: Common CRM Data Challenges We Solve

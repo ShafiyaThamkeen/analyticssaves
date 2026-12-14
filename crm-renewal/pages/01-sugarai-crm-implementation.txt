@@ -34,19 +34,15 @@ TABLE: Tab | Description | Key areas
 Buttons: Request a Callback
 ## Section 5: NIL
 ## Section 6: AI Enablement in Your Implementation (Infographic)
-Layout: SugarAI at the centre, implementation tasks around it
+Layout: central logo with branches
 Eyebrow: AI ENABLEMENT
 H2: How We Switch On SugarAI During Implementation
 Intro: AI only delivers value when it is set up on clean data and fitted to the way your teams work. As part of every implementation, we prepare your data, configure the AI features you need and train users to act on them. There's no need for data scientists.
-TABLE: AI feature | Text
-| Smart Prompts and Sugar Advisors [NEW] | We map your territories, accounts and opportunity stages so Advisors can recommend the next best action for every seller from day one. |
-| Sugar Cube AI Assistant [NEW] | We structure account history and pipeline data so users can ask the CRM questions in plain language and get reliable answers. |
-| Sugar Predict (formerly sales-i) | We connect your ERP order and invoice history so cross-sell, upsell and at-risk account alerts appear inside the CRM. |
-| Generative AI | We configure email drafting, meeting summaries and opportunity briefs inside your team's daily workflow. |
-| Sentiment Analysis | We set up sentiment tracking on customer communications so at-risk accounts are flagged early. |
-| AI Summarisation | We enable intelligence briefs and engagement summaries on the records your teams use most. |
-| AI Analytics [NEW] | We prepare the data and dashboards so managers can ask a business question and get instant charts and summaries. |
-| Smart Guides & Automation | We build guided deal stages and automated triggers that match your sales process. |
+TABLE: Branch | Systems
+| Seller guidance | Smart Prompts and Sugar Advisors [NEW], Smart Guides & Automation |
+| AI assistant | Sugar Cube AI Assistant [NEW], Generative AI, AI Summarisation |
+| ERP insights | Sugar Predict (formerly sales-i) |
+| Analytics | AI Analytics [NEW], Sentiment Analysis |
 ## Section 7: Success Measures We Track [NEW]
 Layout: icon grid
 Eyebrow: MEASURE WHAT MATTERS

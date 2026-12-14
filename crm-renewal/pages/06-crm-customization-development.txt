@@ -40,8 +40,14 @@ Icons: Multiple account owners · Multiple shipping addresses per account · Mul
 Note: For example, native support for multiple shipping addresses removes the need for custom modules and duplicate accounts in manufacturing and distribution businesses.
 ## Section 8: NIL
 ## Section 9: Our Capabilities
-Layout: expandable list
+Layout: figures on the left, expandable list on the right
 H2: Our Customization Capabilities
+Intro: Organisations that invest in CRM customization often achieve measurable business outcomes by aligning technology with their operational requirements.
+TABLE: Figure | Label
+| 40%+ | Faster Process Execution: through automated workflows and approvals |
+| 30%+ | Higher User Adoption: by providing intuitive, role-based user experiences |
+| 25%+ | Improved Data Accuracy: through custom fields, validations and business rules |
+| 50%+ | Reduction in Manual Tasks: via automation, integrations and streamlined processes |
 TABLE: Capability | Text
 | Custom Modules & Data Structures | Design and develop custom modules, fields, relationships and layouts to capture and manage business-specific information. |
 | Workflow Automation | Automate approvals, notifications, task assignments, escalations and business processes to improve operational efficiency. |
@@ -70,15 +76,7 @@ TABLE: Step | Text
 | 03 Develop | Configure modules, workflows, dashboards, integrations and user interfaces. |
 | 04 Test | Validate functionality, performance, security and user acceptance. |
 | 05 Deploy & Support | Implement changes with minimal disruption and provide ongoing support and optimisation. |
-## Section 15: Benefits
-Layout: stat tiles
-H2: The Value of a CRM Built Around Your Business
-Intro: Organisations that invest in CRM customization often achieve measurable business outcomes by aligning technology with their operational requirements.
-TABLE: Figure | Label
-| 40%+ | Faster Process Execution: through automated workflows and approvals |
-| 30%+ | Higher User Adoption: by providing intuitive, role-based user experiences |
-| 25%+ | Improved Data Accuracy: through custom fields, validations and business rules |
-| 50%+ | Reduction in Manual Tasks: via automation, integrations and streamlined processes |
+## Section 15: NIL
 ## Section 16: Technology
 Layout: chips
 H2: Tools We Use
