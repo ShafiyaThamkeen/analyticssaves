@@ -1,10 +1,11 @@
 # CRM Customization & Development Page
 ## Section 1: Intro Section
-Layout: text with call button
+Layout: text with call buttons
 Eyebrow: TAILOR YOUR CRM TO THE WAY YOUR BUSINESS WORKS
 H1: SugarAI CRM Customization & Development
-Paragraph: Every organisation has unique processes, customer journeys, approval workflows and reporting requirements. A standard CRM implementation may not fully address these needs. Our CRM Customization & Development services help you adapt SugarAI to your business processes, ensuring greater efficiency, user adoption and operational visibility.
-Paragraph: CRM Customization & Development involves configuring and extending CRM capabilities to align with your specific business requirements. Using tools such as SugarAI Studio, Module Builder, workflow automation and REST APIs, we customise fields, layouts, business processes, dashboards, reports and integrations, and shape the data SugarAI's AI features rely on. [NEW]
+Tagline [NEW]: Configuration first, code where it counts: a CRM shaped around your business that stays easy to upgrade.
+Paragraph: Every organisation has unique processes, customer journeys, approval workflows and reporting requirements. A standard CRM implementation may not fully address these needs. Our CRM Customization & Development services help you adapt your CRM platform to your business processes, ensuring greater efficiency, user adoption and operational visibility.
+Paragraph: CRM Customization & Development involves configuring and extending CRM capabilities to align with your organisation's specific business requirements. Using tools such as Sugar Studio, Module Builder, Workflow Automation and REST APIs, we customise fields, layouts, business processes, dashboards, reports and integrations to create a CRM environment tailored to your operations.
 Buttons: Explore CRM Customization | Book a Free Demo
 ## Section 2: Services List
 Layout: scrolling strip
@@ -14,32 +15,49 @@ Layout: image left, text right
 Eyebrow: IMPORTANCE
 H2: Why Customize Your CRM?
 Paragraph: As businesses grow, standard CRM functionality may not fully support evolving operational needs. Customization enables organisations to:
-Points: Align CRM workflows with actual business processes · Eliminate manual work and repetitive tasks · Improve user experience and adoption · Capture business-specific information and metrics · Streamline sales, service and operational workflows · Enhance reporting and decision-making · Integrate CRM with other business applications
-## Section 4: NIL
+Points: Align CRM workflows with actual business processes · Eliminate manual work and repetitive tasks · Improve user experience and adoption · Capture business-specific information and metrics · Streamline sales, service and operational workflows · Enhance reporting and decision-making capabilities · Integrate CRM with other business applications
+Paragraph [NEW]: Good customization adds capability in a controlled, well-architected and intentional way. It avoids a "one-off" system that is hard to maintain, and it never recreates the obsolete workflows and unused fields that made the old CRM hard to use. Every change should reduce effort and increase effectiveness.
+## Section 4: Services: What We Offer [NEW]
+Layout: tab list on the left, detail card on the right
+Eyebrow: WHEN STANDARD ISN'T ENOUGH
+H2: Requirements We Customize SugarAI For
+Intro: Many organisations get strong results from SugarAI's best-practice setup, then need specific capabilities on top of it. These are the requirements we most often build for.
+TABLE: Tab | Description | Key areas
+| 01. Complex Permissions and Visibility | Larger, multi-team or multi-region organisations often need to control who sees which records and how figures roll up. | Role-based visibility of records; Teams and roles for roll-up reporting; Restricted access to sensitive data; Multi-region and multi-entity structures |
+| 02. Bespoke Business Processes | Some processes, such as approval workflows, are not fully configured out of the box and need to be defined and built. | Approval workflows; Escalations and notifications; Task assignment rules; Guided sales stages |
+| 03. Additional Data and Modules | Industry-specific data, such as financial accounts or a complex product hierarchy, often needs extra modules integrated into the solution. | Custom modules; Custom fields and relationships; Product hierarchies; Industry-specific records |
+| 04. Connections to Other Systems | Where there is no ready connector, SugarAI can connect with virtually any application that supports REST APIs. | ERP systems; Websites and customer portals; Email platforms; Third-party applications |
+| 05. Larger Transformation Programmes | Organisations redefining end-to-end processes across several systems need customization planned as part of a wider programme. | Requirements and design up front; Delivery in planned sprints; Governance at every step; User training on each release |
+Buttons: Request a Callback
 ## Section 5: NIL
 ## Section 6: NIL
-## Section 7: NIL
+## Section 7: Check Before You Build [NEW]
+Layout: icon grid
+Eyebrow: CUSTOMISE LESS
+H2: Standard SugarAI Features That Replace Custom Work
+Intro: SugarAI keeps adding capabilities that once needed custom development. Before we build, we check whether a standard feature already does the job, which lowers cost and keeps upgrades simple.
+Icons: Multiple account owners · Multiple shipping addresses per account · Multi-currency for Sugar Predict recommendations · Multi-brand campaigns in Sugar Market · Mobile Smart Notes · Smart Guides for guided selling
+Note: For example, native support for multiple shipping addresses removes the need for custom modules and duplicate accounts in manufacturing and distribution businesses.
 ## Section 8: NIL
 ## Section 9: Our Capabilities
 Layout: expandable list
 H2: Our Customization Capabilities
 TABLE: Capability | Text
-| Custom Modules & Data Structures | Design and develop custom modules, fields, relationships and layouts to capture business-specific information. |
-| Workflow Automation | Automate approvals, notifications, task assignments, escalations and business processes. |
-| Dashboard & Reporting Development | Build personalised dashboards, KPIs and reports for real-time visibility into performance. |
-| SugarAI Studio & Module Builder Development | Configure and extend CRM functionality using SugarAI's native development tools while maintaining upgrade compatibility. |
-| User Interface Customization & API-Based Integrations | Optimise screens, layouts and navigation; use SugarAI REST APIs to connect ERP systems, websites, email platforms, portals and third-party apps. |
-| Role-Based Access & Security | Implement customised roles, permissions and access controls for governance and data security. |
-| AI-Ready Configuration [NEW] | Structure fields, account hierarchies and sales stages so Smart Prompts, AI Summaries and Sugar Predict recommendations draw on complete, consistent data. |
-| Guided Selling with Smart Guides [NEW] | Build your sales process into SugarAI so every rep follows the same steps, without waiting on IT. |
+| Custom Modules & Data Structures | Design and develop custom modules, fields, relationships and layouts to capture and manage business-specific information. |
+| Workflow Automation | Automate approvals, notifications, task assignments, escalations and business processes to improve operational efficiency. |
+| Dashboard & Reporting Development | Build personalised dashboards, KPIs and reports that provide real-time visibility into business performance. |
+| Sugar Studio & Module Builder Development | Configure and extend CRM functionality using Sugar's native development tools while maintaining upgrade compatibility. |
+| User Interface Customization & API-Based Integrations | Optimise screens, layouts, navigation and user experiences to improve usability and productivity. Leverage Sugar REST APIs to integrate CRM with ERP systems, websites, email platforms, customer portals and third-party applications. |
+| Role-Based Access & Security | Implement customised user roles, permissions and access controls to support governance and data security requirements. |
+| AI-Ready Configuration [NEW] | Structure fields, account hierarchies and sales stages so Smart Prompts, AI summaries and Sugar Predict recommendations draw on complete, consistent data. |
 ## Section 10: Use Case [NEW]
 Layout: three image cards
 Eyebrow: CUSTOMISE WITH PURPOSE
 H2: Configuration First, Code Where It Counts
 TABLE: Principle | Text
-| No-code first | Many needs, such as approval workflows, extra fields and modules for industry-specific data, or role and team visibility rules, can be met with SugarAI's no-code administrator tools. |
+| No-code first | Many needs, such as approval workflows, extra fields and modules for industry data, or role and team visibility rules, can be met with SugarAI's no-code administrator tools. |
 | Code with discipline | Where code is required, we deliver specifications, test environments and full training, and follow upgrade-safe development practices. |
-| Don't rebuild the old CRM | We avoid recreating obsolete workflows, unused fields and customisations nobody understands. Every change should reduce effort and increase effectiveness. |
+| Build in stages | Add capabilities in planned sprints once the core system is live, with defined deliverables, sequence, effort and timelines, rather than overengineering everything up front. |
 ## Section 11: NIL
 ## Section 12: NIL
 ## Section 13: NIL
@@ -64,7 +82,7 @@ TABLE: Figure | Label
 ## Section 16: Technology
 Layout: chips
 H2: Tools We Use
-Chips: SugarAI Studio · Module Builder · Sugar BPM workflows · Logic hooks · REST API · Smart Guides · Dashboards and reports · Role and team security
+Chips: Sugar Studio · Module Builder · Workflow automation · REST API · Smart Guides · Dashboards and reports · Role and team security
 ## Section 17: NIL
 ## Section 18: Related Information [NEW]
 Layout: expandable list with button
@@ -79,17 +97,17 @@ Buttons: Schedule a Call
 ## Section 21: FAQ
 Eyebrow: FAQs
 H2: FAQ's
-Q: Will customizations affect future SugarAI upgrades?
-A: We follow best-practice customization approaches using SugarAI Studio, Module Builder and supported development frameworks to keep upgrade compatibility wherever possible.
-Q: Can you automate our business workflows?
-A: Absolutely. We automate approvals, task assignments, reminders, escalations and other workflows based on predefined rules and conditions.
-Q: Can you build custom dashboards and reports?
-A: Yes. We create role-based dashboards and reports for management, sales, marketing, customer service and other functions.
-Q: Can customisation improve SugarAI's AI recommendations? [NEW]
-A: Yes. When fields, account structures and sales stages are set up consistently, Smart Prompts, AI Summaries and Sugar Predict have cleaner data to work with, so their guidance is more relevant.
-Q: Can we start with configuration and add code later? [NEW]
-A: Yes. We start with no-code and low-code configuration and add custom development only where your process needs it.
+Q: Can SugarAI be customized without affecting future upgrades?
+A: Yes. We follow best-practice customization approaches using Sugar Studio, Module Builder and supported development frameworks to ensure upgrade compatibility wherever possible.
+Q: Can custom workflows automate approvals and notifications?
+A: Absolutely. We can automate approval processes, task assignments, reminders, escalations and other business workflows based on predefined rules and conditions.
+Q: Can dashboards be customized for different users and departments?
+A: Yes. We can create role-based dashboards and reports tailored to management, sales, marketing, customer service and other business functions.
 Q: Do we need custom code to tailor SugarAI? [NEW]
 A: Often not. Approval workflows, extra modules, fields and visibility rules can usually be handled with SugarAI's no-code administrator tools. Where code is needed, we provide specifications, test environments and training.
 Q: Can you customise SugarAI in stages? [NEW]
 A: Yes. We recommend adding capabilities in planned sprints once the core system is live, with defined deliverables, sequence, effort and timelines for each sprint. This avoids overengineering and keeps the system easy to upgrade.
+Q: Could a standard SugarAI feature replace one of our customisations? [NEW]
+A: Often, yes. Recent releases added features such as multiple account owners and multiple shipping addresses per account, which previously needed custom modules or workarounds. We check for standard options before building anything new.
+Q: Can SugarAI connect to systems that have no ready-made connector? [NEW]
+A: Yes. SugarAI can connect with virtually any application that supports REST APIs, so we can build integrations to ERP, portals and other business systems where no connector exists.
