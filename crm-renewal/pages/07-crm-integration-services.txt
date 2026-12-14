@@ -1,11 +1,13 @@
 # CRM Integration Services Page
 ## Section 1: Intro Section
-Layout: text with call button
+Layout: text with call buttons
+Eyebrow: CRM INTEGRATION SERVICES
 H1: SugarAI CRM Integration Services
 Tagline: Connect SugarAI with the Systems That Power Your Business
-Paragraph: Our CRM Integration Services help businesses connect SugarAI with essential enterprise applications, accounting systems, email platforms, marketing tools and custom business applications through secure and scalable integrations. We turn your CRM into a central hub of customer intelligence, helping teams work more efficiently, intelligently and accurately.
-Paragraph: Whether you're looking to integrate SugarAI with SAP, Oracle, NetSuite, Microsoft Dynamics 365, Tally, QuickBooks, Office 365, Google Workspace, marketing platforms or custom REST API-based applications, we build integration solutions that align with your business processes and digital transformation goals.
-Buttons: Schedule a Demo
+Paragraph: Our CRM Integration Services are designed to help businesses seamlessly connect SugarAI with essential enterprise applications, accounting systems, email platforms, marketing tools and even custom business applications through secure and scalable integrations. We transform your CRM into a central hub for customer, sales, finance and operational information.
+Paragraph: Whether you're looking to integrate SugarAI with SAP, Oracle, NetSuite, Microsoft Dynamics 365, Tally, QuickBooks, Office 365, Google Workspace, marketing platforms or custom REST API-based applications, we craft integration solutions that align with your business processes and digital transformation goals.
+Paragraph [NEW]: Integration is also what powers SugarAI's AI. When ERP order history, invoices and customer communications flow into the CRM, SugarAI can turn them into account priorities, risk alerts and next-best actions for every seller.
+Buttons: Get Expert Guidance | Schedule a Demo
 ## Section 2: Services List
 Layout: scrolling strip
 Services strip: SugarAI CRM Implementation · CRM Customization & Development · Data Migration & Cleansing · CRM Strategy & Roadmap · CRM Training & Adoption · Managed CRM Support
@@ -13,24 +15,27 @@ Services strip: SugarAI CRM Implementation · CRM Customization & Development ·
 Layout: image left, text right
 Eyebrow: IMPORTANCE
 H2: Why CRM Integration Matters
-Paragraph: Integrating CRM paves the way for a smooth workflow where customer data, sales details, invoices, communication logs, marketing efforts and operational updates flow between systems. With SugarAI, integration also feeds the AI: ERP order history powers Sugar Predict, and email and meeting data power AI Summaries and Smart Prompts. [NEW]
-Points: Eliminate repeated manual data entry · Improve accuracy and consistency of customer data · Reduce delays between sales, finance and operations · Create a single view of customer interactions · Automate lead-to-order and order-to-cash processes · Improve reporting, forecasting and decision-making · Strengthen collaboration between departments · Scale business processes with secure, flexible integrations
+Paragraph: Integrating CRM into your organisation paves the way for a smooth workflow where customer data, sales details, invoices, communication logs, marketing efforts and operational updates flow effortlessly between systems.
+Paragraph [NEW]: Most CRM platforms know opportunities, but ERP systems know customers: purchase history, buying patterns and product demand. Without ERP visibility, salespeople see only part of the story. With it, they understand customer reality.
+Paragraph: With the right CRM integration strategy, your business can:
+Points: Eliminate repeated manual data entry · Improve accuracy and consistency of customer data · Reduce delays between sales, finance and operations · Create a single view of customer interactions · Automate lead-to-order and order-to-cash processes · Improve reporting, forecasting and decision-making · Strengthen collaboration between departments · Scale business processes with secure and flexible integrations
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
 Eyebrow: OUR SERVICES
 H2: Our CRM Integration Services
 TABLE: Tab | Description | Key areas
-| 01. SugarAI Integration with ERP Systems | Connect SugarAI with top ERP platforms for a reliable exchange of customer, sales, inventory, order, billing and operational data. | Customer master sync; sales orders; product and pricing; inventory visibility; invoice and payment status; quote-to-order; contracts; pipeline linked to ERP transactions; ERP data for Sugar Predict [NEW] |
-| 02. SugarAI Integration with Accounting Tools | Link SugarAI with accounting platforms for financial visibility and simpler billing. | Account sync; invoice generation and status; payment tracking; outstanding balances; tax and billing data; sales-to-finance workflows; revenue reporting |
-| 03. SugarAI Integration with Email and Collaboration Platforms | Bring email, calendar and meeting activity into SugarAI. | Email sync; contact and calendar sync; meeting tracking; communication history; follow-up tasks; team visibility; Sugar Connect and Zoom or Teams transcripts [NEW] |
-| 04. SugarAI Integration with Marketing Platforms | Connect marketing automation and campaign platforms for lead management and performance tracking. | Lead capture; website forms; campaign responses; lead scoring; marketing-to-sales handover; segmentation; email activity; ROI reporting |
-| 05. REST API and Custom Application Integration | Secure REST API-based integrations with custom applications, portals, databases, middleware and third-party platforms. | REST API; middleware; custom connectors; webhooks; data transformation and mapping; real-time and scheduled sync; error handling; authentication; monitoring |
+| 01. SugarAI Integration with ERP Systems | We specialise in connecting SugarAI with top ERP platforms, ensuring a seamless exchange of customer, sales, inventory, order, billing and operational data. | Customer master data synchronisation; Sales order creation and updates; Product and pricing data integration; Inventory visibility inside CRM; Invoice and payment status updates; Quote-to-order workflow automation; Account and contract data synchronisation; Sales pipeline visibility linked with ERP transactions |
+| 02. SugarAI Integration with Accounting Tools | By linking SugarAI with accounting platforms, we enhance financial visibility and streamline customer billing processes. | Customer account synchronisation; Invoice generation and invoice status updates; Payment tracking; Outstanding balance visibility; Tax and billing information synchronisation; Sales-to-finance workflow automation; Revenue and collection reporting |
+| 03. SugarAI Integration with Email and Collaboration Platforms | Email and communication history play a vital role in managing customer relationships. We integrate SugarAI with business communication tools, so your teams handle customer interactions more efficiently. | Email synchronisation with CRM records; Contact and calendar sync; Meeting activity tracking; Customer communication history capture; Follow-up reminders and task automation; Team visibility over client interactions |
+| 04. SugarAI Integration with Marketing Platforms | We connect SugarAI with marketing automation and campaign platforms to enhance lead management, customer segmentation and tracking of marketing performance. | Lead capture from campaigns; Website form integration; Campaign response tracking; Lead scoring and qualification; Marketing-to-sales handover automation; Customer segmentation; Email campaign activity synchronisation; ROI reporting for marketing activities |
+| 05. REST API and Custom Application Integration | Every business has its own systems, workflows and data needs. Our team creates secure REST API-based integrations to link SugarAI with custom applications, portals, databases, middleware and third-party platforms. | REST API integration; Middleware-based integration; Custom connector development; Webhook configuration; Data transformation and field mapping; Real-time and scheduled data synchronisation; Error handling and exception reporting; Secure authentication and access control; Integration monitoring and support |
+| 06. ERP Data for Sugar Predict [NEW] | Sugar Predict turns ERP order and invoice history into cross-sell, upsell and at-risk account recommendations inside SugarAI. We prepare and connect the ERP data it needs. | Extraction of customers, products, product groups and sales; Data load and validation; Nightly automated refresh; Go-live with user training |
 Buttons: Request a Callback
 ## Section 5: NIL
 ## Section 6: Our Integration Services (Infographic)
 Layout: central logo with branches
 H2: Our CRM Integration Services
-Intro: We offer integration services that cover strategy, design, development, testing, deployment and ongoing support, customised to your business needs, system architecture, data structure and workflows.
+Intro: We offer comprehensive CRM integration services that encompass everything from strategy and design to development, testing, deployment and ongoing support. Our integration solutions are customised to fit your specific business needs, system architecture, data structure and workflow requirements.
 TABLE: Branch | Systems
 | ERP Systems | SAP, Oracle, NetSuite, Microsoft Dynamics 365 |
 | Email and Collaboration | Office 365, Google Workspace |
@@ -47,46 +52,59 @@ Note: We help you create a connected ecosystem where data flows accurately betwe
 Layout: expandable list
 Eyebrow: CHOOSING AN ERP INTEGRATION APPROACH
 H2: Three Ways to Bring CRM and ERP Together
-Intro: Order history, purchasing patterns, product demand and customer profitability often live in ERP. Commercial teams need that context in CRM, in a form they can act on. We help you choose the right approach.
+Intro: Order history, purchasing patterns, product demand and customer profitability often live in ERP. Commercial teams need that context in CRM, in a form they can act on. We help you compare the options on integration effort, customisation, the CRM functionality available and how well sellers can use ERP information.
 TABLE: Capability | Text
-| Independent CRM connected to your ERP | Connect the CRM and ERP through custom development, middleware or an established connector. Gives freedom to choose the CRM and keep ERP investments, but development, mapping, testing and maintenance take time, and extra work is needed to present ERP data so sellers can act on it. |
-| CRM capabilities from your ERP vendor | Fewer vendors and systems to manage, and can suit simple sales processes. Opportunity management, automation and sales guidance may be limited as your sales process grows. |
-| CRM and ERP workflows developed together | Purchasing history and other ERP data inform account priorities and growth opportunities inside the CRM, with less bespoke development and more predictable scope and time to value. This is the approach behind Sugar Predict. |
+| Independent CRM connected to your ERP | Connect the CRM and ERP through custom development, middleware or an established connector. You keep the freedom to choose your CRM and retain ERP investments, but development, data mapping, testing and maintenance take time, responsibility can be split between providers, and extra work is needed to present ERP data so sellers can act on it. Best for highly specialised requirements with in-house technical resources. |
+| CRM capabilities from your ERP vendor | Fewer vendors and systems to manage, and less dependence on separately built integrations. Opportunity management, automation and sales guidance may be limited, and more customisation may be needed as your sales process grows. Best for relatively simple sales processes. |
+| CRM and ERP workflows developed together | Dedicated CRM capabilities built to use ERP purchasing history and operational information for account priorities and growth opportunities, with less bespoke development and more predictable scope and time to value. Best for teams that want to be proactive with ERP data without maintaining complex integrations. This is the approach behind Sugar Predict. |
 ## Section 10: Use Case
-Layout: three image cards
+Layout: image cards
 H2: Key CRM Integration Use Cases
 TABLE: Use case | Text
-| Lead-to-Order Automation | Turn qualified leads into opportunities, quotes, orders and invoices with automated workflows across CRM, ERP and accounting. |
-| Customer 360° View | Unify profiles, communication history, sales activities, invoices, payments, support tickets and marketing interactions in one CRM view. |
-| Sales and Finance Alignment | Give sales teams direct access to credit status, outstanding invoices, payment history and billing details from ERP or accounting systems. |
-| ERP Insights for Sellers [NEW] | Feed ERP order and invoice history into Sugar Predict, so reps see cross-sell gaps and slipping accounts inside SugarAI. |
-| Real-Time Data Synchronisation | Keep CRM and business systems up to date with real-time or scheduled synchronisation. |
-| Automated Reporting | Give management precise sales, customer, financial and pipeline reports from integrated data. |
+| Lead-to-Order Automation | Transform qualified leads into opportunities, quotes, orders and invoices seamlessly with automated workflows that connect your CRM, ERP and accounting systems. |
+| Customer 360° View | Unify everything about your customers, including profiles, communication history, sales activities, invoices, payments, support tickets and marketing interactions, in a single CRM view. |
+| Sales and Finance Alignment | Give sales teams direct access to customer credit status, outstanding invoices, payment histories and billing details straight from your accounting or ERP systems. |
+| Real-Time Data Synchronisation | Keep your CRM and business systems up to date with real-time or scheduled data synchronisation tailored to your business needs. |
+| Automated Reporting | Let management teams access precise sales, customer, financial and pipeline reports by drawing on integrated data from various platforms. |
+| Reduced Manual Work | Cut down on manual data entry, reliance on spreadsheets, email follow-ups and duplicate records across departments. |
 ## Section 11: Why Choose
 Layout: intro on the left, icon points on the right
+Eyebrow: WHY US
 H2: Why Choose Our CRM Integration Services?
 Intro: We connect your CRM with the tools you use every day, making it easier to manage customer data, automate tasks and improve team productivity.
 Points (titles with icons): Expertise in SugarAI Integration · Multi-System Integration Experience · Custom API-Based Solutions · Secure and Scalable Architecture · Business-Focused Implementation · Minimal Business Disruption
 ## Section 12: NIL
-## Section 13: NIL
+## Section 13: Call Box [NEW]
+Layout: complimentary services
+H2: Questions to Ask Before You Commit to an ERP Integration
+Paragraph: Whichever approach you consider, ask providers to show how it works with a realistic scenario, such as a customer whose buying frequency has dropped over the past three months, and record evidence rather than descriptions. We can help you run this evaluation.
+List heading: Key questions
+TABLE: Question | Why it matters
+| Which ERP systems and versions are supported? | Confirms the approach fits your landscape |
+| What customer, order, margin or product information reaches sellers? | Shows what sellers will actually see |
+| What can sellers do with that information? | Separates data access from action |
+| What configuration, migration or custom development is needed? | Reveals the true scope of work |
+| Who handles implementation, upgrades, troubleshooting and support? | Avoids gaps between providers |
+| What is the expected total cost and time to value? | Keeps the business case realistic |
+Buttons: Get Expert Guidance
 ## Section 14: Process (Infographic)
 Layout: numbered infographic
 H2: Our CRM Integration Approach
 TABLE: Step | Text
-| 01 Discovery and Requirement Assessment | We dive deep into your business processes, existing systems, data flows, pain points and integration goals. |
-| 02 Data Mapping and Workflow Design | We outline data fields, system relationships, business rules, sync frequency, user roles and workflow logic. |
-| 03 API and Connector Development | We build secure APIs, connectors, middleware logic or custom integration components for your system landscape. |
-| 04 Testing and Validation | Functional testing, data validation, error handling checks and user acceptance testing. |
-| 05 Deployment and Go-Live Support | Careful rollout with monitoring, user guidance and go-live support to keep disruption to a minimum. |
-| 06 Ongoing Support and Optimisation | Post-implementation support, performance monitoring, issue resolution and enhancements. |
+| 01 Discovery and Requirement Assessment | We kick things off by diving deep into your business processes, existing systems, data flows, pain points and integration goals. |
+| 02 Data Mapping and Workflow Design | We outline the necessary data fields, system relationships, business rules, sync frequency, user roles and workflow logic to ensure a successful integration. |
+| 03 API and Connector Development | Our team crafts secure APIs, connectors, middleware logic or custom integration components tailored to your system landscape. |
+| 04 Testing and Validation | We perform thorough functional testing, data validation, error handling checks and user acceptance testing so the integration operates accurately and reliably. |
+| 05 Deployment and Go-Live Support | After validation, we roll out the integration with careful monitoring, user guidance and go-live support to keep disruption to a minimum. |
+| 06 Ongoing Support and Optimisation | We offer post-implementation support, performance monitoring, issue resolution and enhancement services to keep everything running smoothly. |
 ## Section 15: Benefits
 Layout: image cards with titles
 H2: Benefits of CRM Integration
-Intro: Break down data silos and connect every customer touchpoint. CRM integration gives your teams real-time information, automated processes and greater efficiency.
 Image cards (titles only): Eliminate Manual Data Entry · Improve Data Accuracy · Accelerate Sales & Finance Workflows · Create a 360-Degree Customer View · Enhanced Customer Experience · Stronger Management Visibility · Scalable Digital Foundation · Richer AI Insights from Connected Data [NEW]
 ## Section 16: Technology
 Layout: chips
 H2: Technology and Integration Capabilities
+Intro: Our CRM integration solutions can include:
 Chips: REST API integration · Webhook-based integration · Middleware integration · Cloud-to-cloud integration · On-premise to cloud integration · Data migration and transformation · Master data synchronisation · Role-based access control · Custom workflow automation · Dashboard and reporting integration · Error logs and exception handling · Scheduled and real-time data sync
 ## Section 17: NIL
 ## Section 18: Related Information [NEW]
@@ -103,22 +121,22 @@ Buttons: Schedule a Call
 Eyebrow: FAQs
 H2: Frequently Asked Questions
 Q: What is CRM integration?
-A: CRM integration links your CRM with other business applications such as ERP, accounting, email, marketing, reporting or custom platforms, so data flows between systems and every department sees the same information.
+A: CRM integration is all about linking your CRM system with other business applications like ERP, accounting, email, marketing, reporting or custom platforms. This connection enables seamless data flow between systems, enhancing visibility across different departments.
 Q: Can SugarAI be integrated with SAP, Oracle, NetSuite and Dynamics 365?
-A: Yes. SugarAI can be integrated with these ERP platforms through APIs, middleware, custom connectors or integration platforms, depending on your system environment and business needs.
+A: Absolutely. SugarAI can be integrated with ERP platforms such as SAP, Oracle, NetSuite and Microsoft Dynamics 365. This can be achieved through APIs, middleware, custom connectors or integration platforms, depending on your system environment and specific business needs.
 Q: Can SugarAI be integrated with Tally and QuickBooks?
-A: Yes. SugarAI can work with accounting tools like Tally and QuickBooks to keep customer data, invoices, payment status, balances and financial information in sync.
+A: Yes. SugarAI can work with accounting tools like Tally and QuickBooks to keep customer data, invoices, payment statuses, outstanding balances and financial information in sync.
 Q: Can email platforms be connected with SugarAI?
-A: Definitely. SugarAI can integrate with Office 365, Outlook, Google Workspace, Gmail and calendar tools to capture emails, meetings, contacts and follow-ups.
-Q: Do you provide custom API integration?
-A: Yes. We provide custom REST API integrations that connect SugarAI with third-party applications, internal systems, portals and databases.
-Q: Are CRM integrations secure?
-A: Integrations can be designed with secure authentication, access control, encrypted communication, user permissions, audit logs and controlled data exchange.
+A: Definitely. SugarAI can integrate with Office 365, Outlook, Google Workspace, Gmail and various calendar tools to capture email communications, meetings, contacts and follow-up activities seamlessly.
+Q: Do you provide custom REST API integration?
+A: Yes. We offer custom REST API integration services to connect SugarAI with third-party applications, internal systems, portals, databases and any business-specific tools you might need.
+Q: Is CRM integration secure?
+A: Absolutely. CRM integrations can be designed with robust security measures, including secure authentication, access control, encrypted communication, user permissions, audit logs and controlled data exchange tailored to your security needs.
 Q: How long does CRM integration take?
-A: It depends on the number of systems, data complexity, API availability, customisation, testing scope and approvals. A straightforward integration can be completed quickly, while complex ERP or multi-system integrations need a structured plan.
-Q: Why does ERP integration matter for SugarAI's AI? [NEW]
-A: Sugar Predict reads ERP order and invoice history to recommend cross-sell, upsell and retention actions. Connecting your ERP is what makes those recommendations possible.
+A: The timeline varies based on the number of systems involved, the complexity of the data, API availability, customisation needs, testing scope and the approval process. A straightforward integration might be completed quickly, while more complex ERP or multi-system integrations take longer.
 Q: Which ERP integration approach is right for us? [NEW]
 A: It depends on your sales process and resources. A custom connection suits highly specialised needs with in-house technical support; ERP-vendor CRM can suit simple sales processes; and jointly developed CRM and ERP workflows suit teams that want to use purchasing data to prioritise accounts and find growth without heavy custom development.
-Q: What should we ask before committing to an ERP integration? [NEW]
-A: What development and configuration work is needed, what it will cost to build and maintain, who handles troubleshooting and updates when either system changes, and how ERP information will be shown to sellers and what they can do with it.
+Q: How quickly can ERP data reach sellers through Sugar Predict? [NEW]
+A: For common ERPs, going from data access to a system ready for sellers takes about 30 days on average. Timing depends on your ERP and the data preparation needed.
+Q: Why does integration matter for SugarAI's AI features? [NEW]
+A: SugarAI's recommendations draw on connected data. When ERP purchase history and customer communications flow into the CRM, sellers get clearer guidance on which accounts need attention and what to do next.
