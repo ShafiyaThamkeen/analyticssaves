@@ -1,0 +1,93 @@
+# Sugar Serve Page
+## Section 1: Intro Section
+Layout: text with call buttons
+Eyebrow: SUGAR SERVE
+H1: Sugar Serve: Deliver Exceptional Service That Builds Loyalty
+Tagline: Every case resolved with the full customer picture.
+Paragraph: Sugar Serve is the customer service product in the SugarAI CRM suite. It brings case management, smart routing, SLAs, omnichannel support, a knowledge base and a self-service portal into one service console, connected to the same customer data your sales and marketing teams use.
+Paragraph: HAMT Infotech implements Sugar Serve around your service processes and SLAs, so agents resolve issues faster and account teams always know what's happening with their customers.
+Buttons: Book a Demo | Request a Quote
+## Section 2: Services List
+Layout: scrolling strip
+Services strip: Case Management · Smart Routing · SLA Monitoring · Omnichannel Support · Knowledge Base · Self-Service Portal · Service Console · CSAT Tracking · Sugar Cube · AI Analytics
+## Section 3: The Significance
+Layout: image left, text right
+Eyebrow: WHY IT MATTERS
+H2: Service Is Where Loyalty Is Won or Lost
+Paragraph: Customers judge you by how quickly and confidently you solve their problems. When service history sits in inboxes and spreadsheets, agents start every case from scratch, issues escalate and sales teams walk into meetings unaware of open complaints. Sugar Serve puts every case, SLA and interaction in one place, shared across service, sales and marketing.
+Points: Faster resolution with full customer context · SLAs tracked, not missed · Customers who can help themselves · Service history visible to account teams
+## Section 4: Services: What We Offer
+Layout: tab list on the left, detail card on the right
+Eyebrow: SUGAR SERVE CAPABILITIES
+H2: Everything Your Service Team Needs
+TABLE: Tab | Description | Key areas
+| 01. Case Management and Ticketing | Log, track and resolve every customer request in one workflow. | Case management and ticketing system; Case status and history; Shared accounts with multiple owners across divisions |
+| 02. Smart Routing and Escalation | Get each case to the right agent first time. | Smart case routing; Escalation rules; Priority handling for urgent issues |
+| 03. SLA Management | Keep commitments visible and on time. | SLA configuration; SLA monitoring; Service dashboards |
+| 04. Omnichannel Support | Serve customers on the channels they prefer. | Email; Chat; Voice; Portal |
+| 05. Knowledge Base and Self-Service | Help customers and agents find answers fast. | Knowledge base and solutions database; Customer self-service portal |
+| 06. Service Console and CSAT | Give agents one view and leaders one measure. | Service console with unified view; Customer satisfaction (CSAT) tracking |
+| 07. AI for Service Teams | Sugar Cube and AI Analytics bring SugarAI's AI to service. | Ask Sugar Cube about customer history and case status in plain language; Ask AI Analytics about support performance, team capacity and customer health; Real-time answers without waiting for reports |
+Buttons: Request a Callback
+## Section 5: NIL
+## Section 6: NIL
+## Section 7: NIL
+## Section 8: NIL
+## Section 9: Our Capabilities
+Layout: expandable list
+Eyebrow: AI FOR SERVICE
+H2: Resolve Cases With Confidence
+TABLE: Capability | Text
+| Sugar Cube for agents | Resolve cases faster with complete customer context at your fingertips. Ask about customer history and case status in plain language to understand the full situation. |
+| AI Analytics for service leaders | Ask support questions and get answers immediately: insights about support performance, team capacity and customer health from plain-language questions. |
+| Sentiment-aware service | Sentiment analysis reads the tone of customer communications and flags negative sentiment before it escalates. |
+## Section 10: Use Case
+Layout: three image cards
+Eyebrow: ONE CUSTOMER VIEW
+H2: Service That Strengthens Every Account
+TABLE: Use case | Text
+| Account teams in the loop | Sales sees open cases and satisfaction before every customer meeting. |
+| Faster first response | Smart routing and SLAs get the right case to the right agent. |
+| Fewer repeat contacts | The knowledge base and self-service portal answer common questions without a ticket. |
+## Section 11: Why Choose
+Layout: intro on the left, icon points on the right
+Eyebrow: WHY HAMT INFOTECH
+H2: Sugar Serve, Set Up Around Your Service Model
+Intro: We configure Sugar Serve around your case types, SLAs and channels, and connect it with the rest of SugarAI.
+Points (titles with icons): Case types, queues and routing rules designed with you · SLA and escalation setup · Portal and knowledge base configuration · Email, chat and voice channel setup · Training for agents and service leaders · Ongoing support for new releases
+## Section 12: NIL
+## Section 13: NIL
+## Section 14: NIL
+## Section 15: Benefits
+Layout: image cards with titles
+H2: Benefits of Sugar Serve
+Image cards (titles only): Faster Case Resolution · SLAs Met Consistently · Higher Customer Satisfaction · Fewer Escalations · Service Context for Sales · Real-Time Service Insight
+## Section 16: Technology
+Layout: chips
+H2: Works With
+Chips: Sugar Sell · Sugar Market · Email · Chat · Voice · Customer portal · Power BI
+## Section 17: NIL
+## Section 18: Related Information
+Layout: expandable list with button
+H2: Explore More
+TABLE: Related page | Text
+| Sugar Sell | Service context for every sales conversation |
+| Sugar Market | Marketing connected to the same customer data |
+| SugarAI CRM Products Suite | The full SugarAI product family |
+| Managed CRM Support | Keep Sugar Serve running smoothly |
+Buttons: Schedule a Call
+## Section 19: NIL
+## Section 20: NIL
+## Section 21: FAQ
+Eyebrow: FAQs
+H2: Frequently Asked Questions
+Q: What is Sugar Serve?
+A: Sugar Serve is the customer service product in the SugarAI CRM suite, covering case management, smart routing, SLA management, omnichannel support, a knowledge base, a self-service portal and CSAT tracking.
+Q: Which channels does Sugar Serve support?
+A: Email, chat, voice and the customer self-service portal.
+Q: Does Sugar Serve include AI?
+A: Yes. Service teams can use Sugar Cube to ask about customer history and case status in plain language, and AI Analytics to ask about support performance, team capacity and customer health. Sentiment analysis flags negative customer communications early.
+Q: Can sales see service cases?
+A: Yes. Sugar Serve shares one customer database with Sugar Sell and Sugar Market, so account teams see open cases and satisfaction before every customer conversation.
+Q: Can customers help themselves?
+A: Yes. The self-service portal and knowledge base let customers find answers and log requests without waiting for an agent.

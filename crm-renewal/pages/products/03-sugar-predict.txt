@@ -1,0 +1,127 @@
+# Sugar Predict Page
+## Section 1: Intro Section
+Layout: text with call buttons
+Eyebrow: SUGAR PREDICT (FORMERLY SALES-I)
+H1: Sugar Predict: Turn ERP Data Into Daily Revenue Signals
+Tagline: See what your ERP is already trying to tell you.
+Paragraph: Sugar Predict, formerly sales-i, connects to your ERP and turns order and invoice history into sales intelligence. It shows sellers which customers are buying less, which products they've stopped ordering and where the next cross-sell is, inside a daily action list in SugarAI.
+Paragraph: HAMT Infotech connects Sugar Predict to your ERP, validates the data and trains your teams, so the insight your finance team has had for years finally reaches the people who can act on it.
+Buttons: Book a Demo | Request a Quote
+## Section 2: Services List
+Layout: scrolling strip
+Services strip: Purchase Mix Analysis · Cross-Sell Recommendations · Upsell Recommendations · Churn Alerts · White Space Analysis · Daily Action Lists · Account Hierarchies · Opportunity Conversion · Sugar Sell Integration
+## Section 3: The Significance
+Layout: image left, text right
+Eyebrow: THE FOCUS GAP
+H2: The Focus Gap Is Costing You Sales
+Paragraph: A focus gap is the space between the accounts that get attention and the ones that actually deserve it. It's how missed reorders, stalled deals and shrinking share of wallet happen right under your nose. Reps focus on what's visible, such as the customer who ordered last or sent the most emails, while the real signals sit in the ERP. Your invoices don't lie: your ERP already shows who is slowing down, who is quietly scaling up and where margin is leaking.
+Paragraph: You have a focus gap if:
+Points: 70% of rep activity is focused on the top 10 accounts · 40% of accounts haven't been contacted in 90+ days · Only 1 in 5 reps can identify accounts at risk of churn · Gut feel guides account prioritisation more than data
+## Section 4: Services: What We Offer
+Layout: tab list on the left, detail card on the right
+Eyebrow: SUGAR PREDICT CAPABILITIES
+H2: Sales Intelligence From the Data You Already Own
+TABLE: Tab | Description | Key areas
+| 01. Understand Customer Buying Patterns | Sugar Predict scans past transactions, finds product associations and trends, and reveals what customers actually buy, not what they promise. | Changes in purchase mix; Buying frequency and spend changes over time; Product mix by account; Category-level growth versus last quarter |
+| 02. AI Recommendations for Upsell and Cross-Sell | By combining ERP data with CRM context, Sugar Predict surfaces AI recommendations delivered directly inside Sugar Sell. | Targeted recommendations, so reps don't spend hours hunting for upsell; An action list each time reps log in; Highest-value opportunities ranked first |
+| 03. Churn and Revenue Protection | See when customers start buying less, weeks before they actually leave. | Order volume drops; Stretching order cadence; Call lists ranked by churn risk; Protecting revenue in existing accounts |
+| 04. Flexible ERP Queries and Reports | Managers and admins query complex ERP data quickly through pre-set and custom reports. | Pre-set reports; Custom reports; White space analysis; Building sales acceleration programmes for your existing book of business |
+| 05. Account Hierarchies and Opportunity Conversion | A complete account picture with recommendations in one place. | Value roll-ups between parent and child accounts; Recommendations shared with Sugar Sell accounts; Direct opportunity conversion with rep assignment; Currency in sync between Sugar Sell and Sugar Predict |
+Buttons: Request a Callback
+## Section 5: NIL
+## Section 6: How Sugar Predict Works (Infographic)
+Layout: central logo with branches
+H2: How Sugar Predict Works
+Intro: Sugar Sell knows your pipeline and engagement. Sugar Predict knows what customers actually buy. Together they turn the data you already own into revenue you haven't found.
+TABLE: Branch | Systems
+| Connect CRM and ERP | Orders, invoices and renewals, Leads, accounts and opportunities |
+| Detect what matters | Product mix and buying frequency, Spend changes over time |
+| Surface revenue opportunities | Upsell and cross-sell recommendations, At-risk accounts |
+| Guide every seller | Prioritised daily action list, Next move for every account |
+## Section 7: NIL
+## Section 8: NIL
+## Section 9: Our Capabilities
+Layout: expandable list
+Eyebrow: WHAT TO FOCUS ON
+H2: From Surface Signals to Real Buying Behaviour
+TABLE: Capability | Text
+| Instead of accounts with the most recent activity | Accounts whose order volume dropped 15% this week |
+| Instead of loud prospects demanding attention | Quiet customers skipping product B after buying product A |
+| Instead of top-line revenue numbers | Category-level growth versus last quarter |
+| Instead of cold outreach to new leads | An automatic call list ranked by churn risk |
+| Instead of manual prep before every call | Automated account summaries with ERP insights |
+| Instead of gut feel and Excel reports | Guided selling based on order history and patterns |
+## Section 10: Use Case
+Layout: three image cards
+Eyebrow: ERP BUYING PATTERNS THAT PREDICT REVENUE
+H2: Find the Money Hiding in Plain Sight
+TABLE: Signal | Example
+| Missed reorder | An auto parts retailer that ordered 200 oil filters and 150 spark plugs every month hasn't placed an order in 90 days. |
+| Order cadence | An HVAC distributor that ordered 120 units of copper tubing every 4 weeks has placed only one order in two months. |
+| Basket gap | A packaging supplier that orders 80 rolls of shrink film every month has never bought heat sealers or tape dispensers. |
+## Section 11: Why Choose
+Layout: intro on the left, icon points on the right
+Eyebrow: WHY HAMT INFOTECH
+H2: Sugar Predict, Connected and Adopted
+Intro: Sugar Predict works when the ERP data is clean and reps act on it every day. HAMT Infotech brings both: ERP integration experience and adoption support.
+Points (titles with icons): ERP data extraction and validation · Experience with SAP, Oracle, NetSuite and Dynamics 365 · Sugar Sell set up to show recommendations · Training for reps and sales managers · Sales intelligence programme design · Ongoing support after go-live
+## Section 12: Industry We Focus On
+Layout: expanding image panels
+H2: Built for Manufacturing, Distribution and Wholesale
+TABLE: Industry | Panel text
+| Manufacturing | Missed reorders, slowing order cadence and product gaps across dealers and direct accounts. |
+| Trading and Distribution | Hundreds of accounts and SKUs, with a daily list of where to focus. |
+| Wholesale | Repeat orders and long-term accounts where most revenue comes from customers you already know. |
+## Section 13: NIL
+## Section 14: Process (Infographic)
+Layout: numbered infographic
+H2: Live in Days or Weeks, Not Months
+Intro: There are two ways to get started. From your own ERP export, Sugar Predict can be system-ready in under a week on average from receiving the data. For common ERPs where Sugar extracts the data, it takes about 30 days on average.
+TABLE: Step | Text
+| 01 Access | Portal access and data import guide, or ERP access for a Sugar-led export. |
+| 02 Data Extraction | Customer, product, product group and sales files extracted from the ERP, with contacts optional. |
+| 03 Data Load and Validation | Data uploaded and verified, with nightly automated extraction and upload after that. |
+| 04 Go Live and Training | Full system access and training, so reps start acting on recommendations. |
+## Section 15: Benefits
+Layout: image cards with titles
+H2: Why Sugar Sell and Sugar Predict Work Together
+Image cards (titles only): Accelerate Rep Performance · Catch Churn Before It Happens · Unlock Hidden Revenue · More Products per Order · No Re-Platforming · No SQL Queries
+## Section 16: NIL
+## Section 17: Case Study
+Layout: dark result cards
+Eyebrow: CUSTOMER SPOTLIGHT
+H2: Country Fare Foodservice: Focusing on Fresh Sales
+Intro: Country Fare Foodservice, one of the UK's leading food and beverage wholesalers, delivers 12,000 items every day to restaurants, cafés and caterers. Before Sugar Predict, analysing spending trends was manual, time-consuming and reactive. Now reps get instant visibility into product-level gaps, year-over-year trends and sudden order drop-offs. (SugarAI customer story)
+TABLE: Figure | Result
+| 40% | Additional revenue from existing customers |
+| 21% | Overall company growth |
+| 20% | More efficient with automated reports |
+Note: "Much of our sales success is due to Sugar Predict. It's become so ingrained in our daily work that working without it would be like a construction worker missing a hammer or screwdriver." Gareth Roberts, Account Manager, Country Fare
+## Section 18: Related Information
+Layout: expandable list with button
+H2: Explore More
+TABLE: Related page | Text
+| Sugar Sell | Where Sugar Predict recommendations reach your reps |
+| CRM Integration Services | Connect SugarAI with your ERP |
+| CRM for Manufacturing | SugarAI for manufacturers |
+| CRM for Trading and Distribution | SugarAI for distributors |
+Buttons: Schedule a Call
+## Section 19: NIL
+## Section 20: NIL
+## Section 21: FAQ
+Eyebrow: FAQs
+H2: Frequently Asked Questions
+Q: What is Sugar Predict?
+A: Sugar Predict, formerly sales-i, turns ERP order and invoice history into sales intelligence. It shows sellers changes in what customers buy, cross-sell and upsell opportunities and accounts at risk, and delivers recommendations inside Sugar Sell.
+Q: Is Sugar Predict the same as sales-i?
+A: Yes. Sugar Predict is the new name for sales-i, which SugarAI acquired.
+Q: Do we have to replace our ERP?
+A: No. Sugar Predict connects to your existing ERP. There is no re-platforming.
+Q: How long does it take to go live?
+A: From your own ERP export, Sugar Predict can be system-ready in under a week on average from receiving the data. For common ERPs where Sugar extracts the data, it takes about 30 days on average.
+Q: What ERP data does Sugar Predict need?
+A: Customer, product, product group and sales files, with contacts optional. After go-live, data is extracted and uploaded automatically every night.
+Q: Do reps need to write queries or build reports?
+A: No. Sugar Predict surfaces buying patterns in a daily action list, with no SQL queries. Managers and admins can still run pre-set and custom reports for deeper analysis.
+Q: Can recommendations become opportunities?
+A: Yes. Reps can convert recommendations into opportunities directly, with rep assignment, and currency stays in sync between Sugar Sell and Sugar Predict.

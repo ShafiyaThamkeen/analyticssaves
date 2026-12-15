@@ -1,0 +1,97 @@
+# Sugar Market Page
+## Section 1: Intro Section
+Layout: text with call buttons
+Eyebrow: SUGAR MARKET
+H1: Sugar Market: Turn Prospects Into Pipeline With Precision Marketing
+Tagline: Marketing and sales, better together.
+Paragraph: Sugar Market is the marketing automation product in the SugarAI CRM suite. Run multi-channel campaigns, capture and score leads, nurture them through automated journeys and measure ROI across every touchpoint, all connected to the same customer data your sales team uses.
+Paragraph: HAMT Infotech implements Sugar Market alongside Sugar Sell, so leads, campaigns and engagement history flow straight to the people who close the deals.
+Buttons: Book a Demo | Request a Quote
+## Section 2: Services List
+Layout: scrolling strip
+Services strip: Campaign Management · Email Marketing · Landing Pages · Web Forms · Lead Scoring · Nurture Journeys · Attribution · ROI Dashboards · Multi-Brand Campaigns
+## Section 3: The Significance
+Layout: image left, text right
+Eyebrow: WHY IT MATTERS
+H2: Sales and Marketing Are Better Together
+Paragraph: In a SugarCRM survey of sales and marketing professionals, only 20% of sales professionals said they are "perfectly aligned" with marketing. Marketers put it at just 2%. Poor communication, different goals and teams not sharing data keep them apart, and siloed software makes it worse.
+Paragraph: Sugar Market closes that gap by giving marketing and sales one customer database, one view of engagement and one shared pipeline.
+Points: Shared leads and engagement history · Clear marketing-to-sales handover · Campaign results tied to pipeline and revenue · One platform for every brand
+## Section 4: Services: What We Offer
+Layout: tab list on the left, detail card on the right
+Eyebrow: SUGAR MARKET CAPABILITIES
+H2: Everything Marketing Needs to Fill the Pipeline
+TABLE: Tab | Description | Key areas
+| 01. Multi-Channel Campaign Management | Plan, launch and track campaigns across channels from one place. | Multi-channel campaign management; Campaign events; Segmentation; Campaign response tracking |
+| 02. Email Marketing | Design and deliver tailored emails and newsletters with a drag-and-drop builder, without HTML expertise. | Email marketing with templates and A/B testing; Drag-and-drop email builder; Reusable templates for faster launches; Emails that display correctly in light and dark modes |
+| 03. Landing Pages and Web Forms | Capture leads from your website and campaigns. | Landing page builder; Web forms; Enhanced form builder that lets you change fields even after a form is live |
+| 04. Lead Scoring and Nurturing | Focus sales on the leads most ready to buy. | AI-driven lead scoring and nurturing; Automated nurture journeys; Marketing-to-sales handover |
+| 05. Attribution and ROI | Prove what marketing contributes. | Buyer journey tracking and attribution; SEO and SEM analytics tools; Marketing ROI dashboards |
+| 06. Multi-Brand Marketing | Manage multiple brands and domains in one Sugar Market instance, with each brand sending email from its own domain. | Multi-brand campaigns; Self-service technical setup for DNS records, SSL certificates and web tracking; Fine-grain open and click tracking settings per campaign |
+Buttons: Request a Callback
+## Section 5: NIL
+## Section 6: NIL
+## Section 7: NIL
+## Section 8: NIL
+## Section 9: Our Capabilities
+Layout: expandable list
+Eyebrow: WHAT ALIGNED TEAMS DO
+H2: What Highly Aligned Sales and Marketing Teams Have in Common
+Intro: 33% of respondents in the same SugarCRM survey said they have great alignment. Strong communication was the top reason, and their data is available and consistently shared.
+TABLE: Capability | Text
+| Rally around shared buyer personas | Both teams target the same customers with the same understanding. |
+| Use integrated technology | Sugar Market and Sugar Sell share one customer database, so nothing is lost at handover. |
+| Set shared goals | Campaign and pipeline targets reviewed together. |
+| Review reports and act on them | Attribution and ROI dashboards show what is working, so both teams adjust. |
+## Section 10: Use Case
+Layout: three image cards
+Eyebrow: SUGAR MARKET IN ACTION
+H2: Where Sugar Market Makes the Difference
+TABLE: Use case | Text
+| Multi-brand groups | Run all your brands from a single Sugar Market instance instead of separate instances per brand, cutting cost and simplifying operations. |
+| Lead handover | Scored, nurtured leads go to Sugar Sell with their full engagement history. |
+| Campaign ROI | See which campaigns create pipeline and revenue, not just opens and clicks. |
+## Section 11: Why Choose
+Layout: intro on the left, icon points on the right
+Eyebrow: WHY HAMT INFOTECH
+H2: Sugar Market, Connected to Your Sales Team
+Intro: "The actionable data we get out of Market is incredible. Market is probably one of the biggest wins we've had with Sugar." John W., Program Manager for Agency Operations, MyHome, a Williston Financial Group company (SugarCRM report)
+Points (titles with icons): Sugar Market connected to Sugar Sell · Lead scoring and handover rules agreed with sales · Brand and domain setup · Campaign and form templates · Training for marketing teams · Ongoing support for new releases
+## Section 12: NIL
+## Section 13: NIL
+## Section 14: NIL
+## Section 15: Benefits
+Layout: image cards with titles
+H2: Benefits of Sugar Market
+Image cards (titles only): Sales and Marketing Aligned · Better-Quality Leads · Faster Campaign Launches · Proven Marketing ROI · One Platform for Every Brand · Less Reliance on IT
+## Section 16: Technology
+Layout: chips
+H2: Works With
+Chips: Sugar Sell · Sugar Serve · Website forms · Landing pages · Zoom campaign events · Power BI
+## Section 17: NIL
+## Section 18: Related Information
+Layout: expandable list with button
+H2: Explore More
+TABLE: Related page | Text
+| Sugar Sell | Where your leads become revenue |
+| Sugar Serve | Service that builds loyalty |
+| SugarAI CRM Products Suite | The full SugarAI product family |
+| CRM Integration Services | Connect marketing platforms with SugarAI |
+Buttons: Schedule a Call
+## Section 19: NIL
+## Section 20: NIL
+## Section 21: FAQ
+Eyebrow: FAQs
+H2: Frequently Asked Questions
+Q: What is Sugar Market?
+A: Sugar Market is the marketing automation product in the SugarAI CRM suite. It covers multi-channel campaigns, email marketing, landing pages, web forms, AI-driven lead scoring and nurturing, attribution and ROI dashboards.
+Q: Do I need Sugar Sell to use Sugar Market?
+A: No. Each Sugar product is available for individual purchase. Used together, Sugar Market and Sugar Sell share one customer database, so leads, campaigns and engagement history flow straight to sales.
+Q: Can we run several brands from one Sugar Market?
+A: Yes. Administrators can manage multiple brands and domains in one instance, and marketers send email from the appropriate branded domain. Each brand's DNS, SSL and web tracking can be set up through self-service.
+Q: Do marketers need HTML skills to build emails?
+A: No. The drag-and-drop email builder and reusable templates let marketers create professional, personalised emails without HTML expertise.
+Q: Can we change a web form after it's live?
+A: Yes. The enhanced form builder lets you change form fields and customise what data you collect, even once the form is live.
+Q: Does Sugar Market include AI?
+A: Yes. Sugar Market includes AI-driven lead scoring and nurturing, so sales focuses on the leads most ready to buy.
