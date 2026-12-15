@@ -128,7 +128,13 @@ TABLE: Related page | Text
 | Sugar Serve | Service that builds loyalty |
 | SugarAI CRM Implementation | How HAMT Infotech delivers SugarAI |
 Buttons: Schedule a Call
-## Section 19: NIL
+## Section 19: Blog / Insights
+Layout: blog cards with Learn more
+Eyebrow: INSIGHTS
+TABLE: Article | Link
+| How CRM Helps Companies Growing in the UAE & GCC | Learn more |
+| 6 Key Benefits of SugarAI CRM Integration with ERP | Learn more |
+| Empowering Growth: Why Small Business Owners Need CRM | Learn more |
 ## Section 20: NIL
 ## Section 21: FAQ
 Eyebrow: FAQs
