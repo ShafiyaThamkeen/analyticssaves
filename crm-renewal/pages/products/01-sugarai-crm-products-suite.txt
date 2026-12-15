@@ -1,8 +1,8 @@
 # SugarAI CRM Products Suite Page
 ## Section 1: Intro Section
 Layout: text with call button
-Eyebrow: SUGARAI CRM PRODUCTS SUITE
-H1: Your Strategic Partner for AI-Enabled CRM
+Eyebrow: PRODUCTS
+H1: SugarAI CRM Products Suite
 Tagline [NEW]: From a system of record to a system of guidance: every seller guided to the next best action.
 Paragraph: Meet SugarAI: the enterprise CRM built for growth. AI-driven insights, automated workflows and 360° customer intelligence, all in one platform, implemented end-to-end by HAMT Infotech.
 Paragraph: Customer relationships are truly the heartbeat of any business. However, many companies in the UAE and the Middle East still find themselves juggling their most precious asset, customer data, across a patchwork of spreadsheets, email chains and isolated systems. This often leads to missed chances, uneven customer experiences and revenue that just slips away.
