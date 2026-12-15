@@ -14,7 +14,7 @@ Services strip: Sugar Sell · Sugar Predict · Sugar Serve · Sugar Market · CR
 Layout: image left, text right
 Eyebrow: THE HAMT INFOTECH ADVANTAGE
 H2: The HAMT Infotech Advantage: Dual AI Intelligence
-Paragraph: HAMT Infotech offers comprehensive SugarAI CRM solutions that revolutionise how businesses attract, keep and expand their customer base. We blend extensive CRM know-how with industry insight in finance, real estate, hospitality, trading and professional services.
+Paragraph: HAMT Infotech stands out as an Elite SugarAI CRM Partner in the UAE, offering comprehensive CRM solutions that revolutionise how businesses attract, keep and expand their customer base. We blend extensive CRM know-how with industry insight in finance, real estate, hospitality, trading and professional services.
 Paragraph [NEW]: SugarAI brings CRM, ERP and market data together and turns it into guidance: Data → Context → Guidance. CRM stores history and ERP holds the signals; SugarAI connects them so sellers know what to prioritise and what to do next. Combined with HAMT Infotech's Power BI analytics, you get AI guidance for every seller and AI-ready reporting for every manager.
 TABLE: Stage | Text
 | System of record | CRM built to capture everything. Reps are buried in noise and the system logs the past. |
