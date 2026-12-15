@@ -62,7 +62,7 @@ TABLE: Signal | Example
 ## Section 11: Why Choose
 Layout: intro on the left, icon points on the right
 Eyebrow: WHY HAMT INFOTECH
-H2: Sugar Predict, Connected and Adopted
+H2: Why Work With HAMT Infotech on Sugar Predict
 Intro: Sugar Predict works when the ERP data is clean and reps act on it every day. HAMT Infotech brings both: ERP integration experience and adoption support.
 Points (titles with icons): ERP data extraction and validation · Experience with SAP, Oracle, NetSuite and Dynamics 365 · Sugar Sell set up to show recommendations · Training for reps and sales managers · Sales intelligence programme design · Ongoing support after go-live
 ## Section 12: Industry We Focus On

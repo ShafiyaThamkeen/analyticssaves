@@ -66,13 +66,12 @@ Image cards (titles only): Sharper, evidence-based replenishment and demand fore
 ## Section 17: Case Study [NEW]
 Layout: dark result cards
 Eyebrow: CUSTOMER SPOTLIGHT
-H2: Country Fare Foodservice: Focusing on Fresh Sales
-Intro: Country Fare Foodservice, one of the UK's leading food and beverage wholesalers, delivers 12,000 items every day to restaurants, cafés and caterers. In perishable goods, missing a change in buying behaviour can mean spoilage, lost revenue or a lost customer. With Sugar Predict, reps now get instant visibility into product-level gaps, year-over-year trends and sudden order drop-offs. (SugarAI customer story)
+H2: How a Food Wholesaler Grew Existing Accounts
+Intro: A UK food and beverage wholesaler, Country Fare Foodservice, uses Sugar Predict to catch shifts in what its restaurant and café customers order, before perishable stock or the customer is lost. (SugarAI customer story; full story on the Sugar Predict page)
 TABLE: Figure | Result
-| 40% | Additional revenue from existing customers |
-| 21% | Overall company growth |
-| 20% | More efficient with automated reports |
-Note: "Much of our sales success is due to Sugar Predict. It's become so ingrained in our daily work that working without it would be like a construction worker missing a hammer or screwdriver." Gareth Roberts, Account Manager, Country Fare
+| 40% | Revenue gained from customers it already had |
+| 21% | Company growth |
+| 20% | Time saved through automated reporting |
 ## Section 18: Related Information
 Layout: expandable list with button
 H2: Explore More
@@ -99,4 +98,4 @@ A: The timeline can vary based on the number of warehouses, principals, and inte
 Q: Is SugarAI suitable for small and mid-sized distributors?
 A: Yes. SugarAI is designed to scale, catering to everything from growing trading businesses to large multi-branch distribution operations. Its modular design allows you to implement the features you need now and expand as your business grows.
 Q: How quickly can Sugar Predict go live for a distributor? [NEW]
-A: From an ERP export, Sugar Predict can be system-ready in under a week on average from receiving the data. For common ERPs where Sugar extracts the data, it takes about 30 days on average, with nightly automated refreshes after go-live.
+A: Usually within days to weeks, depending on whether you send an ERP export or Sugar extracts the data. Once live, the data refreshes every night. The Sugar Predict page has the full go-live steps.

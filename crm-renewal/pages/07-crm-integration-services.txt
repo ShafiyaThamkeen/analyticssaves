@@ -137,6 +137,6 @@ A: The timeline varies based on the number of systems involved, the complexity o
 Q: Which ERP integration approach is right for us? [NEW]
 A: It depends on your sales process and resources. A custom connection suits highly specialised needs with in-house technical support; ERP-vendor CRM can suit simple sales processes; and jointly developed CRM and ERP workflows suit teams that want to use purchasing data to prioritise accounts and find growth without heavy custom development.
 Q: How quickly can ERP data reach sellers through Sugar Predict? [NEW]
-A: For common ERPs, going from data access to a system ready for sellers takes about 30 days on average. Timing depends on your ERP and the data preparation needed.
+A: Typically within weeks rather than months, depending on your ERP and how much data preparation is needed. We plan the data extraction and nightly refresh as part of the integration.
 Q: Why does integration matter for SugarAI's AI features? [NEW]
 A: SugarAI's recommendations draw on connected data. When ERP purchase history and customer communications flow into the CRM, sellers get clearer guidance on which accounts need attention and what to do next.

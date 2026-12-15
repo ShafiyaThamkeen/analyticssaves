@@ -46,12 +46,12 @@ TABLE: Capability | Text
 ## Section 10: Use Case [NEW]
 Layout: three image cards
 Eyebrow: WHAT'S NEW IN SUGARAI
-H2: Turn ERP Data Into Daily Revenue Signals
-Intro: In manufacturing, distribution and wholesale, reps handle hundreds of accounts and often focus on whoever ordered or emailed last. SugarAI research found 70% of rep activity goes to the top 10 accounts, 40% of accounts go uncontacted for 90+ days and only 1 in 5 reps can identify accounts at risk of churn. Sugar Predict connects to your ERP and turns buying patterns into a daily action list.
+H2: Spot Missed Reorders Before Your Competitors Do
+Intro: In manufacturing, distribution and wholesale, reps handle hundreds of accounts and often focus on whoever ordered or emailed last. Most manufacturers' reps spend their time on a handful of big accounts, while dealers and smaller customers quietly slow down. Sugar Predict reads your ERP order history and tells reps which of those accounts need a call this week.
 TABLE: Card | Text
-| Missed reorders | A customer that ordered the same parts every month has placed nothing in 90 days. Sugar Predict flags it before the revenue is gone. |
-| Slowing order cadence | An account that ordered every 4 weeks has placed one order in two months. Reps see the slowdown in a daily action list. |
-| Basket gaps | A customer buys the main product but never the accessories that usually go with it. Sugar Predict surfaces the cross-sell. |
+| Missed reorders | A dealer that restocked spare parts every month has gone quiet. The account is flagged before the business moves to another supplier. |
+| Slowing order cadence | A regular buyer is ordering less often than usual. Reps see the slowdown while there is still time to ask why. |
+| Basket gaps | A customer buys your machines but sources consumables and spares elsewhere. The gap becomes a cross-sell conversation. |
 ## Section 11: Why Choose
 Layout: intro on the left, points with text on the right
 Eyebrow: WHY HAMT INFOTECH
@@ -104,6 +104,6 @@ A: It depends on operational complexity, the number of integrations, and how muc
 Q: What sets SugarAI apart for manufacturing?
 A: Its flexibility, integration depth, and workflow customization. Rather than forcing manufacturers into a fixed process, SugarAI adapts to distributor models, ERP ecosystems, and operational requirements as they exist.
 Q: How does Sugar Predict help manufacturers? [NEW]
-A: Sugar Predict, formerly sales-i, reads ERP order and invoice history and shows reps missed reorders, slowing order cadence, product gaps and cross-sell opportunities inside SugarAI. For common ERPs, going from data access to system-ready takes about 30 days on average.
+A: Sugar Predict, formerly sales-i, reads ERP order and invoice history and shows reps missed reorders, slowing order cadence, product gaps and cross-sell opportunities inside SugarAI. Most manufacturers are up and running within weeks; see the Sugar Predict page for the go-live steps.
 Q: Can SugarAI handle multiple delivery sites per customer? [NEW]
 A: Yes. Native support for multiple shipping addresses per account aligns Sugar Sell with manufacturing ERP data models, removing the need for custom modules or duplicate accounts.

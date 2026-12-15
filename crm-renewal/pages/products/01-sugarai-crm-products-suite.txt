@@ -154,4 +154,4 @@ A: No. SugarAI's AI works in the background of everyday screens, so your teams c
 Q: Does SugarAI offer a mobile app?
 A: Yes. SugarAI offers native iOS and Android mobile apps with offline access, GPS location mapping, real-time updates, customisable dashboards and full CRM functionality. Field sales teams can access contacts, update deals and log activities from anywhere, and Mobile Smart Notes files notes to the right account, contact or opportunity automatically.
 Q: What is Sugar Predict? [NEW]
-A: Sugar Predict, formerly sales-i, turns ERP order and invoice history into sales intelligence. It shows sellers changes in what customers buy, cross-sell and upsell opportunities and accounts at risk, and shares these recommendations with Sugar Sell.
+A: It's the suite's ERP intelligence product, formerly called sales-i. It adds buying-pattern insight from your ERP to the accounts your sellers already work in Sugar Sell. The Sugar Predict page explains it in full.
