@@ -1,0 +1,126 @@
+# Sugar Sell Page
+## Section 1: Intro Section
+Layout: text with call buttons
+Eyebrow: SUGAR SELL
+H1: Sugar Sell: AI-Guided Selling for Every Rep
+Tagline: Help sellers sell, not sift.
+Paragraph: Sugar Sell is the sales automation product in the SugarAI CRM suite. It brings accounts, contacts, pipeline and forecasts into one place, then uses AI to show every seller which accounts need attention and what to do next.
+Paragraph: HAMT Infotech implements, integrates and supports Sugar Sell for sales teams across the UAE and the Middle East, so your reps spend less time feeding the CRM and more time with customers.
+Buttons: Book a Demo | Request a Quote
+## Section 2: Services List
+Layout: scrolling strip
+Services strip: Smart Prompts · Sugar Cube · Meeting Preparation · AI Analytics · Mobile Smart Notes · Pipeline Management · Forecasting · Quotes and Contracts · Sugar Predict · Mobile CRM
+## Section 3: The Significance
+Layout: image left (360° → 36° → 3.6° graphic), text right
+Eyebrow: WHY SUGAR SELL
+H2: From 360° to 3.6°: The View That Actually Grows Accounts
+Paragraph: Every CRM hands you a 360° view, and everything in it becomes noise. Sellers asked for clarity; what they need is direction and a game plan, not a history book. Sugar Sell narrows the 360° view to the 3.6° that actually grows accounts, through guided, actionable steps.
+TABLE: View | Text
+| 360°: Everything | Run sales in one place: every account, contact, opportunity and activity. |
+| 36°: What matters | Start with what matters: the accounts and deals with the most revenue at stake. |
+| 3.6°: Action | Guide your next move: a clear recommendation for every seller. |
+## Section 4: Services: What We Offer
+Layout: tab list on the left, detail card on the right
+Eyebrow: SUGAR SELL CAPABILITIES
+H2: Everything Your Sales Team Needs, Guided by AI
+TABLE: Tab | Description | Key areas
+| 01. Smart Prompts and Sugar Advisors | Smart Prompts are specific recommendations from proactive advisors inside Sugar. They analyse CRM signals to show sellers where to focus next, without asking them to find and interpret the signals themselves. | High-value accounts flagged first; Recommended next actions; Territory, account and opportunity advisors; Faster, more confident decisions that grow or protect revenue |
+| 02. Sugar Cube and Meeting Preparation | Sugar Cube is a new way to engage with the CRM. Sellers ask in plain language to understand the context behind Smart Prompts, pipeline dynamics, account histories and opportunities. Before each call, it brings together everything the seller needs. | Plain-language questions about accounts and pipeline; Context behind every recommendation; Meeting briefs with account history, open opportunities and key contacts; Recommended next steps before each call |
+| 03. AI Analytics | Sellers ask business questions in plain language and instantly receive charts, tables and summaries, without building reports. | Instant answers without waiting on IT or analysts; Charts, tables and summaries on demand; Faster decisions and more responsive customer engagement |
+| 04. Mobile CRM and Mobile Smart Notes | Native iOS and Android apps keep field sellers productive. Mobile Smart Notes files notes to the right account, contact or opportunity and pre-populates record details from the content. | Offline access and real-time updates; GPS location mapping; Notes filed automatically without manual tagging; Less post-visit administration |
+| 05. Account, Lead and Pipeline Management | Run the full sales cycle in one place, from lead capture to deal closure. | Account and contact management with a 360° view; Lead and opportunity pipeline management; Multiple account owners for shared responsibility across divisions; Multiple shipping addresses per account; Custom dashboards and real-time reporting |
+| 06. Forecasting, Quotes and Automation | Keep forecasts accurate and deals moving with guided workflows. | Forecasting and pipeline visibility; Quotation and contract management; Workflow automation and SmartGuides; Email and calendar integration with Office 365 and Google; Generative AI for emails, summaries and opportunity briefs; Sentiment analysis on customer communications |
+Buttons: Request a Callback
+## Section 5: NIL
+## Section 6: From a System of Record to a System of Action (Infographic)
+Layout: central logo with branches
+Eyebrow: THE TRANSFORMATION
+H2: From a System of Record to a System of Action
+Intro: Most CRMs ask sellers to feed them data, while insights stay trapped in reports and disconnected systems. Sugar Sell turns that around.
+TABLE: Branch | Systems
+| Data | Before: sellers manually feed the CRM, After: data auto-populated from CRM and ERP |
+| Insights | Before: stuck in reports or in reps' heads, After: AI surfaces priority accounts and risks in real time |
+| Action | Before: unclear where to focus and revenue left on the table, After: every rep guided to capture what matters most |
+## Section 7: NIL
+## Section 8: NIL
+## Section 9: Our Capabilities
+Layout: expandable list
+Eyebrow: WHAT YOU GET
+H2: What Sugar Sell Delivers
+TABLE: Capability | Text
+| Focus on the right revenue | Smart Prompts and advisors point every seller to the accounts and deals with the most revenue at stake. |
+| More time selling | Sugar Cube, Meeting Preparation, AI Analytics and Mobile Smart Notes cut the time spent searching, preparing and logging. |
+| Consistent results | SmartGuides and guided next steps help every rep follow the same winning motion. |
+| A CRM that reflects how you sell | Multiple account owners and multiple shipping addresses support shared account teams and ERP-style data models without custom workarounds. |
+## Section 10: Use Case
+Layout: three image cards
+Eyebrow: SUGAR SELL + SUGAR PREDICT
+H2: Add ERP Insight With Sugar Predict
+Intro: Sugar Sell knows your pipeline and engagement. Sugar Predict knows what customers actually buy, from orders, invoices, product mix and spend changes. Together they reveal changes in account health, product gaps and opportunities, then help sellers prioritise, prepare and act.
+TABLE: Outcome | Text
+| Accelerate rep performance | Your team gets a daily list of accounts ranked by revenue opportunity. Reps spend less time searching and hit targets faster. |
+| Catch churn before it happens | See when customers start buying less, weeks before they actually leave, giving you time to save them. |
+| Unlock hidden revenue | Get real-time alerts when customers are underbuying, with AI recommendations on what to upsell. |
+## Section 11: Why Choose
+Layout: intro on the left, icon points on the right
+Eyebrow: WHY HAMT INFOTECH
+H2: Sugar Sell, Implemented Around Your Sales Process
+Intro: The value of Sugar Sell depends on how well it is set up. We configure it around the way your teams sell, connect the data its AI relies on and make sure every rep uses it.
+Points (titles with icons): Sales process mapped before configuration · Smart Prompts and advisors set up for your territories · ERP connected for Sugar Predict · Role-based training for reps and managers · Arabic and English user experience · Ongoing support for every new release
+## Section 12: Industry We Focus On
+Layout: expanding image panels
+Eyebrow: INDUSTRIES
+H2: Built for Relationship-Driven Businesses
+TABLE: Industry | Panel text
+| Manufacturing | Repeat orders, product mixes and multiple ship-to locations managed natively, with Sugar Predict showing reorder gaps and cross-sell openings. |
+| Trading and Distribution | Account teams that share customers, track buying frequency and protect margin across hundreds of SKUs. |
+| Wholesale | Long-term accounts where most revenue comes from customers you already know. |
+## Section 13: Call Box
+Layout: complimentary services
+H2: See Sugar Sell in Action
+Paragraph: Discover how Sugar Sell would work for your sales team before you commit.
+TABLE: Complimentary service | Text
+| Personalised Sugar Sell demonstration | Smart Prompts, Sugar Cube and AI Analytics shown with scenarios from your industry. |
+| CRM readiness assessment | A review of your sales process and data, with the Sugar Sell use cases that fit. |
+Buttons: Book a Demo
+## Section 14: NIL
+## Section 15: Benefits
+Layout: image cards with titles
+H2: Benefits of Sugar Sell
+Image cards (titles only): Sellers Know Where to Focus · Less Time Searching and Logging · Better-Prepared Customer Meetings · Faster Answers Without Reports · Fewer Custom Workarounds · Consistent Results Across the Team
+## Section 16: Technology
+Layout: chips
+H2: Works With
+Chips: Office 365 · Google Workspace · iOS and Android · SugarCloud · Sugar Predict · Sugar Market · Sugar Serve · REST API · Power BI
+## Section 17: NIL
+## Section 18: Related Information
+Layout: expandable list with button
+H2: Explore More
+TABLE: Related page | Text
+| Sugar Predict | ERP-powered account intelligence for Sugar Sell |
+| Sugar Market | Precision marketing that feeds your pipeline |
+| Sugar Serve | Service context for every account team |
+| SugarAI CRM Implementation | How HAMT Infotech delivers Sugar Sell |
+| SugarAI CRM Products Suite | The full SugarAI product family |
+Buttons: Schedule a Call
+## Section 19: NIL
+## Section 20: NIL
+## Section 21: FAQ
+Eyebrow: FAQs
+H2: Frequently Asked Questions
+Q: What is Sugar Sell?
+A: Sugar Sell is the sales automation product in the SugarAI CRM suite. It manages accounts, contacts, leads, pipeline, forecasts and quotes, and uses AI to guide every seller to the next best action.
+Q: What are Smart Prompts?
+A: Smart Prompts are specific recommendations from proactive advisors inside Sugar. They analyse CRM signals to show sellers which accounts to focus on and what to do next, so reps don't have to find and interpret the signals themselves.
+Q: What is Sugar Cube?
+A: Sugar Cube is a way to engage with the CRM in plain language. Sellers can ask about accounts, pipeline and the context behind Smart Prompts, and use Meeting Preparation to get account history, open opportunities, key contacts and next steps before each call.
+Q: Do sellers need to build reports to get answers?
+A: No. With AI Analytics, sellers ask business questions in plain language and get charts, tables and summaries instantly, without waiting on IT, CRM administrators or analysts.
+Q: Can Sugar Sell be used on mobile?
+A: Yes. Sugar Sell has native iOS and Android apps with offline access, GPS location mapping and real-time updates. Mobile Smart Notes files notes to the right account, contact or opportunity automatically.
+Q: How does Sugar Sell work with Sugar Predict?
+A: Sugar Predict brings ERP purchase signals, such as orders, invoices, product mix and spend changes, into Sugar Sell. Recommendations appear on the account, and reps can convert them into opportunities.
+Q: Can Sugar Sell handle shared accounts and multiple delivery locations?
+A: Yes. Accounts can have multiple owners for shared responsibility across divisions and roles, and native support for multiple shipping addresses removes the need for custom modules or duplicate accounts.
+Q: Can HAMT Infotech implement Sugar Sell for us?
+A: Yes. We implement, integrate, train and support Sugar Sell end to end, from mapping your sales process to configuring Smart Prompts, connecting ERP data and supporting each new release.
