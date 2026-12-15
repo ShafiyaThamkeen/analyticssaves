@@ -42,7 +42,6 @@ TABLE: Capability | Text
 | Early Risk Signals for Student Attrition & Dropouts | Sugar AI is built on a time-aware database and continuously monitors behavioral patterns over time, such as drops in communication frequency, unanswered advisor outreach, or late tuition inquiries. |
 | Automated B2B Lead Scoring for Corporate & Executive Education | It scores corporate inquiries based on company size, industry trends, and credit readiness, so business development teams can prioritize high-value corporate partnerships. |
 | Smart Alumni Engagement | Sugar AI identifies patterns among past donors, such as engagement cadence, career progressions, and event attendance, to predict an alumnus's propensity to give. |
-| Applicant Data Privacy | Sugar AI uses anonymized machine learning models that analyze predictive behavior without exposing Personally Identifiable Information (PII) during the model training process. |
 ## Section 10: Use Case [NEW]
 Layout: three image cards
 Eyebrow: WHAT'S NEW IN SUGARAI

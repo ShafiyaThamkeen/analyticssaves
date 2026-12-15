@@ -38,7 +38,7 @@ Eyebrow: WHY SUGARAI
 H2: Why Sugar AI for the BFSI Sector?
 Intro: SugarAI's flexibility makes it one of the top CRM systems for BFSI sector companies in the UAE and the wider Middle East.
 TABLE: Capability | Text
-| Automated Compliance, KYC & Onboarding Workflows | With Sugar AI, routine compliance tasks like Know Your Customer (KYC) checks, Anti-Money Laundering (AML) verifications, and account openings are automated. This not only cuts down on manual work but also helps reduce human error and speeds up the client's onboarding process. |
+| Automated Compliance, KYC & Onboarding Workflows | KYC checks, AML verifications and account-opening steps can be built into automated SugarAI workflows, cutting manual work, reducing human error and speeding up client onboarding. |
 | Predictive Cross-Sell Intelligence | Sugar AI dives into client transaction histories, profile data, and interaction patterns to spot great opportunities for cross-selling and upselling. |
 | Unified 360° Client Profile with Account Intelligence | Sugar AI pulls together data from core banking systems, loan origination systems (LOS), portfolio engines, and interaction histories into a single, comprehensive view. |
 | Predictive Lead & Opportunity Scoring for High-Value Products | Sugar AI assigns likelihood-to-close scores to valuable loan, mortgage, or investment pipelines, making it easier to prioritize efforts. |

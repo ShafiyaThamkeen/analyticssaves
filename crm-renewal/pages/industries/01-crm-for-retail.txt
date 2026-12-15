@@ -38,7 +38,7 @@ Eyebrow: WHY SUGARAI
 H2: Why Sugar AI for Retail?
 Intro: SugarAI's flexibility makes it one of the strongest CRM foundations for retailers across the UAE and wider Middle East.
 TABLE: Capability | Text
-| Predicts Next-Best Purchases & Upsell | Sugar AI dives into past customer transactions, seasonal trends, and browsing habits to accurately forecast what shoppers are likely to want next. |
+| Predicts Next-Best Purchases & Upsell | Sugar AI dives into past customer transactions, and seasonal trends to accurately forecast what shoppers are likely to want next. |
 | Early Warning System for Churn | Sugar AI keeps an eye on changes in buying frequency, spending patterns, and customer support feedback to calculate a churn risk score for each account. |
 | Automated Lifecycle Marketing | Rather than sending out generic mass campaigns, Sugar AI identifies key lifecycle events, like repurchase timelines, product warranty expirations, or seasonal reorders, and triggers automated, highly targeted marketing workflows. This way, every retail customer receives the right message at just the right time. |
 | Time-Aware Inventory & Demand Forecasting | Sugar AI meticulously tracks customer interaction intervals over time, allowing retailers to forecast product demand across different regional segments. This helps optimize stock levels and align sales promotions with actual buying patterns. |
