@@ -72,7 +72,7 @@ TABLE: From | What we do
 ## Section 11: Why Choose [NEW]
 Layout: intro on the left, points with text on the right
 Eyebrow: WHY MOVE TO SUGARAI
-H2: From a System of Record to a System of Guidance
+H2: What Changes When You Move to SugarAI
 Intro: Most organisations don't replace their CRM because of missing features. They replace it because they are no longer getting results. The warning signs appear early: salespeople stop updating records, managers build spreadsheets to fill reporting gaps, forecast reviews become guesswork, executives lose confidence in the pipeline and customer knowledge stays trapped in inboxes and meeting notes. Moving to SugarAI changes the role your CRM plays.
 TABLE: Point | Text
 | From data entry to revenue outcomes | Traditional CRM is data-entry focused; SugarAI is focused on revenue outcomes. |

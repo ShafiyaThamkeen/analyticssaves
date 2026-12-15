@@ -4,7 +4,7 @@ Layout: text with call buttons
 Eyebrow: SUGAR MARKET
 H1: Sugar Market: Turn Prospects Into Pipeline With Precision Marketing
 Tagline: Marketing and sales, better together.
-Paragraph: Sugar Market is the marketing automation product in the SugarAI CRM suite. Run multi-channel campaigns, capture and score leads, nurture them through automated journeys and measure ROI across every touchpoint, all connected to the same customer data your sales team uses.
+Paragraph: Sugar Market gives marketing teams one place to run multi-channel campaigns, capture and score leads, nurture them through automated journeys and measure ROI across every touchpoint, all connected to the same customer data your sales team uses.
 Paragraph: HAMT Infotech implements Sugar Market alongside Sugar Sell, so leads, campaigns and engagement history flow straight to the people who close the deals.
 Buttons: Book a Demo | Request a Quote
 ## Section 2: Services List
@@ -84,7 +84,7 @@ Buttons: Schedule a Call
 Eyebrow: FAQs
 H2: Frequently Asked Questions
 Q: What is Sugar Market?
-A: Sugar Market is the marketing automation product in the SugarAI CRM suite. It covers multi-channel campaigns, email marketing, landing pages, web forms, AI-driven lead scoring and nurturing, attribution and ROI dashboards.
+A: Sugar Market is SugarAI's marketing automation product. It covers multi-channel campaigns, email marketing, landing pages, web forms, AI-driven lead scoring and nurturing, attribution and ROI dashboards.
 Q: Do I need Sugar Sell to use Sugar Market?
 A: No. Each Sugar product is available for individual purchase. Used together, Sugar Market and Sugar Sell share one customer database, so leads, campaigns and engagement history flow straight to sales.
 Q: Can we run several brands from one Sugar Market?

@@ -48,7 +48,7 @@ Eyebrow: WHAT'S NEW IN SUGARAI
 H2: New SugarAI Capabilities for Real Estate Teams
 TABLE: Card | Text
 | Agents who know the next move | Smart Prompts point agents to the leads and investors that need follow-up next. |
-| Notes filed from the viewing | Mobile Smart Notes files notes from site visits and viewings to the right contact or opportunity automatically. |
+| Notes filed from the viewing | After a viewing, an agent's quick note is saved against the right buyer and property, ready for the follow-up. |
 | Launch campaigns per project | Sugar Market's email builder and form builder help teams launch professional campaigns and lead forms for each development. |
 ## Section 11: NIL
 ## Section 12: NIL

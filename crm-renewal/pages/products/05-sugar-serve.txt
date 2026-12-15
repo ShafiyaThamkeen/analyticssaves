@@ -4,7 +4,7 @@ Layout: text with call buttons
 Eyebrow: SUGAR SERVE
 H1: Sugar Serve: Deliver Exceptional Service That Builds Loyalty
 Tagline: Every case resolved with the full customer picture.
-Paragraph: Sugar Serve is the customer service product in the SugarAI CRM suite. It brings case management, smart routing, SLAs, omnichannel support, a knowledge base and a self-service portal into one service console, connected to the same customer data your sales and marketing teams use.
+Paragraph: For service teams that want every case handled with the full customer picture, Sugar Serve brings case management, smart routing, SLAs, omnichannel support, a knowledge base and a self-service portal into one service console, connected to the same customer data your sales and marketing teams use.
 Paragraph: HAMT Infotech implements Sugar Serve around your service processes and SLAs, so agents resolve issues faster and account teams always know what's happening with their customers.
 Buttons: Book a Demo | Request a Quote
 ## Section 2: Services List
@@ -82,7 +82,7 @@ Buttons: Schedule a Call
 Eyebrow: FAQs
 H2: Frequently Asked Questions
 Q: What is Sugar Serve?
-A: Sugar Serve is the customer service product in the SugarAI CRM suite, covering case management, smart routing, SLA management, omnichannel support, a knowledge base, a self-service portal and CSAT tracking.
+A: Sugar Serve is SugarAI's customer service product, covering case management, smart routing, SLA management, omnichannel support, a knowledge base, a self-service portal and CSAT tracking.
 Q: Which channels does Sugar Serve support?
 A: Email, chat, voice and the customer self-service portal.
 Q: Does Sugar Serve include AI?

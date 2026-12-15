@@ -48,7 +48,7 @@ Eyebrow: WHAT'S NEW IN SUGARAI
 H2: New SugarAI Capabilities for Retail Teams
 TABLE: Card | Text
 | Multi-brand campaigns from one platform | Retail groups can run every brand from a single Sugar Market instance, with each brand sending from its own domain, cutting the cost and effort of separate systems. |
-| Answers for store and regional managers | AI Analytics lets managers ask questions such as which customers stopped buying this season, and get charts and summaries instantly, without waiting for reports. |
+| Answers for store and regional managers | A regional manager can ask which loyalty members stopped buying this season and see the answer as a chart in seconds. |
 | Field merchandising without the admin | Mobile Smart Notes files visit notes to the right account automatically, so regional and merchandising teams capture context without manual tagging. |
 ## Section 11: NIL
 ## Section 12: NIL

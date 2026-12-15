@@ -46,8 +46,8 @@ Layout: three image cards
 Eyebrow: WHAT'S NEW IN SUGARAI
 H2: New SugarAI Capabilities for Logistics Teams
 TABLE: Card | Text
-| Field sales without the admin | Mobile Smart Notes files visit notes to the right account, contact or opportunity automatically. |
-| Faster quote follow-up | Smart Prompts point reps to the accounts and opportunities that need attention next. |
+| Field sales without the admin | Notes taken after a shipper visit land on the right account without anyone tagging them. |
+| Faster quote follow-up | Reps see which quotes and shipper accounts to chase first, instead of working through the whole list. |
 | Service context for account teams | Sugar Serve cases and SLA history sit alongside the sales view of every shipper account. |
 ## Section 11: NIL
 ## Section 12: NIL
