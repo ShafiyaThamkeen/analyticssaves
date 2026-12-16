@@ -35,7 +35,7 @@ Eyebrow: AI FEATURES
 H2: How SugarAI's AI Works for Hospitality
 Intro: These are the SugarAI AI features we configure for hospitality teams, each shown in the way your teams would use it.
 TABLE: AI feature | Text
-| Sentiment Analysis | Route dissatisfied guest messages straight to guest relations so complaints are handled before checkout. |
+| AI Summarization | Get a quick brief on a returning guest or corporate account, covering stays, spend and past requests, in seconds. |
 | Sugar Cube AI Assistant | Guest relations and sales teams ask about a guest or corporate account and get stays, preferences and open issues in one answer. |
 | Meeting Preparation | Before a call with a corporate booker or event planner, get account history, open proposals and next steps. |
 | Smart Prompts and Sugar Advisors | Point sales teams to the corporate accounts and group leads that need attention now. |
