@@ -5,7 +5,7 @@ Eyebrow: Trading & Distribution CRM Software in the UAE | Connecting Sales, Ware
 H1: Sugar AI for Trading & Distribution
 Tagline [NEW]: See what your customers actually buy, and act before an order goes missing.
 Paragraph: Most CRM platforms are designed with straightforward B2B pipelines in mind, but they often miss the mark when it comes to the complexities of trading and distribution. We’re talking about high-volume order cycles, multi-tier pricing, warehouse dependencies, and juggling a network of principals and customers all at once. That’s where HAMT Infotech steps in as a SugarAI implementation partner in the UAE, crafting tailored trading and distribution of CRM systems that unify sales, stock, and supplier relationships into one cohesive platform.
-Paragraph [NEW]: With SugarAI, the AI-powered CRM, distributors grow from the customers they already serve: the CRM reads invoice data, shows who is buying less and which lines they skip, and gives every rep a daily list of who to call and what to offer. All of this is powered by SugarAI features such as Sugar Predict, Smart Prompts, Sugar Cube and AI Analytics.
+Paragraph [NEW]: With SugarAI, the AI-powered CRM, distributors grow from the customers they already serve. Sugar Predict reads invoice data to show who is buying less and which lines they skip, Smart Prompts give every rep a daily list of who to call, and Sugar Cube answers questions about any account before the call.
 Buttons: Request a Quote
 ## Section 2: Services List
 Layout: scrolling strip
@@ -15,19 +15,19 @@ Layout: image left, text right
 Eyebrow: Challenges
 H2: Where Trading & Distribution Teams Get Stuck
 Points: No real-time visibility into stock across warehouses or branches · Sales reps placing orders without live credit or stock checks · Manual reconciliation between CRM, ERP, and invoicing systems · Little insight into which principals, products, or customers actually drive margin · Replenishment cycles disconnected from real demand, leading to stockouts or overstock
-Paragraph [NEW]: An AI-powered CRM closes the gap between what your ERP knows and what your reps do. It turns order history into daily priorities, so growth comes from every account, not just the biggest ones.
+Paragraph [NEW]: An AI-powered CRM closes the gap between what your ERP knows and what your reps do. SugarAI turns order history into daily priorities, so growth comes from every account, not just the biggest ones.
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
 H2: Features
 TABLE: Tab | Description | Key areas
-| 01. Pipeline & Order Management | Handle RFQs, bulk orders, and recurring reorders in one view | Manage high-volume order cycles without losing track of details; See order and pipeline status in real time across branches and teams; Reps know which orders and customers need attention today (Smart Prompts) [NEW] |
-| 02. Principal & Supplier Relationship Management | Track performance and commitments by principal or supplier brand | Manage territory rights, targets, and reporting obligations; Keep supplier-facing and customer-facing data in one connected system; Principal and brand performance is clear, strengthening supplier relationships (AI Analytics) [NEW] |
-| 03. Multi-Tier Pricing & Credit Control | Apply customer- and channel-specific pricing automatically | Enforce credit limits and payment terms at the point of order; Maintain version control on price lists, contracts, and agreements; Credit and pricing context is at hand on every call, reducing order errors (Sugar Cube) [NEW] |
-| 04. Warehouse & ERP Integration | Connect with SAP, Oracle, NetSuite, or Dynamics | View live stock, order status, and invoicing across every warehouse; Keep the sales pipeline aligned with actual inventory position; Warehouse and invoice data becomes daily sales opportunities (Sugar Predict) [NEW] |
-| 05. AI-Driven Replenishment & Demand Forecasting | Anticipate reorder timing by customer and product line | Identify high-probability opportunities and at-risk accounts; Feed procurement and stock planning with data instead of guesswork; Reorders are predicted from real buying patterns, not guesswork (Sugar Predict) [NEW] |
-| 06. Customer Account & Margin Intelligence | Track full order and engagement history per account | See which customers, products, and principals drive real margin; Build long-term account knowledge across the distribution network; Customers buying less, or buying elsewhere, are flagged for action (Sugar Predict) [NEW] |
-| 07. Service, Claims & Returns Management | Manage returns, claims, and quality issues in one workflow | Automate follow-ups and resolution tracking; Strengthen customer trust through consistent, fast service; Unhappy customers are spotted early in claims and returns (Sentiment analysis) [NEW] |
-| 08. Mobile CRM for Route & Field Sales | Pull customer, stock, and order data from any device on the road | Capture orders directly during route visits or customer calls; Keep field and territory teams current with real-time sync; Route visit notes file themselves, so reps cover more customers (Mobile Smart Notes) [NEW] |
+| 01. Pipeline & Order Management | Handle RFQs, bulk orders, and recurring reorders in one view | Manage high-volume order cycles without losing track of details; See order and pipeline status in real time across branches and teams; Smart Prompts show reps which orders and customers need attention today [NEW] |
+| 02. Principal & Supplier Relationship Management | Track performance and commitments by principal or supplier brand | Manage territory rights, targets, and reporting obligations; Keep supplier-facing and customer-facing data in one connected system; AI Analytics makes principal and brand performance clear on request, strengthening supplier relationships [NEW] |
+| 03. Multi-Tier Pricing & Credit Control | Apply customer- and channel-specific pricing automatically | Enforce credit limits and payment terms at the point of order; Maintain version control on price lists, contracts, and agreements; Sugar Cube puts credit and pricing context at hand on every call, reducing order errors [NEW] |
+| 04. Warehouse & ERP Integration | Connect with SAP, Oracle, NetSuite, or Dynamics | View live stock, order status, and invoicing across every warehouse; Keep the sales pipeline aligned with actual inventory position; Sugar Predict turns warehouse and invoice data into daily sales opportunities [NEW] |
+| 05. AI-Driven Replenishment & Demand Forecasting | Anticipate reorder timing by customer and product line | Identify high-probability opportunities and at-risk accounts; Feed procurement and stock planning with data instead of guesswork; Sugar Predict predicts reorders from real buying patterns, not guesswork [NEW] |
+| 06. Customer Account & Margin Intelligence | Track full order and engagement history per account | See which customers, products, and principals drive real margin; Build long-term account knowledge across the distribution network; Sugar Predict flags customers buying less or buying elsewhere [NEW] |
+| 07. Service, Claims & Returns Management | Manage returns, claims, and quality issues in one workflow | Automate follow-ups and resolution tracking; Strengthen customer trust through consistent, fast service; Sentiment analysis spots unhappy customers early in claims and returns [NEW] |
+| 08. Mobile CRM for Route & Field Sales | Pull customer, stock, and order data from any device on the road | Capture orders directly during route visits or customer calls; Keep field and territory teams current with real-time sync; Mobile Smart Notes files route-visit notes automatically, so reps cover more customers [NEW] |
 Buttons: Request a Callback
 ## Section 5: NIL
 ## Section 6: How AI-Powered CRM Grows Your Trading & Distribution Business (Infographic) [NEW]
@@ -35,12 +35,12 @@ Layout: SugarAI at the centre, growth outcomes around it
 Eyebrow: GROWTH WITH SUGARAI
 H2: How SugarAI's AI-Powered CRM Grows Trading & Distribution Businesses
 TABLE: AI feature | Text
-| Protect revenue in existing accounts | Customers whose orders are slowing are flagged weeks before they leave, giving reps time to act. Powered by Sugar Predict. |
-| Lift order value | The AI shows which product lines each customer buys elsewhere, so every order call includes a relevant add-on. Powered by Sugar Predict. |
-| Cover every account, not just the loudest | Reps get a daily list ranked by revenue at stake, so smaller and quieter customers are not neglected. Powered by Smart Prompts and Sugar Advisors. |
-| Protect margin | Visibility of what each customer and principal really contributes helps teams focus on profitable business. Powered by AI Analytics. |
-| Reorder before the customer asks | Reorder timing is predicted from each customer's real buying pattern, so reps reach out at the right moment. Powered by Sugar Predict. |
-| Resolve claims before they cost you | Frustrated customers are flagged from their claims and returns messages, protecting repeat orders. Powered by Sentiment analysis. |
+| Protect revenue in existing accounts | Sugar Predict spots customers whose orders are slowing weeks before they leave, giving reps time to visit and fix the problem. |
+| Lift order value | Sugar Predict shows which product lines each customer buys elsewhere, so every order call includes a relevant add-on. |
+| Cover every account, not just the loudest | Smart Prompts rank each rep's customers by the revenue at stake today, so smaller and quieter accounts are not neglected. |
+| Protect margin | AI Analytics answers questions such as which principals and products drive margin for each customer, helping teams focus on profitable business. |
+| Reorder before the customer asks | Sugar Predict learns each customer's real buying rhythm, so reps reach out at the moment a reorder is due. |
+| Resolve claims before they cost you | Sentiment analysis flags frustrated customers in claims and returns messages, protecting repeat orders. |
 ## Section 7: NIL
 ## Section 8: NIL
 ## Section 9: Our Capabilities
@@ -66,7 +66,7 @@ TABLE: Card | Text
 ## Section 14: Process (Infographic)
 Layout: numbered infographic
 H2: Our Approach
-Intro [NEW]: Each step is built around growth: we connect ERP data so the AI can see buying behaviour, set up daily priorities for your territories and help reps act on them.
+Intro [NEW]: Each step is built around growth: we connect ERP data to Sugar Predict, set up Smart Prompts for your territories and help reps act on their daily list.
 Steps: Process Mapping · CRM Architecture · ERP & Warehouse Integration · Build & Customize · Training & Rollout · Ongoing Optimization
 ## Section 15: Benefits
 Layout: image cards with titles
@@ -99,7 +99,7 @@ Buttons: Schedule a Call
 Eyebrow: FAQs
 H2: Frequently Asked Questions
 Q: What's the best CRM for trading and distribution companies in the UAE?
-A: When it comes to the best CRM for trading and distribution companies in the UAE, SugarAI stands out as a top choice. Its flexibility, extensive integration options, and capability to handle complex pricing and principal relationships make it a favorite among businesses in this sector. For distributors in the UAE, it seamlessly brings together customer accounts, order pipelines, supplier relationships, and service history into one cohesive system. Because it is AI-powered, SugarAI also helps distributors grow by showing reps which customers are buying less and what to offer them next. Features such as Sugar Predict, Smart Prompts, Sugar Cube and AI Analytics make this possible. [NEW]
+A: When it comes to the best CRM for trading and distribution companies in the UAE, SugarAI stands out as a top choice. Its flexibility, extensive integration options, and capability to handle complex pricing and principal relationships make it a favorite among businesses in this sector. For distributors in the UAE, it seamlessly brings together customer accounts, order pipelines, supplier relationships, and service history into one cohesive system. Because it is AI-powered, SugarAI also helps distributors grow: Sugar Predict shows which customers are buying less and what to offer them next. [NEW]
 Q: Can SugarAI integrate with ERP and warehouse management systems?
 A: Yes. SugarAI works well with major ERP and warehouse platforms like SAP, Oracle ERP, NetSuite, and Microsoft Dynamics 365. These integrations ensure that stock levels, orders, invoices, and financial data are synced in real time, allowing sales and warehouse teams to operate with the same information.
 Q: Is SugarAI suitable for route-based or field sales teams?

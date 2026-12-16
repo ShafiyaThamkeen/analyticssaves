@@ -5,7 +5,7 @@ Eyebrow: Logistics CRM Software in the UAE | Connecting Sales, Fleet & Shipment 
 H1: Sugar AI for Logistics
 Tagline [NEW]: Shipper accounts, lanes, rates and SLAs in one place, with AI guidance on where to focus.
 Paragraph: Most CRM platforms are not suited to fulfil the demands of logistics, think of multi-modal shipments, lane-based pricing, SLA commitments, and juggling a network of shippers, consignees, and carriers all at once. That’s where HAMT Infotech steps in as a SugarAI implementation partner in the UAE, crafting logistics CRM systems that seamlessly integrate sales, operations, and shipment data into one cohesive platform.
-Paragraph [NEW]: With SugarAI, the AI-powered CRM, logistics providers win and keep more business: the CRM shows which quotes and shipper accounts to chase first, prepares teams for every account review and flags service issues before they cost a contract. All of this is powered by SugarAI features such as Smart Prompts, Sugar Cube with Meeting Preparation, AI Analytics and Generative AI.
+Paragraph [NEW]: With SugarAI, the AI-powered CRM, logistics providers win and keep more business. Smart Prompts show which quotes and shipper accounts to chase first, Sugar Cube's Meeting Preparation briefs teams before every account review, and AI Analytics answers lane and SLA questions in seconds.
 Buttons: Request a Quote
 ## Section 2: Services List
 Layout: scrolling strip
@@ -15,19 +15,19 @@ Layout: image left, text right
 Eyebrow: Challenges
 H2: Where Logistics Teams Get Stuck
 Points: Sales and operations working from different views of a shipment's status · Reps quoting rates without live capacity or cost data · SLA breaches that surface only after a customer complains · CRM, TMS, and ERP systems that operate as separate silos · Little insight into which accounts or trade lanes drive margin
-Paragraph [NEW]: An AI-powered CRM brings quotes, shipments and service history together and tells sales and operations teams where to act first, so growth is driven by data rather than by whoever shouts loudest.
+Paragraph [NEW]: An AI-powered CRM brings quotes, shipments and service history together, and SugarAI tells sales and operations teams where to act first, so growth is driven by data rather than by whoever shouts loudest.
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
 H2: Features
 TABLE: Tab | Description | Key areas
-| 01. Pipeline & Quote Management | Manage RFQs, spot rates, and contract renewals in one view | Track multi-stakeholder deals across shippers, agents, and carriers; See quote and pipeline status in real time across branches and teams; Teams know which quotes to follow up first, raising win rates (Smart Prompts) [NEW] |
-| 02. Key Account & Shipper/Consignee Management | Track relationships and volumes with every shipper and consignee | Manage account-specific SLAs, rates, and service expectations; Keep account history visible to both sales and operations; Key account reviews are better prepared, opening room for new lanes and services (Meeting Preparation) [NEW] |
-| 03. Rate, Lane & Contract Management | Maintain lane-based pricing and seasonal rate adjustments | Automate quote generation and contract approvals; Keep version control on every rate agreement and contract; Rate proposals go out faster, improving response time to shippers (Generative AI) [NEW] |
-| 04. TMS/ERP & Shipment Tracking Integration | Connect with transport management and ERP systems | View live shipment status, milestones, and exceptions; Keep the sales pipeline aligned with actual operational capacity; Shipment and lane questions are answered on request, without waiting for reports (AI Analytics) [NEW] |
-| 05. AI-Driven Capacity & Demand Forecasting | Anticipate volume spikes by lane, season, or account | Identify high-probability opportunities and at-risk accounts; Feed capacity and resource planning with data instead of guesswork; Demand trends by account help plan capacity ahead (AI Analytics) [NEW] |
-| 06. Customer Lifecycle & Lane Profitability Intelligence | Track full shipment and engagement history per account | See which lanes, modes, and accounts drive real margin; Build long-term account knowledge across the network; Profitable lanes and customers are easier to spot and grow (AI summaries) [NEW] |
-| 07. SLA, Claims & Service Management | Track SLA performance and flag breaches before customers do | Manage claims, exceptions, and resolution workflows in one place; Strengthen customer trust through consistent, fast service; Frustrated shippers are flagged early, protecting renewals (Sentiment analysis) [NEW] |
-| 08. Mobile CRM for Sales & Ops Teams | Pull account, shipment, and rate data from any device | Update opportunities and service records during client visits; Keep field sales and regional ops teams current in real time; Visit notes file themselves, freeing sales teams for more customer time (Mobile Smart Notes) [NEW] |
+| 01. Pipeline & Quote Management | Manage RFQs, spot rates, and contract renewals in one view | Track multi-stakeholder deals across shippers, agents, and carriers; See quote and pipeline status in real time across branches and teams; Smart Prompts show which quotes to follow up first, raising win rates [NEW] |
+| 02. Key Account & Shipper/Consignee Management | Track relationships and volumes with every shipper and consignee | Manage account-specific SLAs, rates, and service expectations; Keep account history visible to both sales and operations; Meeting Preparation briefs reps before every key account review, opening room for new lanes and services [NEW] |
+| 03. Rate, Lane & Contract Management | Maintain lane-based pricing and seasonal rate adjustments | Automate quote generation and contract approvals; Keep version control on every rate agreement and contract; Generative AI drafts rate proposals so they reach shippers faster [NEW] |
+| 04. TMS/ERP & Shipment Tracking Integration | Connect with transport management and ERP systems | View live shipment status, milestones, and exceptions; Keep the sales pipeline aligned with actual operational capacity; AI Analytics answers shipment and lane questions without waiting for reports [NEW] |
+| 05. AI-Driven Capacity & Demand Forecasting | Anticipate volume spikes by lane, season, or account | Identify high-probability opportunities and at-risk accounts; Feed capacity and resource planning with data instead of guesswork; AI Analytics shows demand trends by account, helping plan capacity ahead [NEW] |
+| 06. Customer Lifecycle & Lane Profitability Intelligence | Track full shipment and engagement history per account | See which lanes, modes, and accounts drive real margin; Build long-term account knowledge across the network; AI summaries make profitable lanes and customers easier to spot and grow [NEW] |
+| 07. SLA, Claims & Service Management | Track SLA performance and flag breaches before customers do | Manage claims, exceptions, and resolution workflows in one place; Strengthen customer trust through consistent, fast service; Sentiment analysis flags frustrated shippers early, protecting renewals [NEW] |
+| 08. Mobile CRM for Sales & Ops Teams | Pull account, shipment, and rate data from any device | Update opportunities and service records during client visits; Keep field sales and regional ops teams current in real time; Mobile Smart Notes files visit notes automatically, freeing sales teams for customer time [NEW] |
 Buttons: Request a Callback
 ## Section 5: NIL
 ## Section 6: How AI-Powered CRM Grows Your Logistics Business (Infographic) [NEW]
@@ -35,12 +35,12 @@ Layout: SugarAI at the centre, growth outcomes around it
 Eyebrow: GROWTH WITH SUGARAI
 H2: How SugarAI's AI-Powered CRM Grows Logistics Businesses
 TABLE: AI feature | Text
-| Convert more quotes | Reps see which open quotes and shippers to follow up first, so fewer opportunities go cold. Powered by Smart Prompts and Sugar Advisors. |
-| Grow key accounts | Before every account review, teams get the full picture of volumes, lanes, open quotes and issues, making it easier to propose new lanes and services. Powered by Sugar Cube and Meeting Preparation. |
-| Protect contracts | Shippers frustrated by delays or claims are flagged early, so issues are fixed before renewal is at risk. Powered by Sentiment analysis. |
-| Price with confidence | Lane and customer trends are available on request, helping teams spot profitable lanes and accounts. Powered by AI Analytics. |
-| Respond faster | Rate proposals and follow-ups are drafted in moments, so customers get answers quicker than from competitors. Powered by Generative AI. |
-| Work as one team | Sales, operations and branches share key accounts and see the same history, so customers get a consistent experience. Powered by Multiple account owners and Sugar Cube. |
+| Convert more quotes | Smart Prompts show reps which open quotes and shippers to follow up first, so fewer opportunities go cold. |
+| Grow key accounts | Before every account review, Meeting Preparation in Sugar Cube brings together volumes, lanes, open quotes and issues, making it easier to propose new lanes and services. |
+| Protect contracts | Sentiment analysis flags shippers whose emails show frustration with delays or claims, so issues are fixed before renewal is at risk. |
+| Price with confidence | AI Analytics answers questions such as which lanes and customers grew this quarter, helping teams spot and grow profitable business. |
+| Respond faster | Generative AI drafts rate proposals and quote follow-ups in moments, so customers hear back sooner than from competitors. |
+| Work as one team | Multiple account owners let sales, operations and branches share key accounts, and Sugar Cube gives each of them the same history. |
 ## Section 7: NIL
 ## Section 8: NIL
 ## Section 9: Our Capabilities
@@ -58,7 +58,7 @@ TABLE: Capability | Text
 ## Section 14: Process (Infographic)
 Layout: numbered infographic
 H2: Our Approach
-Intro [NEW]: Each step is built around growth: we prepare account and shipment data, set up the guidance around your sales targets and service levels, and train teams to act on it.
+Intro [NEW]: Each step is built around growth: we prepare account and shipment data, set up Smart Prompts and AI Analytics around your sales targets and service levels, and train teams to act on them.
 Steps: Process Mapping · CRM Architecture · TMS & ERP Integration · Build & Customize · Training & Rollout · Ongoing Optimization
 ## Section 15: Benefits
 Layout: image cards with titles
@@ -82,7 +82,7 @@ Buttons: Schedule a Call
 Eyebrow: FAQs
 H2: Frequently Asked Questions
 Q: What's the best CRM for logistics and freight companies in the UAE?
-A: When it comes to finding the best CRM for logistics and freight companies in the UAE, SugarAI stands out as a top choice. Its flexibility, deep integration capabilities, and knack for managing complex account and lane relationships make it a favorite among logistics providers. For companies in the UAE, it seamlessly brings together shipper and consignee accounts, quote pipelines, SLA tracking, and service history into one cohesive system. Because it is AI-powered, SugarAI also helps logistics providers grow by showing which quotes and accounts to prioritise and flagging service issues before they cost a contract. Features such as Smart Prompts, Sugar Cube with Meeting Preparation, AI Analytics and Generative AI make this possible. [NEW]
+A: When it comes to finding the best CRM for logistics and freight companies in the UAE, SugarAI stands out as a top choice. Its flexibility, deep integration capabilities, and knack for managing complex account and lane relationships make it a favorite among logistics providers. For companies in the UAE, it seamlessly brings together shipper and consignee accounts, quote pipelines, SLA tracking, and service history into one cohesive system. Because it is AI-powered, SugarAI also helps logistics providers grow: Smart Prompts show which quotes and accounts to prioritise, and sentiment analysis flags service issues before they cost a contract. [NEW]
 Q: Can SugarAI integrate with TMS and shipment tracking systems?
 A: Absolutely! SugarAI easily connects with transport management systems and ERP platforms, allowing for real-time syncing of shipment milestones, orders, invoices, and financial data. This means that both sales and operations teams are always on the same page.
 Q: What about handling complex rate and lane-based pricing?

@@ -5,7 +5,7 @@ Eyebrow: BFSI CRM Software in the UAE | Connecting Sales, Compliance & Client Da
 H1: Sugar AI for BFSI Sector
 Tagline [NEW]: Every client, product and compliance record in one view, with AI guidance on the next best conversation.
 Paragraph: The world of Banking, Financial Services and Insurance (BFSI) sector is quite complex; clients often juggle multiple products, and every interaction is governed by KYC and AML regulations, with relationships that can last years instead of just weeks. Unfortunately, most CRM solutions out there are built for simple B2B pipelines and don’t capture this reality. That’s where HAMT Infotech comes in as a SugarAI installation partner in the United Arab Emirates, crafting BFSI CRM systems that bring together client, sales, and compliance data all in one place.
-Paragraph [NEW]: With SugarAI, the AI-powered CRM, banks, insurers and financial services firms grow share of wallet: relationship managers are briefed before every meeting, guided to the clients with the strongest cross-sell or retention case, and alerted to dissatisfied clients early. All of this is powered by SugarAI features such as Meeting Preparation, Smart Prompts, Sugar Cube, AI Analytics and sentiment analysis.
+Paragraph [NEW]: With SugarAI, the AI-powered CRM, banks, insurers and financial services firms grow share of wallet. Meeting Preparation briefs relationship managers before every client meeting, Smart Prompts point them to the clients with the strongest cross-sell or retention case, and sentiment analysis flags dissatisfied clients early.
 Buttons: Request a Quote
 ## Section 2: Services List
 Layout: scrolling strip
@@ -15,19 +15,19 @@ Layout: image left, text right
 Eyebrow: Challenges
 H2: Where the BFSI Sector Gets Stuck
 Points: Client data scattered across product systems instead of one unified profile · Relationship managers working without a full view of client holdings · Manual, inconsistent KYC and AML documentation and audit trails · CRM, core banking, and policy administration systems operating as separate silos · Limited visibility into cross-sell opportunities and client lifetime value
-Paragraph [NEW]: An AI-powered CRM brings client, product and service data into one view and guides relationship managers to the right conversation, so growth comes from deeper relationships rather than more cold outreach.
+Paragraph [NEW]: An AI-powered CRM brings client, product and service data into one view, and SugarAI guides relationship managers to the right conversation, so growth comes from deeper relationships rather than more cold outreach.
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
 H2: Features
 TABLE: Tab | Description | Key areas
-| 01. Client 360 & Relationship Management | Merge accounts, policies, and product holdings into one client profile | Track every interaction across branches, digital channels, and advisors; Give relationship managers a single, real-time view of each client; Relationship managers are fully briefed before every client meeting (Meeting Preparation) [NEW] |
-| 02. KYC, AML & Compliance Workflow Management | Standardize KYC and AML documentation at every client touchpoint | Maintain a complete, timestamped audit trail of client interactions; Route approvals and escalations through consistent, trackable workflows; Onboarding steps are guided and tracked, speeding up account opening (Smart Guides) [NEW] |
-| 03. Lead & Referral Management Across Channels | Capture leads from branches, agents, digital channels, and referrals | Route opportunities to the right advisor or relationship manager; Keep every inquiry visible in one connected pipeline; Referrals and leads needing action are surfaced quickly (Smart Prompts) [NEW] |
-| 04. Core Banking/Policy System Integration | Connect with core banking, policy administration, and finance systems | View live account, policy, and transaction data alongside CRM records; Keep client-facing teams aligned with actual product and account status; Product holding and pipeline questions are answered on request (AI Analytics) [NEW] |
-| 05. AI-Driven Cross-Sell & Risk Intelligence | Identify clients with genuine cross-sell or upsell potential | Flag attrition risk and disengaged relationships early; Feed portfolio and relationship planning with data instead of guesswork; Clients with the strongest cross-sell case are highlighted (Smart Prompts and Sugar Advisors) [NEW] |
-| 06. Client Lifecycle & Wallet Share Intelligence | Track full product and engagement history per client | See which clients represent the greatest share-of-wallet opportunity; Build long-term relationship knowledge across every product line; Each client relationship is summarised across products (AI summaries) [NEW] |
-| 07. Claims & Service Request Management | Manage claims, service requests, and issue resolution in one workflow | Automate follow-ups and status updates throughout the process; Strengthen trust through consistent, transparent service; Dissatisfied clients are flagged early in claims and service (Sentiment analysis) [NEW] |
-| 08. Mobile CRM for Relationship Managers & Advisors | Pull client, product, and pipeline data from any device | Update records directly during client meetings or branch visits; Keep relationship managers and advisors current in real time; Meeting notes file themselves to the right client (Mobile Smart Notes) [NEW] |
+| 01. Client 360 & Relationship Management | Merge accounts, policies, and product holdings into one client profile | Track every interaction across branches, digital channels, and advisors; Give relationship managers a single, real-time view of each client; Meeting Preparation briefs relationship managers before every client meeting [NEW] |
+| 02. KYC, AML & Compliance Workflow Management | Standardize KYC and AML documentation at every client touchpoint | Maintain a complete, timestamped audit trail of client interactions; Route approvals and escalations through consistent, trackable workflows; Smart Guides take teams through each onboarding step, speeding up account opening [NEW] |
+| 03. Lead & Referral Management Across Channels | Capture leads from branches, agents, digital channels, and referrals | Route opportunities to the right advisor or relationship manager; Keep every inquiry visible in one connected pipeline; Smart Prompts surface referrals and leads that need action [NEW] |
+| 04. Core Banking/Policy System Integration | Connect with core banking, policy administration, and finance systems | View live account, policy, and transaction data alongside CRM records; Keep client-facing teams aligned with actual product and account status; AI Analytics answers product holding and pipeline questions on request [NEW] |
+| 05. AI-Driven Cross-Sell & Risk Intelligence | Identify clients with genuine cross-sell or upsell potential | Flag attrition risk and disengaged relationships early; Feed portfolio and relationship planning with data instead of guesswork; Smart Prompts highlight the clients with the strongest cross-sell case [NEW] |
+| 06. Client Lifecycle & Wallet Share Intelligence | Track full product and engagement history per client | See which clients represent the greatest share-of-wallet opportunity; Build long-term relationship knowledge across every product line; AI summaries show each client relationship across products [NEW] |
+| 07. Claims & Service Request Management | Manage claims, service requests, and issue resolution in one workflow | Automate follow-ups and status updates throughout the process; Strengthen trust through consistent, transparent service; Sentiment analysis flags dissatisfied clients early in claims and service [NEW] |
+| 08. Mobile CRM for Relationship Managers & Advisors | Pull client, product, and pipeline data from any device | Update records directly during client meetings or branch visits; Keep relationship managers and advisors current in real time; Mobile Smart Notes files meeting notes to the right client [NEW] |
 Buttons: Request a Callback
 ## Section 5: NIL
 ## Section 6: How AI-Powered CRM Grows Your BFSI Business (Infographic) [NEW]
@@ -35,12 +35,12 @@ Layout: SugarAI at the centre, growth outcomes around it
 Eyebrow: GROWTH WITH SUGARAI
 H2: How SugarAI's AI-Powered CRM Grows BFSI Businesses
 TABLE: AI feature | Text
-| Grow share of wallet | Relationship managers see which clients have the strongest case for another product, and walk into every meeting prepared. Powered by Smart Prompts and Meeting Preparation. |
-| Keep valuable clients | Dissatisfied clients are flagged from service and claims communications, so issues are handled before they leave. Powered by Sentiment analysis. |
-| Onboard faster | Consistent, guided onboarding steps reduce delays and get new clients active sooner. Powered by Smart Guides and automation. |
-| Act on referrals quickly | Referrals and leads across branches and channels are surfaced for action, so fewer opportunities are lost. Powered by Smart Prompts. |
-| Make decisions on live data | Product holdings, pipeline and service volumes are available in plain language on request. Powered by AI Analytics. |
-| Align sales and marketing | Shared client data and engagement history keep campaigns and relationship teams working toward the same targets. Powered by Sugar Sell and Sugar Market on one database. |
+| Grow share of wallet | Smart Prompts show relationship managers which clients have the strongest case for another product, and Meeting Preparation gets them ready for the conversation. |
+| Keep valuable clients | Sentiment analysis flags dissatisfied clients from service and claims communications, so issues are handled before they leave. |
+| Onboard faster | Smart Guides take every team through the same onboarding steps, with automated reminders, so new clients become active sooner. |
+| Act on referrals quickly | Smart Prompts surface referrals and leads that need action across branches and channels, so fewer opportunities are lost. |
+| Make decisions on live data | AI Analytics answers questions about product holdings, pipeline and service volumes in plain language. |
+| Align sales and marketing | Sugar Sell and Sugar Market share one client database and engagement history, keeping campaigns and relationship teams working toward the same targets. |
 ## Section 7: NIL
 ## Section 8: NIL
 ## Section 9: Our Capabilities
@@ -60,7 +60,7 @@ TABLE: Capability | Text
 ## Section 14: Process (Infographic)
 Layout: numbered infographic
 H2: Our Approach
-Intro [NEW]: Each step is built around client growth and within your data governance: we prepare client data, set up guidance around your product and retention goals, and train relationship and service teams.
+Intro [NEW]: Each step is built around client growth and within your data governance: we prepare client data, set up Smart Prompts and AI Analytics around your product and retention goals, and train relationship and service teams.
 Steps: Process Mapping · CRM Architecture · Core Systems Integration · Build & Customize · Training & Rollout · Ongoing Optimization
 ## Section 15: Benefits
 Layout: image cards with titles
@@ -84,7 +84,7 @@ Buttons: Schedule a Call
 Eyebrow: FAQs
 H2: Frequently Asked Questions
 Q: What's the best CRM for BFSI institutions in the UAE?
-A: SugarAI stands out as one of the leading CRM platforms for BFSI institutions, thanks to its remarkable flexibility, deep integration capabilities, and its knack for managing client relationships that are heavy on compliance. For banks, insurers, and financial services firms in the UAE, it seamlessly brings together client profiles, product holdings, compliance records, and service histories into a single, connected system. Because it is AI-powered, SugarAI also helps financial institutions grow share of wallet by guiding relationship managers to the right clients and conversations. Features such as Meeting Preparation, Smart Prompts, Sugar Cube, AI Analytics and sentiment analysis make this possible. [NEW]
+A: SugarAI stands out as one of the leading CRM platforms for BFSI institutions, thanks to its remarkable flexibility, deep integration capabilities, and its knack for managing client relationships that are heavy on compliance. For banks, insurers, and financial services firms in the UAE, it seamlessly brings together client profiles, product holdings, compliance records, and service histories into a single, connected system. Because it is AI-powered, SugarAI also helps financial institutions grow share of wallet: Smart Prompts guide relationship managers to the right clients, and Meeting Preparation gets them ready for each conversation. [NEW]
 Q: Can SugarAI integrate with core banking and policy administration systems?
 A: Yes, SugarAI integrates smoothly with core banking platforms and policy administration systems, allowing for real-time syncing of account, transaction, and policy data. This means relationship managers always have access to accurate and up-to-date information.
 Q: How does CRM support KYC and AML compliance?

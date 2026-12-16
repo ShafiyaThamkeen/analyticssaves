@@ -5,7 +5,7 @@ Eyebrow: Education CRM Software in the UAE | Connecting Admissions, Academics & 
 H1: Sugar AI for Education Institutions
 Tagline [NEW]: From first inquiry to alumni, every student relationship in one place.
 Paragraph: The majority of CRM platforms are designed for straightforward B2B pipelines rather than the realities of education, which include lengthy inquiry-to-enrollment processes, reliance on SIS and application portals, contact between parents and guardians, and a relationship that should endure from prospect to alumnus. As a SugarAI installation partner in the UAE, HAMT Infotech develops education CRM systems that integrate alumni, academic, and admissions data into a single platform.
-Paragraph [NEW]: With SugarAI, the AI-powered CRM, institutions enrol more of the right students and keep them: the CRM prioritises inquiries most likely to enrol, reminds advisors who needs contact and flags students who may be struggling. All of this is powered by SugarAI features such as AI lead scoring, Smart Prompts, Sugar Cube, AI Analytics and sentiment analysis.
+Paragraph [NEW]: With SugarAI, the AI-powered CRM, institutions enrol more of the right students and keep them. AI lead scoring prioritises the inquiries most likely to enrol, Smart Prompts remind advisors who needs contact next, and Sugar Cube gives every advisor a student's full history before each conversation.
 Buttons: Request a Quote
 ## Section 2: Services List
 Layout: scrolling strip
@@ -15,19 +15,19 @@ Layout: image left, text right
 Eyebrow: Challenges
 H2: Where the Education Industry Get Stuck
 Points: Inquiries that go cold because follow-up isn't timely or personal · Admissions staff working without a shared view of applicant status · Generic communications instead of targeted, program-specific outreach · CRM, SIS, and application systems operating as separate silos · Little visibility into funnel conversion, retention, or alumni engagement
-Paragraph [NEW]: An AI-powered CRM keeps every inquiry, application and conversation in one record and points teams to the students who need contact next, so enrolment and retention improve together.
+Paragraph [NEW]: An AI-powered CRM keeps every inquiry, application and conversation in one record, and SugarAI points teams to the students who need contact next, so enrolment and retention improve together.
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
 H2: Features
 TABLE: Tab | Description | Key areas
-| 01. Inquiry & Admissions Pipeline Management | Track inquiries, applications, and offers in one connected view | Manage multi-stage admissions cycles without losing applicants along the way; See pipeline status in real time across programs and campuses; Admissions teams know which inquiries to contact first, lifting conversion (AI lead scoring) [NEW] |
-| 02. Applicant & Parent/Guardian Communication | Coordinate outreach to both students and parents or guardians | Automate timely, personalized follow-ups at each admissions stage; Keep a full communication history visible to every team involved; Applicants and parents get timely, personalised communication (Generative AI) [NEW] |
-| 03. Program & Campus Management | Track applications and enrollment by program, campus, or intake | Manage capacity, waitlists, and program-specific requirements; Coordinate marketing and admissions activity across offerings; Programme and campus performance is clear on request (AI Analytics) [NEW] |
-| 04. SIS/LMS & Application Portal Integration | Connect with student information systems and learning platforms | View live application status, enrollment, and academic data; Keep admissions and academic teams working from the same record; Every advisor sees the full applicant history before each conversation (Sugar Cube) [NEW] |
-| 05. AI-Driven Enrollment & Yield Forecasting | Anticipate which applicants are likely to enroll, and when | Identify at-risk applicants who need earlier follow-up; Feed intake planning with data instead of guesswork; Applicants at risk of not enrolling are flagged in time to act (Smart Prompts) [NEW] |
-| 06. Student Lifecycle & Alumni Intelligence | Track the full relationship from inquiry through graduation and beyond | Spot re-enrollment, referral, and alumni engagement opportunities; Build long-term relationship knowledge across the institution; Each student's journey is summarised, supporting alumni engagement (AI summaries) [NEW] |
-| 07. Retention & Student Support Management | Flag at-risk students and coordinate support interventions | Automate check-ins and follow-ups throughout the academic journey; Strengthen retention through consistent, proactive outreach; Students who may be struggling are spotted early (Sentiment analysis) [NEW] |
-| 08. Mobile CRM for Admissions & Advising Teams | Pull applicant and student data from any device | Update records during campus events, fairs, or advising sessions; Keep recruitment and advising teams current in real time; Advisors at fairs and school visits capture inquiries on the move (Mobile CRM and Mobile Smart Notes) [NEW] |
+| 01. Inquiry & Admissions Pipeline Management | Track inquiries, applications, and offers in one connected view | Manage multi-stage admissions cycles without losing applicants along the way; See pipeline status in real time across programs and campuses; AI lead scoring tells admissions teams which inquiries to contact first, lifting conversion [NEW] |
+| 02. Applicant & Parent/Guardian Communication | Coordinate outreach to both students and parents or guardians | Automate timely, personalized follow-ups at each admissions stage; Keep a full communication history visible to every team involved; Generative AI drafts timely, personalised messages to applicants and parents [NEW] |
+| 03. Program & Campus Management | Track applications and enrollment by program, campus, or intake | Manage capacity, waitlists, and program-specific requirements; Coordinate marketing and admissions activity across offerings; AI Analytics makes programme and campus performance clear on request [NEW] |
+| 04. SIS/LMS & Application Portal Integration | Connect with student information systems and learning platforms | View live application status, enrollment, and academic data; Keep admissions and academic teams working from the same record; Sugar Cube gives every advisor the full applicant history before each conversation [NEW] |
+| 05. AI-Driven Enrollment & Yield Forecasting | Anticipate which applicants are likely to enroll, and when | Identify at-risk applicants who need earlier follow-up; Feed intake planning with data instead of guesswork; Smart Prompts flag applicants at risk of not enrolling in time to act [NEW] |
+| 06. Student Lifecycle & Alumni Intelligence | Track the full relationship from inquiry through graduation and beyond | Spot re-enrollment, referral, and alumni engagement opportunities; Build long-term relationship knowledge across the institution; AI summaries capture each student's journey, supporting alumni engagement [NEW] |
+| 07. Retention & Student Support Management | Flag at-risk students and coordinate support interventions | Automate check-ins and follow-ups throughout the academic journey; Strengthen retention through consistent, proactive outreach; Sentiment analysis spots students who may be struggling [NEW] |
+| 08. Mobile CRM for Admissions & Advising Teams | Pull applicant and student data from any device | Update records during campus events, fairs, or advising sessions; Keep recruitment and advising teams current in real time; Mobile Smart Notes lets advisors at fairs and school visits capture inquiries on the move [NEW] |
 Buttons: Request a Callback
 ## Section 5: NIL
 ## Section 6: How AI-Powered CRM Grows Your Education Business (Infographic) [NEW]
@@ -35,12 +35,12 @@ Layout: SugarAI at the centre, growth outcomes around it
 Eyebrow: GROWTH WITH SUGARAI
 H2: How SugarAI's AI-Powered CRM Grows Education Businesses
 TABLE: AI feature | Text
-| Convert more inquiries | Inquiries are prioritised by how likely they are to apply and enrol, so admissions teams follow up in the right order. Powered by AI lead scoring in Sugar Market. |
-| Reduce drop-off between offer and enrolment | Applicants who go quiet are flagged in time for a personal follow-up. Powered by Smart Prompts. |
-| Improve student retention | Worried or disengaged students are spotted from their messages and activity, so support can step in early. Powered by Sentiment analysis. |
-| Personalise communication at scale | Tailored emails to applicants and parents are drafted in moments, keeping every family informed. Powered by Generative AI. |
-| Plan programmes with evidence | Leaders compare inquiries and conversion by programme and campus on request. Powered by AI Analytics. |
-| Grow alumni relationships | A full history from first inquiry to graduation helps alumni teams engage the right people. Powered by AI summaries and Sugar Cube. |
+| Convert more inquiries | AI lead scoring in Sugar Market ranks inquiries by how likely they are to apply and enrol, so admissions teams follow up in the right order. |
+| Reduce drop-off between offer and enrolment | Smart Prompts flag applicants who have gone quiet, in time for a personal follow-up. |
+| Improve student retention | Sentiment analysis picks up worried or disengaged students from their messages, so support teams can step in early. |
+| Personalise communication at scale | Generative AI drafts tailored emails to applicants and parents in moments, keeping every family informed. |
+| Plan programmes with evidence | Leaders ask AI Analytics to compare inquiries and conversion by programme and campus, and get the answer as a chart. |
+| Grow alumni relationships | AI summaries in Sugar Cube capture each student's journey from first inquiry to graduation, helping alumni teams engage the right people. |
 ## Section 7: NIL
 ## Section 8: NIL
 ## Section 9: Our Capabilities
@@ -59,7 +59,7 @@ TABLE: Capability | Text
 ## Section 14: Process (Infographic)
 Layout: numbered infographic
 H2: Our Approach
-Intro [NEW]: Each step is built around enrolment and retention: we prepare inquiry and student data, set up the guidance around your admissions targets and train admissions and advising teams.
+Intro [NEW]: Each step is built around enrolment and retention: we prepare inquiry and student data, set up AI lead scoring, Smart Prompts and AI Analytics around your admissions targets, and train admissions and advising teams.
 Steps: Process Mapping · CRM Architecture · SIS & Portal Integration · Build & Customize · Training & Rollout · Ongoing Optimization
 ## Section 15: Benefits
 Layout: image cards with titles
@@ -83,7 +83,7 @@ Buttons: Schedule a Call
 Eyebrow: FAQs
 H2: Frequently Asked Questions
 Q: What's the best CRM for education institutions in the UAE?
-A: SugarAI is a strong candidate when it comes to selecting the best CRM for educational institutions in the United Arab Emirates. It is a perfect fit because of its adaptability, deep integration capabilities, and thorough control of the full student lifetime. It integrates inquiry, applications, enrollment, and alumni interactions into a single, seamless system for UAE institutions. Because it is AI-powered, SugarAI also helps institutions grow enrolment by prioritising inquiries most likely to enrol and flagging students who may need support. Features such as AI lead scoring, Smart Prompts, Sugar Cube, AI Analytics and sentiment analysis make this possible. [NEW]
+A: SugarAI is a strong candidate when it comes to selecting the best CRM for educational institutions in the United Arab Emirates. It is a perfect fit because of its adaptability, deep integration capabilities, and thorough control of the full student lifetime. It integrates inquiry, applications, enrollment, and alumni interactions into a single, seamless system for UAE institutions. Because it is AI-powered, SugarAI also helps institutions grow enrolment: AI lead scoring prioritises inquiries most likely to enrol and sentiment analysis flags students who may need support. [NEW]
 Q: Can SugarAI integrate with SIS and application portals?
 A: Absolutely! SugarAI can easily connect with student information systems, learning management platforms, and application portals, allowing for real-time syncing of applicant records, enrollment statuses, and academic data.
 Q: How does CRM enhance student inquiry follow-up and conversion?
