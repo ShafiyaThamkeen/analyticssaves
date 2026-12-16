@@ -1,7 +1,7 @@
 # CRM for Trading & Distribution Page
 ## Section 1: Intro Section
 Layout: text with call button
-Eyebrow: CRM FOR TRADING & DISTRIBUTION
+Eyebrow: Trading & Distribution CRM Software in the UAE | Connecting Sales, Warehouses & Principals
 H1: Sugar AI for Trading & Distribution
 Tagline [NEW]: See what your customers actually buy, and act before an order goes missing.
 Paragraph: Most CRM platforms are designed with straightforward B2B pipelines in mind, but they often miss the mark when it comes to the complexities of trading and distribution. We’re talking about high-volume order cycles, multi-tier pricing, warehouse dependencies, and juggling a network of principals and customers all at once. That’s where HAMT Infotech steps in as a SugarAI implementation partner in the UAE, crafting tailored trading and distribution of CRM systems that unify sales, stock, and supplier relationships into one cohesive platform.
@@ -12,14 +12,13 @@ Layout: scrolling strip
 Services strip: SugarAI CRM Products Suite · CRM for Retail · CRM for Manufacturing · CRM for Logistics · CRM for Hospitality · CRM for Education · CRM for BFSI · CRM for Real Estate
 ## Section 3: The Significance
 Layout: image left, text right
-Eyebrow: CHALLENGES
+Eyebrow: Challenges
 H2: Where Trading & Distribution Teams Get Stuck
 Points: No real-time visibility into stock across warehouses or branches · Sales reps placing orders without live credit or stock checks · Manual reconciliation between CRM, ERP, and invoicing systems · Little insight into which principals, products, or customers actually drive margin · Replenishment cycles disconnected from real demand, leading to stockouts or overstock
 Paragraph [NEW]: An AI-powered CRM closes the gap between what your ERP knows and what your reps do. It turns order history into daily priorities, so growth comes from every account, not just the biggest ones.
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
-Eyebrow: FEATURES
-H2: SugarAI Features for Trading & Distribution
+H2: Features
 TABLE: Tab | Description | Key areas
 | 01. Pipeline & Order Management | Handle RFQs, bulk orders, and recurring reorders in one view | Manage high-volume order cycles without losing track of details; See order and pipeline status in real time across branches and teams; Reps know which orders and customers need attention today [NEW] |
 | 02. Principal & Supplier Relationship Management | Track performance and commitments by principal or supplier brand | Manage territory rights, targets, and reporting obligations; Keep supplier-facing and customer-facing data in one connected system; Principal and brand performance is clear, strengthening supplier relationships [NEW] |
@@ -46,7 +45,6 @@ TABLE: AI feature | Text
 ## Section 8: NIL
 ## Section 9: Our Capabilities
 Layout: expandable list
-Eyebrow: WHY SUGARAI
 H2: Why Sugar AI for Trading & Distribution?
 Intro: SugarAI stands out for its flexibility, making it a top choice for trading and distribution companies not just in the UAE but throughout the Middle East.
 TABLE: Capability | Text

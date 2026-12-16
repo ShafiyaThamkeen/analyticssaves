@@ -1,7 +1,7 @@
 # CRM for Education Page
 ## Section 1: Intro Section
 Layout: text with call button
-Eyebrow: CRM FOR EDUCATION
+Eyebrow: Education CRM Software in the UAE | Connecting Admissions, Academics & Alumni
 H1: Sugar AI for Education Institutions
 Tagline [NEW]: From first inquiry to alumni, every student relationship in one place.
 Paragraph: The majority of CRM platforms are designed for straightforward B2B pipelines rather than the realities of education, which include lengthy inquiry-to-enrollment processes, reliance on SIS and application portals, contact between parents and guardians, and a relationship that should endure from prospect to alumnus. As a SugarAI installation partner in the UAE, HAMT Infotech develops education CRM systems that integrate alumni, academic, and admissions data into a single platform.
@@ -12,14 +12,13 @@ Layout: scrolling strip
 Services strip: SugarAI CRM Products Suite · CRM for Retail · CRM for Manufacturing · CRM for Trading and Distribution · CRM for Logistics · CRM for Hospitality · CRM for BFSI · CRM for Real Estate
 ## Section 3: The Significance
 Layout: image left, text right
-Eyebrow: CHALLENGES
+Eyebrow: Challenges
 H2: Where the Education Industry Get Stuck
 Points: Inquiries that go cold because follow-up isn't timely or personal · Admissions staff working without a shared view of applicant status · Generic communications instead of targeted, program-specific outreach · CRM, SIS, and application systems operating as separate silos · Little visibility into funnel conversion, retention, or alumni engagement
 Paragraph [NEW]: An AI-powered CRM keeps every inquiry, application and conversation in one record and points teams to the students who need contact next, so enrolment and retention improve together.
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
-Eyebrow: FEATURES
-H2: SugarAI Features for Education
+H2: Features
 TABLE: Tab | Description | Key areas
 | 01. Inquiry & Admissions Pipeline Management | Track inquiries, applications, and offers in one connected view | Manage multi-stage admissions cycles without losing applicants along the way; See pipeline status in real time across programs and campuses; Admissions teams know which inquiries to contact first, lifting conversion [NEW] |
 | 02. Applicant & Parent/Guardian Communication | Coordinate outreach to both students and parents or guardians | Automate timely, personalized follow-ups at each admissions stage; Keep a full communication history visible to every team involved; Applicants and parents get timely, personalised communication [NEW] |
@@ -46,7 +45,6 @@ TABLE: AI feature | Text
 ## Section 8: NIL
 ## Section 9: Our Capabilities
 Layout: expandable list
-Eyebrow: WHY SUGARAI
 H2: Why is Sugar AI for Education Industry?
 Intro: SugarAI stands out for its flexibility, making it a top choice for the Education Industry not just in the UAE, but across the broader GCC.
 TABLE: Capability | Text

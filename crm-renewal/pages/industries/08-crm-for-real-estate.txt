@@ -1,7 +1,7 @@
 # CRM for Real Estate Page
 ## Section 1: Intro Section
 Layout: text with call button
-Eyebrow: CRM FOR REAL ESTATE
+Eyebrow: Real Estate CRM Software in the UAE | Connecting Leads, Listings & Transactions
 H1: Sugar AI for Real Estate Industry
 Tagline [NEW]: Capture every lead, match the right property and keep long buying cycles moving.
 Paragraph: Navigating the real estate landscape can be quite a challenge, think high volumes of leads from various portals, listings that shift daily, off-plan developments with staggered payment plans, and transactions that come with a heavy compliance load. Unfortunately, most CRM platforms are built for simple B2B pipelines and don’t quite fit the bill. That’s where HAMT Infotech steps in as a SugarAI installation partner in the United Arab Emirates, crafting real estate CRM systems that bring together leads, listings, and deals all in one place.
@@ -12,14 +12,13 @@ Layout: scrolling strip
 Services strip: SugarAI CRM Products Suite · CRM for Retail · CRM for Manufacturing · CRM for Trading and Distribution · CRM for Logistics · CRM for Hospitality · CRM for Education · CRM for BFSI
 ## Section 3: The Significance
 Layout: image left, text right
-Eyebrow: CHALLENGES
+Eyebrow: Challenges
 H2: Where the Real Estate Industry Get Stuck
 Points: Leads going cold because follow-up isn't fast enough · Agents working from outdated listing or availability data · No clear view of which listings or lead sources are converting · CRM, portal, and transaction systems operating as separate silos · Limited insight into agent performance and pipeline health
 Paragraph [NEW]: An AI-powered CRM captures every lead and interaction in one place and points agents to the buyers, investors and tenants who need contact next, so fewer leads go cold.
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
-Eyebrow: FEATURES
-H2: SugarAI Features for Real Estate
+H2: Features
 TABLE: Tab | Description | Key areas
 | 01. Lead Capture & Portal Integration | Capture leads directly from listing portals, WhatsApp, and social campaigns | Route leads automatically to the right agent or team; Keep every inquiry visible in one connected pipeline; Agents call the leads most likely to convert first [NEW] |
 | 02. Property & Inventory Management | Maintain a live, accurate view of available units and listings | Match buyer or tenant requirements against current inventory; Keep listing details consistent across every channel; Inventory and enquiry trends by project are clear on request [NEW] |
@@ -46,7 +45,6 @@ TABLE: AI feature | Text
 ## Section 8: NIL
 ## Section 9: Our Capabilities
 Layout: expandable list
-Eyebrow: WHY SUGARAI
 H2: Why Sugar AI for the Real Estate Industry?
 Intro: One of the best CRM platforms for real estate companies in the UAE and the larger Middle East is SugarAI because of its adaptability.
 TABLE: Capability | Text

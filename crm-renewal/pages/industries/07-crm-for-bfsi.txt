@@ -1,7 +1,7 @@
 # CRM for BFSI Page
 ## Section 1: Intro Section
 Layout: text with call button
-Eyebrow: CRM FOR BFSI
+Eyebrow: BFSI CRM Software in the UAE | Connecting Sales, Compliance & Client Data
 H1: Sugar AI for BFSI Sector
 Tagline [NEW]: Every client, product and compliance record in one view, with AI guidance on the next best conversation.
 Paragraph: The world of Banking, Financial Services and Insurance (BFSI) sector is quite complex; clients often juggle multiple products, and every interaction is governed by KYC and AML regulations, with relationships that can last years instead of just weeks. Unfortunately, most CRM solutions out there are built for simple B2B pipelines and don’t capture this reality. That’s where HAMT Infotech comes in as a SugarAI installation partner in the United Arab Emirates, crafting BFSI CRM systems that bring together client, sales, and compliance data all in one place.
@@ -12,14 +12,13 @@ Layout: scrolling strip
 Services strip: SugarAI CRM Products Suite · CRM for Retail · CRM for Manufacturing · CRM for Trading and Distribution · CRM for Logistics · CRM for Hospitality · CRM for Education · CRM for Real Estate
 ## Section 3: The Significance
 Layout: image left, text right
-Eyebrow: CHALLENGES
+Eyebrow: Challenges
 H2: Where the BFSI Sector Gets Stuck
 Points: Client data scattered across product systems instead of one unified profile · Relationship managers working without a full view of client holdings · Manual, inconsistent KYC and AML documentation and audit trails · CRM, core banking, and policy administration systems operating as separate silos · Limited visibility into cross-sell opportunities and client lifetime value
 Paragraph [NEW]: An AI-powered CRM brings client, product and service data into one view and guides relationship managers to the right conversation, so growth comes from deeper relationships rather than more cold outreach.
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
-Eyebrow: FEATURES
-H2: SugarAI Features for BFSI
+H2: Features
 TABLE: Tab | Description | Key areas
 | 01. Client 360 & Relationship Management | Merge accounts, policies, and product holdings into one client profile | Track every interaction across branches, digital channels, and advisors; Give relationship managers a single, real-time view of each client; Relationship managers are fully briefed before every client meeting [NEW] |
 | 02. KYC, AML & Compliance Workflow Management | Standardize KYC and AML documentation at every client touchpoint | Maintain a complete, timestamped audit trail of client interactions; Route approvals and escalations through consistent, trackable workflows; Onboarding steps are guided and tracked, speeding up account opening [NEW] |
@@ -46,7 +45,6 @@ TABLE: AI feature | Text
 ## Section 8: NIL
 ## Section 9: Our Capabilities
 Layout: expandable list
-Eyebrow: WHY SUGARAI
 H2: Why Sugar AI for the BFSI Sector?
 Intro: SugarAI's flexibility makes it one of the top CRM systems for BFSI sector companies in the UAE and the wider Middle East.
 TABLE: Capability | Text

@@ -1,7 +1,7 @@
 # CRM for Manufacturing Page
 ## Section 1: Intro Section
 Layout: text with call button
-Eyebrow: CRM FOR MANUFACTURING
+Eyebrow: Manufacturing CRM Software in the UAE | Aligning Sales, Distribution & Production
 H1: Sugar AI for Manufacturing
 Tagline [NEW]: Close the focus gap: show every rep which distributors and accounts need attention, from the data already in your ERP.
 Paragraph: Most CRM platforms just can’t handle the complexities of long sales cycles, ERP dependencies, intricate distributor relationships, and demand planning. That’s where HAMT Infotech steps in as a SugarAI implementation partner in the UAE, crafting manufacturing CRM systems that seamlessly integrate your sales pipeline, distributor network, and production data into one cohesive platform.
@@ -12,14 +12,13 @@ Layout: scrolling strip
 Services strip: SugarAI CRM Products Suite · CRM for Retail · CRM for Trading and Distribution · CRM for Logistics · CRM for Hospitality · CRM for Education · CRM for BFSI · CRM for Real Estate
 ## Section 3: The Significance
 Layout: image left, text right
-Eyebrow: WHERE MANUFACTURING TEAMS GET STUCK
 H2: Manufacturing Runs on More Than Contacts and Deals
+Paragraph: Where Manufacturing Teams Get Stuck
 Points: Distributor and dealer activity that head office can't see · Sales reps quoting without real-time stock or order data · Forecasts built on gut feel rather than pipeline evidence · CRM and ERP systems that don't talk to each other · Little insight into customer lifetime value or repeat purchasing
 Paragraph [NEW]: An AI-powered CRM closes these gaps. The signals are already in your ERP and CRM; the AI connects them and turns them into a short list of actions, so growth stops depending on gut feel.
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
-Eyebrow: FEATURES
-H2: SugarAI Features for Manufacturing
+H2: Features
 TABLE: Tab | Description | Key areas
 | 01. Pipeline & Deal Management | Follow RFQs, quotes, negotiations, and conversions in one view | Manage multi-stakeholder, long-cycle deals without losing the thread; See pipeline status in real time across regions and teams; Reps know which RFQs and deals to chase first, so more quotes become orders [NEW] |
 | 02. Distributor & Channel Oversight | Track how each distributor, dealer, and partner is performing | Follow indirect and multi-channel sales activity; Manage pricing tiers, commissions, and partner engagement in one place; Underperforming dealers are spotted early and supported before sales drop [NEW] |
@@ -46,7 +45,6 @@ TABLE: AI feature | Text
 ## Section 8: NIL
 ## Section 9: Our Capabilities
 Layout: expandable list
-Eyebrow: WHY SUGARAI
 H2: Why Sugar AI for Manufacturing?
 Intro: SugarAI's flexibility makes it one of the strongest CRM foundations for manufacturers across the UAE and wider Middle East.
 TABLE: Capability | Text
@@ -66,7 +64,6 @@ TABLE: Card | Text
 | Basket gaps | A customer buys your machines but sources consumables and spares elsewhere. The gap becomes a cross-sell conversation. |
 ## Section 11: Why Choose
 Layout: intro on the left, points with text on the right
-Eyebrow: WHY HAMT INFOTECH
 H2: Why Manufacturers Choose HAMT Infotech
 TABLE: Point | Text
 | Built Around Your Operations | CRM shaped by real manufacturing workflows, not a generic template. |

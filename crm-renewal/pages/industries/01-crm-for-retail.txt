@@ -1,7 +1,7 @@
 # CRM for Retail Page
 ## Section 1: Intro Section
 Layout: text with call button
-Eyebrow: CRM FOR RETAIL
+Eyebrow: Retail CRM Software in the UAE | Unifying Stores, Channels & Customers
 H1: Sugar AI for Retail
 Tagline [NEW]: Turn every purchase, visit and campaign into the next best offer for each customer.
 Paragraph: Typically, CRM platforms are designed for simple B2B pipelines, which doesn’t quite capture the complexities of retail. Retailers face omnichannel buying journeys, dependencies on POS and inventory, seasonal demand fluctuations, and the need for personalized loyalty programs at scale. That’s where HAMT Infotech steps in as a SugarAI implementation partner in the UAE, crafting retail CRM systems that seamlessly integrate in-store, online, and loyalty data into a unified customer profile.
@@ -12,14 +12,13 @@ Layout: scrolling strip
 Services strip: SugarAI CRM Products Suite · CRM for Manufacturing · CRM for Trading and Distribution · CRM for Logistics · CRM for Hospitality · CRM for Education · CRM for BFSI · CRM for Real Estate
 ## Section 3: The Significance
 Layout: image left, text right
-Eyebrow: CHALLENGES
+Eyebrow: Challenges
 H2: Where Retail Teams Get Stuck
 Points: Online and in-store purchase history that never merges into one profile · Store staff working without real-time stock or order visibility · Promotions and offers that go out to everyone instead of the right customer · POS, ERP, and CRM systems that operate as separate silos · No clear view of which customers drive repeat revenue and lifetime value
 Paragraph [NEW]: An AI-powered CRM turns these gaps into growth. When every purchase, visit and complaint lives in one profile, the AI can tell your teams which customers are drifting away, which are ready to buy more and which campaigns are worth running.
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
-Eyebrow: FEATURES
-H2: SugarAI Features for Retail
+H2: Features
 TABLE: Tab | Description | Key areas
 | 01. Customer 360 & Omnichannel Engagement | Merge in-store, online, mobile, and call-center interactions into one profile | Track every touchpoint across the full customer journey; Give store and support teams a single, real-time view of each shopper; Teams see at a glance which shoppers are most valuable and which are drifting [NEW] |
 | 02. Loyalty & Personalization | Run loyalty tiers, points, and rewards from within the CRM | Trigger personalized offers based on purchase history and behavior; Segment customers by value, frequency, and preference; Offers are tailored automatically from each customer's purchase history, lifting repeat sales [NEW] |
@@ -46,7 +45,6 @@ TABLE: AI feature | Text
 ## Section 8: NIL
 ## Section 9: Our Capabilities
 Layout: expandable list
-Eyebrow: WHY SUGARAI
 H2: Why Sugar AI for Retail?
 Intro: SugarAI's flexibility makes it one of the strongest CRM foundations for retailers across the UAE and wider Middle East.
 TABLE: Capability | Text

@@ -1,7 +1,7 @@
 # CRM for Logistics Page
 ## Section 1: Intro Section
 Layout: text with call button
-Eyebrow: CRM FOR LOGISTICS
+Eyebrow: Logistics CRM Software in the UAE | Connecting Sales, Fleet & Shipment Data
 H1: Sugar AI for Logistics
 Tagline [NEW]: Shipper accounts, lanes, rates and SLAs in one place, with AI guidance on where to focus.
 Paragraph: Most CRM platforms are not suited to fulfil the demands of logistics, think of multi-modal shipments, lane-based pricing, SLA commitments, and juggling a network of shippers, consignees, and carriers all at once. That’s where HAMT Infotech steps in as a SugarAI implementation partner in the UAE, crafting logistics CRM systems that seamlessly integrate sales, operations, and shipment data into one cohesive platform.
@@ -12,14 +12,13 @@ Layout: scrolling strip
 Services strip: SugarAI CRM Products Suite · CRM for Retail · CRM for Manufacturing · CRM for Trading and Distribution · CRM for Hospitality · CRM for Education · CRM for BFSI · CRM for Real Estate
 ## Section 3: The Significance
 Layout: image left, text right
-Eyebrow: CHALLENGES
+Eyebrow: Challenges
 H2: Where Logistics Teams Get Stuck
 Points: Sales and operations working from different views of a shipment's status · Reps quoting rates without live capacity or cost data · SLA breaches that surface only after a customer complains · CRM, TMS, and ERP systems that operate as separate silos · Little insight into which accounts or trade lanes drive margin
 Paragraph [NEW]: An AI-powered CRM brings quotes, shipments and service history together and tells sales and operations teams where to act first, so growth is driven by data rather than by whoever shouts loudest.
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
-Eyebrow: FEATURES
-H2: SugarAI Features for Logistics
+H2: Features
 TABLE: Tab | Description | Key areas
 | 01. Pipeline & Quote Management | Manage RFQs, spot rates, and contract renewals in one view | Track multi-stakeholder deals across shippers, agents, and carriers; See quote and pipeline status in real time across branches and teams; Teams know which quotes to follow up first, raising win rates [NEW] |
 | 02. Key Account & Shipper/Consignee Management | Track relationships and volumes with every shipper and consignee | Manage account-specific SLAs, rates, and service expectations; Keep account history visible to both sales and operations; Key account reviews are better prepared, opening room for new lanes and services [NEW] |
@@ -46,7 +45,6 @@ TABLE: AI feature | Text
 ## Section 8: NIL
 ## Section 9: Our Capabilities
 Layout: expandable list
-Eyebrow: WHY SUGARAI
 H2: Why Sugar AI for Logistics?
 Intro: SugarAI stands out for its flexibility, making it a top choice for logistics service providers not just in the UAE, but across the broader Middle East.
 TABLE: Capability | Text

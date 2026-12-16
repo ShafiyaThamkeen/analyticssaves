@@ -1,7 +1,7 @@
 # CRM for Hospitality Page
 ## Section 1: Intro Section
 Layout: text with call button
-Eyebrow: CRM FOR HOSPITALITY
+Eyebrow: Hospitality CRM Software in the UAE | Connecting Guests, Properties & Channels
 H1: Sugar AI for Hospitality
 Tagline [NEW]: Know every guest, corporate booker and event planner, and act on what they need next.
 Paragraph: The world of hospitality is complex, with guest profiles that cover multiple stays and channels, dependencies on PMS and OTAs, group and event bookings, and a genuine expectation for personalized service. Unfortunately, most CRM tools fall short, as they typically build simple B2B pipelines. That’s where HAMT Infotech comes in as a SugarAI installation partner in the UAE, crafting hospitality CRM systems that seamlessly integrate booking, property, and guest data into one cohesive platform.
@@ -12,14 +12,13 @@ Layout: scrolling strip
 Services strip: SugarAI CRM Products Suite · CRM for Retail · CRM for Manufacturing · CRM for Trading and Distribution · CRM for Logistics · CRM for Education · CRM for BFSI · CRM for Real Estate
 ## Section 3: The Significance
 Layout: image left, text right
-Eyebrow: CHALLENGES
+Eyebrow: Challenges
 H2: Where Hospitality Teams Get Stuck
 Points: Guest history that resets with every new booking or channel · Front desk and sales teams working without a shared guest view · Generic offers going out instead of personalized recognition · CRM, PMS, and booking systems operating as separate silos · Little visibility into guest lifetime value and repeat stay patterns
 Paragraph [NEW]: An AI-powered CRM brings every stay, booking and request into one guest profile and tells teams who to look after next, turning one-time guests into repeat business.
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
-Eyebrow: FEATURES
-H2: SugarAI Features for Hospitality
+H2: Features
 TABLE: Tab | Description | Key areas
 | 01. Guest Profile & Preference Management | Merge stay history, preferences, and interactions into one guest profile | Track guest activity across properties, brands, and channels; Give front desk and service teams a single, real-time view of each guest; Every team sees each guest's preferences and history, making stays more personal [NEW] |
 | 02. Loyalty & Personalized Engagement | Run loyalty tiers, points, and rewards from within the CRM | Trigger personalized offers based on stay history and preferences; Segment guests by value, frequency, and travel purpose; Offers are tailored from past stays, encouraging repeat bookings [NEW] |
@@ -46,7 +45,6 @@ TABLE: AI feature | Text
 ## Section 8: NIL
 ## Section 9: Our Capabilities
 Layout: expandable list
-Eyebrow: WHY SUGARAI
 H2: Why Sugar AI for Hospitality?
 Intro: Thanks to its flexibility, SugarAI stands out as one of the top CRM solutions for the hospitality industry in the UAE and the broader Middle East.
 TABLE: Capability | Text
