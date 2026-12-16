@@ -29,7 +29,20 @@ TABLE: Tab | Description | Key areas
 | 08. Mobile CRM for Relationship Managers & Advisors | Pull client, product, and pipeline data from any device | Update records directly during client meetings or branch visits; Keep relationship managers and advisors current in real time |
 Buttons: Request a Callback
 ## Section 5: NIL
-## Section 6: NIL
+## Section 6: SugarAI AI Features for BFSI (Infographic) [NEW]
+Layout: SugarAI at the centre, AI features around it
+Eyebrow: AI FEATURES
+H2: How SugarAI's AI Works for BFSI
+Intro: These are the SugarAI AI features we configure for BFSI teams, each shown in the way your teams would use it.
+TABLE: AI feature | Text
+| Sugar Cube and Meeting Preparation | Relationship managers get client holdings, history and next steps in one brief before every meeting. |
+| Smart Prompts and Sugar Advisors | Point relationship managers to the clients with the strongest cross-sell or retention case today. |
+| AI Analytics | Ask about pipeline, product holdings or service volumes in plain language and get charts instantly. |
+| Generative AI | Draft client follow-ups, meeting notes and opportunity summaries, with your teams reviewing before anything is sent. |
+| Sentiment Analysis | Flag dissatisfied clients in service and claims communications before a complaint escalates. |
+| AI Summarization | Get a quick summary of a client relationship across products and service history. |
+| Smart Guides & Automation | Guide teams through onboarding and service steps consistently, with automated reminders. |
+| Sales and Marketing in Step | Only 20% of sales professionals say they are perfectly aligned with marketing. Sugar Sell and Sugar Market share one client database, leads and engagement history. |
 ## Section 7: NIL
 ## Section 8: NIL
 ## Section 9: Our Capabilities
@@ -43,14 +56,7 @@ TABLE: Capability | Text
 | Unified 360° Client Profile with Account Intelligence | Sugar AI pulls together data from core banking systems, loan origination systems (LOS), portfolio engines, and interaction histories into a single, comprehensive view. |
 | Predictive Lead & Opportunity Scoring for High-Value Products | Sugar AI assigns likelihood-to-close scores to valuable loan, mortgage, or investment pipelines, making it easier to prioritize efforts. |
 | Inter-Departmental Referral & Case Tracking | Sugar AI allows for smooth tracking of internal referrals across different business units, ensuring complete visibility into referral pipelines, service escalations, and grievance management, all while staying audit ready. |
-## Section 10: Use Case [NEW]
-Layout: three image cards
-Eyebrow: WHAT'S NEW IN SUGARAI
-H2: New SugarAI Capabilities for BFSI Teams
-TABLE: Card | Text
-| Prepared relationship managers | Meeting Preparation brings client history, open opportunities, key contacts and next steps together before every client meeting. |
-| Faster service and claims handling | Sugar Cube gives service teams complete client context and case status in plain language. |
-| Marketing and sales in step | Only 20% of sales professionals say they are perfectly aligned with marketing. Sugar Sell and Sugar Market share one client database, leads and engagement history. |
+## Section 10: NIL
 ## Section 11: NIL
 ## Section 12: NIL
 ## Section 13: NIL

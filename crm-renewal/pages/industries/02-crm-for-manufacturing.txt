@@ -29,7 +29,20 @@ TABLE: Tab | Description | Key areas
 | 08. Mobile CRM for Field Teams | Pull customer, order, and pipeline data from any device | Update deals directly from site visits or distributor meetings; Keep remote and on-the-ground sales teams current |
 Buttons: Request a Callback
 ## Section 5: NIL
-## Section 6: NIL
+## Section 6: SugarAI AI Features for Manufacturing (Infographic) [NEW]
+Layout: SugarAI at the centre, AI features around it
+Eyebrow: AI FEATURES
+H2: How SugarAI's AI Works for Manufacturing
+Intro: These are the SugarAI AI features we configure for manufacturing teams, each shown in the way your teams would use it.
+TABLE: AI feature | Text
+| Sugar Predict (formerly sales-i) | Reads ERP order history to flag missed reorders, slowing dealers and product gaps across your customer base. |
+| Smart Prompts and Sugar Advisors | Give each sales engineer and dealer manager a short list of accounts and RFQs to act on first. |
+| Sugar Cube and Meeting Preparation | Before a plant visit or dealer review, get order history, open quotes and key contacts in one brief. |
+| AI Analytics | Ask which distributors are behind target this quarter and get the chart instantly, without a report request. |
+| Generative AI | Draft quote cover emails, opportunity briefs and meeting summaries for long, multi-stakeholder deals. |
+| Smart Guides & Automation | Walk reps through each stage of a long-cycle deal, from RFQ to approved quote, with prompts at the right moment. |
+| Mobile Smart Notes | Notes from site visits and dealer meetings file themselves to the right account or opportunity. |
+| Multiple Shipping Addresses | Model customers with many delivery sites natively, without custom modules or duplicate accounts. |
 ## Section 7: NIL
 ## Section 8: NIL
 ## Section 9: Our Capabilities

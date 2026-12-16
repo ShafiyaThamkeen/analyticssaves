@@ -29,7 +29,20 @@ TABLE: Tab | Description | Key areas
 | 08. Mobile CRM for Store & Field Teams | Pull customer, stock, and order data from any device on the shop floor | Update profiles and offers during in-store interactions; Keep field merchandising and regional teams current in real time |
 Buttons: Request a Callback
 ## Section 5: NIL
-## Section 6: NIL
+## Section 6: SugarAI AI Features for Retail (Infographic) [NEW]
+Layout: SugarAI at the centre, AI features around it
+Eyebrow: AI FEATURES
+H2: How SugarAI's AI Works for Retail
+Intro: These are the SugarAI AI features we configure for retail teams, each shown in the way your teams would use it.
+TABLE: AI feature | Text
+| Smart Prompts and Sugar Advisors | Point store, key-account and regional teams to the customers worth contacting today, such as loyalty members whose spend is dropping. |
+| Sugar Cube AI Assistant | Ask about a customer in plain language and see their purchases, loyalty status and open service issues in one answer. |
+| AI Analytics | A regional manager can ask which loyalty members stopped buying this season and see the answer as a chart in seconds. |
+| Generative AI | Draft personalised offer emails and follow-ups from a customer's purchase history in moments. |
+| Sentiment Analysis | Spot unhappy customers in emails and chat messages early, before a complaint turns into a lost shopper. |
+| AI Lead Scoring in Sugar Market | Focus promotions on the shoppers and segments most likely to respond. |
+| Multi-Brand Campaigns | Run every retail brand from a single Sugar Market instance, each sending from its own domain. |
+| Mobile Smart Notes | Merchandising and field teams capture store-visit notes that file themselves to the right account. |
 ## Section 7: NIL
 ## Section 8: NIL
 ## Section 9: Our Capabilities
@@ -42,14 +55,7 @@ TABLE: Capability | Text
 | Early Warning System for Churn | Sugar AI keeps an eye on changes in buying frequency, spending patterns, and customer support feedback to calculate a churn risk score for each account. |
 | Automated Lifecycle Marketing | Rather than sending out generic mass campaigns, Sugar AI identifies key lifecycle events, like repurchase timelines, product warranty expirations, or seasonal reorders, and triggers automated, highly targeted marketing workflows. This way, every retail customer receives the right message at just the right time. |
 | Time-Aware Inventory & Demand Forecasting | Sugar AI meticulously tracks customer interaction intervals over time, allowing retailers to forecast product demand across different regional segments. This helps optimize stock levels and align sales promotions with actual buying patterns. |
-## Section 10: Use Case [NEW]
-Layout: three image cards
-Eyebrow: WHAT'S NEW IN SUGARAI
-H2: New SugarAI Capabilities for Retail Teams
-TABLE: Card | Text
-| Multi-brand campaigns from one platform | Retail groups can run every brand from a single Sugar Market instance, with each brand sending from its own domain, cutting the cost and effort of separate systems. |
-| Answers for store and regional managers | A regional manager can ask which loyalty members stopped buying this season and see the answer as a chart in seconds. |
-| Field merchandising without the admin | Mobile Smart Notes files visit notes to the right account automatically, so regional and merchandising teams capture context without manual tagging. |
+## Section 10: NIL
 ## Section 11: NIL
 ## Section 12: NIL
 ## Section 13: NIL

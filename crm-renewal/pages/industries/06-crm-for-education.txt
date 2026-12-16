@@ -29,7 +29,20 @@ TABLE: Tab | Description | Key areas
 | 08. Mobile CRM for Admissions & Advising Teams | Pull applicant and student data from any device | Update records during campus events, fairs, or advising sessions; Keep recruitment and advising teams current in real time |
 Buttons: Request a Callback
 ## Section 5: NIL
-## Section 6: NIL
+## Section 6: SugarAI AI Features for Education (Infographic) [NEW]
+Layout: SugarAI at the centre, AI features around it
+Eyebrow: AI FEATURES
+H2: How SugarAI's AI Works for Education
+Intro: These are the SugarAI AI features we configure for education teams, each shown in the way your teams would use it.
+TABLE: AI feature | Text
+| AI Lead Scoring in Sugar Market | Prioritise inquiries most likely to apply and enrol, so admissions follow up in the right order. |
+| Smart Prompts and Sugar Advisors | Point admissions and advising teams to the applicants and students who need contact next. |
+| Sugar Cube AI Assistant | Advisors ask about an applicant or student and get their history in plain language before every conversation. |
+| AI Analytics | Admissions leaders ask about inquiries, applications and conversion by programme and get charts on demand. |
+| Generative AI | Draft personalised applicant and parent emails, and summarise counselling meetings. |
+| Sentiment Analysis | Spot worried or unhappy students and parents in messages early, so support can step in. |
+| Smart Guides & Automation | Guide every inquiry through the same steps from first contact to enrolment. |
+| Mobile Access | Advisors working at fairs and school visits capture inquiries and notes on the move. |
 ## Section 7: NIL
 ## Section 8: NIL
 ## Section 9: Our Capabilities
@@ -42,14 +55,7 @@ TABLE: Capability | Text
 | Early Risk Signals for Student Attrition & Dropouts | Sugar AI is built on a time-aware database and continuously monitors behavioral patterns over time, such as drops in communication frequency, unanswered advisor outreach, or late tuition inquiries. |
 | Automated B2B Lead Scoring for Corporate & Executive Education | It scores corporate inquiries based on company size, industry trends, and credit readiness, so business development teams can prioritize high-value corporate partnerships. |
 | Smart Alumni Engagement | Sugar AI identifies patterns among past donors, such as engagement cadence, career progressions, and event attendance, to predict an alumnus's propensity to give. |
-## Section 10: Use Case [NEW]
-Layout: three image cards
-Eyebrow: WHAT'S NEW IN SUGARAI
-H2: New SugarAI Capabilities for Education Teams
-TABLE: Card | Text
-| Admissions campaigns that look right everywhere | Sugar Market's email builder and enhanced form builder help admissions teams create professional campaigns and change form fields even after a form is live. |
-| Answers for admissions leaders | AI Analytics answers questions about inquiries, applications and conversion in plain language, with charts and summaries on demand. |
-| Context for every advisor | Sugar Cube gives advisors applicant and student history in plain language before every conversation. |
+## Section 10: NIL
 ## Section 11: NIL
 ## Section 12: NIL
 ## Section 13: NIL

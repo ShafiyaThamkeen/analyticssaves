@@ -29,7 +29,20 @@ TABLE: Tab | Description | Key areas
 | 08. Mobile CRM for Sales & Ops Teams | Pull account, shipment, and rate data from any device | Update opportunities and service records during client visits; Keep field sales and regional ops teams current in real time |
 Buttons: Request a Callback
 ## Section 5: NIL
-## Section 6: NIL
+## Section 6: SugarAI AI Features for Logistics (Infographic) [NEW]
+Layout: SugarAI at the centre, AI features around it
+Eyebrow: AI FEATURES
+H2: How SugarAI's AI Works for Logistics
+Intro: These are the SugarAI AI features we configure for logistics teams, each shown in the way your teams would use it.
+TABLE: AI feature | Text
+| Smart Prompts and Sugar Advisors | Show reps which quotes and shipper accounts to chase first, instead of working through the whole list. |
+| Sugar Cube and Meeting Preparation | Walk into a shipper review with lane history, open quotes, SLA issues and key contacts in one brief. |
+| AI Analytics | Ask which lanes or customers grew this quarter, or where SLA misses are rising, and see the answer instantly. |
+| Generative AI | Draft rate proposals, quote follow-ups and meeting summaries faster. |
+| Sentiment Analysis | Flag shippers whose emails about delays or claims show rising frustration. |
+| AI Summarization | Get a one-page brief on any key account before a renewal conversation. |
+| Multiple Account Owners | Sales, operations and branch teams share ownership of key accounts without workarounds. |
+| Mobile Smart Notes | Notes taken after a shipper visit land on the right account without anyone tagging them. |
 ## Section 7: NIL
 ## Section 8: NIL
 ## Section 9: Our Capabilities
@@ -41,14 +54,7 @@ TABLE: Capability | Text
 | Shared Accounts Across Branches | Key accounts can have multiple owners, so sales, operations and branch teams share responsibility for a customer without custom workarounds. [NEW] |
 | Answers Without Reports | AI Analytics lets managers ask about accounts, quotes and service performance in plain language and get charts and summaries instantly. [NEW] |
 | Context Before Every Customer Call | Sugar Cube brings together account history, open opportunities, key contacts and next steps before each meeting. [NEW] |
-## Section 10: Use Case [NEW]
-Layout: three image cards
-Eyebrow: WHAT'S NEW IN SUGARAI
-H2: New SugarAI Capabilities for Logistics Teams
-TABLE: Card | Text
-| Field sales without the admin | Notes taken after a shipper visit land on the right account without anyone tagging them. |
-| Faster quote follow-up | Reps see which quotes and shipper accounts to chase first, instead of working through the whole list. |
-| Service context for account teams | Sugar Serve cases and SLA history sit alongside the sales view of every shipper account. |
+## Section 10: NIL
 ## Section 11: NIL
 ## Section 12: NIL
 ## Section 13: NIL

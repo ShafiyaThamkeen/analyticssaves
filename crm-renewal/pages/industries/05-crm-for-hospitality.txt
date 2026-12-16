@@ -29,7 +29,20 @@ TABLE: Tab | Description | Key areas
 | 08. Mobile CRM for Front Desk, Concierge & Sales Teams | Pull guest, booking, and preference data from any device | Update profiles and requests during check-in or on-property interactions; Keep sales and event teams current while meeting clients on-site |
 Buttons: Request a Callback
 ## Section 5: NIL
-## Section 6: NIL
+## Section 6: SugarAI AI Features for Hospitality (Infographic) [NEW]
+Layout: SugarAI at the centre, AI features around it
+Eyebrow: AI FEATURES
+H2: How SugarAI's AI Works for Hospitality
+Intro: These are the SugarAI AI features we configure for hospitality teams, each shown in the way your teams would use it.
+TABLE: AI feature | Text
+| Sentiment Analysis | Route dissatisfied guest messages straight to guest relations so complaints are handled before checkout. |
+| Sugar Cube AI Assistant | Guest relations and sales teams ask about a guest or corporate account and get stays, preferences and open issues in one answer. |
+| Meeting Preparation | Before a call with a corporate booker or event planner, get account history, open proposals and next steps. |
+| Smart Prompts and Sugar Advisors | Point sales teams to the corporate accounts and group leads that need attention now. |
+| AI Analytics | Ask which corporate accounts booked fewer room nights this quarter and get the chart instantly. |
+| Generative AI | Draft event proposals, follow-ups and personalised guest emails quickly. |
+| AI Lead Scoring in Sugar Market | Prioritise event inquiries and group leads most likely to convert. |
+| Multi-Brand Campaigns | Run campaigns for every hotel or restaurant brand from one Sugar Market instance. |
 ## Section 7: NIL
 ## Section 8: NIL
 ## Section 9: Our Capabilities
@@ -42,14 +55,7 @@ TABLE: Capability | Text
 | Predicting Guest Attrition | Sugar AI tracks changes in booking frequency, long gaps between stays, or declining engagement with promotional communications. |
 | Optimizing High-Value Corporate & Event Sales | With its predictive opportunity scoring, Sugar AI evaluates event inquiries, group booking leads, and RFP submissions, helping prioritize high-potential corporate accounts and group bookings based on historical conversion trends, lead velocity, and seasonal demand patterns. This ensures that sales teams can focus on closing the most profitable deals. |
 | Sentiment-Aware Guest Relationship Management | Sugar AI analyses customer sentiment and intent, directing urgent issues or dissatisfied guest communications straight to guest relations managers in real time. This proactive approach helps teams address complaints swiftly, preventing them from escalating into negative online reviews. |
-## Section 10: Use Case [NEW]
-Layout: three image cards
-Eyebrow: WHAT'S NEW IN SUGARAI
-H2: New SugarAI Capabilities for Hospitality Teams
-TABLE: Card | Text
-| One platform for every brand | Hospitality groups can run campaigns for every brand from a single Sugar Market instance, each sending from its own branded domain. |
-| Faster service recovery | Sugar Cube gives guest relations teams the full guest history and case status in plain language, so issues are resolved with confidence. |
-| Better-prepared sales calls | Meeting Preparation brings corporate account history, open opportunities and next steps together before every call with a booker or planner. |
+## Section 10: NIL
 ## Section 11: NIL
 ## Section 12: NIL
 ## Section 13: NIL

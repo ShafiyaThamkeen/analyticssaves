@@ -29,7 +29,20 @@ TABLE: Tab | Description | Key areas
 | 08. Mobile CRM for Route & Field Sales | Pull customer, stock, and order data from any device on the road | Capture orders directly during route visits or customer calls; Keep field and territory teams current with real-time sync |
 Buttons: Request a Callback
 ## Section 5: NIL
-## Section 6: NIL
+## Section 6: SugarAI AI Features for Trading & Distribution (Infographic) [NEW]
+Layout: SugarAI at the centre, AI features around it
+Eyebrow: AI FEATURES
+H2: How SugarAI's AI Works for Trading & Distribution
+Intro: These are the SugarAI AI features we configure for trading & distribution teams, each shown in the way your teams would use it.
+TABLE: AI feature | Text
+| Sugar Predict (formerly sales-i) | Turns invoice data into daily signals: who is buying less, which lines they skip and where the next add-on sale is. |
+| Smart Prompts and Sugar Advisors | Rank route and account reps' customers by the revenue at stake today. |
+| Sugar Cube AI Assistant | Ask about a customer's orders, credit position and open claims in plain language before every call. |
+| AI Analytics | Ask which principals or product lines are growing by customer and see the answer as a chart. |
+| Generative AI | Draft reorder reminders, follow-up emails and account summaries in seconds. |
+| Sentiment Analysis | Catch frustrated customers in claims and returns emails before they switch supplier. |
+| Mobile Smart Notes | Route reps capture visit notes that land on the right account automatically. |
+| Multiple Account Owners | Let sales, key-account and branch teams share responsibility for the same customer. |
 ## Section 7: NIL
 ## Section 8: NIL
 ## Section 9: Our Capabilities

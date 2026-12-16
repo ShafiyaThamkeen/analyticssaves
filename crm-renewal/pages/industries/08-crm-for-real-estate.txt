@@ -29,7 +29,20 @@ TABLE: Tab | Description | Key areas
 | 08. Mobile CRM for Agents & Field Teams | Pull client, listing, and deal data from any device | Update records directly after viewings or client meetings; Keep agents current while working on-site or between appointments |
 Buttons: Request a Callback
 ## Section 5: NIL
-## Section 6: NIL
+## Section 6: SugarAI AI Features for Real Estate (Infographic) [NEW]
+Layout: SugarAI at the centre, AI features around it
+Eyebrow: AI FEATURES
+H2: How SugarAI's AI Works for Real Estate
+Intro: These are the SugarAI AI features we configure for real estate teams, each shown in the way your teams would use it.
+TABLE: AI feature | Text
+| Smart Prompts and Sugar Advisors | Point agents to the buyers, investors and tenants who need a follow-up today. |
+| Sugar Cube and Meeting Preparation | Before a viewing, get the client's past inquiries, shortlisted properties and next steps in one brief. |
+| AI Lead Scoring in Sugar Market | Prioritise portal and campaign leads most likely to convert. |
+| AI Analytics | Ask which projects or channels produce the most qualified leads and see the chart instantly. |
+| Generative AI | Draft property follow-ups, offer emails and viewing summaries faster. |
+| Sentiment Analysis | Spot frustrated tenants or buyers in messages early, before they walk away. |
+| Mobile Smart Notes | After a viewing, an agent's quick note is saved against the right buyer and property, ready for the follow-up. |
+| Campaigns per Project | Sugar Market's email and form builders help teams launch campaigns and lead forms for each development. |
 ## Section 7: NIL
 ## Section 8: NIL
 ## Section 9: Our Capabilities
@@ -42,14 +55,7 @@ TABLE: Capability | Text
 | Automated Property Matching & Smart Recommendations | Sugar AI also takes a look at buyer preferences by examining previous inquiries, saved listings, and interaction histories. It smartly suggests the next best properties or developments to present to specific clients, speeding up the sales cycle and boosting cross-selling opportunities for new developments or off-plan projects. |
 | Time-Aware Tracking for Long Property Buying Cycles | Sugar AI keeps an eye on interaction gaps and lead velocity over time. It can flag leads or investors whose interest seems to be waning, nudging agents to reconnect with them through market updates or revised proposals before a deal slips away. |
 | Predicting Tenant Attrition & Lease Renewal Risks | Sugar AI also tracks tenant interactions, sentiment around maintenance tickets, and how often communication happens to calculate a churn or move-out risk score. |
-## Section 10: Use Case [NEW]
-Layout: three image cards
-Eyebrow: WHAT'S NEW IN SUGARAI
-H2: New SugarAI Capabilities for Real Estate Teams
-TABLE: Card | Text
-| Agents who know the next move | Smart Prompts point agents to the leads and investors that need follow-up next. |
-| Notes filed from the viewing | After a viewing, an agent's quick note is saved against the right buyer and property, ready for the follow-up. |
-| Launch campaigns per project | Sugar Market's email builder and form builder help teams launch professional campaigns and lead forms for each development. |
+## Section 10: NIL
 ## Section 11: NIL
 ## Section 12: NIL
 ## Section 13: NIL
