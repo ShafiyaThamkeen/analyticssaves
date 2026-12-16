@@ -5,6 +5,7 @@ Eyebrow: CRM FOR MANUFACTURING
 H1: Sugar AI for Manufacturing
 Tagline [NEW]: Close the focus gap: show every rep which distributors and accounts need attention, from the data already in your ERP.
 Paragraph: Most CRM platforms just can’t handle the complexities of long sales cycles, ERP dependencies, intricate distributor relationships, and demand planning. That’s where HAMT Infotech steps in as a SugarAI implementation partner in the UAE, crafting manufacturing CRM systems that seamlessly integrate your sales pipeline, distributor network, and production data into one cohesive platform.
+Paragraph [NEW]: SugarAI adds AI on top: Smart Prompts tell sales engineers and dealer managers where to focus, Sugar Predict reads your ERP to flag missed reorders, and Sugar Cube prepares reps for every customer meeting.
 Buttons: Request a Quote
 ## Section 2: Services List
 Layout: scrolling strip
@@ -14,19 +15,20 @@ Layout: image left, text right
 Eyebrow: WHERE MANUFACTURING TEAMS GET STUCK
 H2: Manufacturing Runs on More Than Contacts and Deals
 Points: Distributor and dealer activity that head office can't see · Sales reps quoting without real-time stock or order data · Forecasts built on gut feel rather than pipeline evidence · CRM and ERP systems that don't talk to each other · Little insight into customer lifetime value or repeat purchasing
+Paragraph [NEW]: Most of these problems come from signals that already exist in your ERP and CRM but never reach the rep. SugarAI's AI connects them and turns them into a short list of actions.
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
 Eyebrow: FEATURES
 H2: SugarAI Features for Manufacturing
 TABLE: Tab | Description | Key areas
-| 01. Pipeline & Deal Management | Follow RFQs, quotes, negotiations, and conversions in one view | Manage multi-stakeholder, long-cycle deals without losing the thread; See pipeline status in real time across regions and teams |
-| 02. Distributor & Channel Oversight | Track how each distributor, dealer, and partner is performing | Follow indirect and multi-channel sales activity; Manage pricing tiers, commissions, and partner engagement in one place |
-| 03. Quotation & Pricing Workflows | Generate and route quotes for approval automatically | Support layered pricing models and discount structures; Keep version history on every proposal and contract |
-| 04. ERP & Order Connectivity | Connect with SAP, Oracle, NetSuite, or Dynamics | View live inventory, order status, and invoicing; Keep the sales pipeline aligned with production and supply chain |
-| 05. AI-Powered Demand Forecasting | Anticipate which deals are likely to close, and when | Surface the highest-probability opportunities; Feed production planning with data instead of guesswork |
-| 06. Customer & Order Intelligence | Track full purchase and engagement history per account | Spot repeat business and upsell openings early; Build durable, long-term account knowledge |
-| 07. After-Sales & Service Management | Manage warranties, service tickets, and issue resolution | Automate maintenance reminders and follow-ups; Strengthen retention through consistent service delivery |
-| 08. Mobile CRM for Field Teams | Pull customer, order, and pipeline data from any device | Update deals directly from site visits or distributor meetings; Keep remote and on-the-ground sales teams current |
+| 01. Pipeline & Deal Management | Follow RFQs, quotes, negotiations, and conversions in one view | Manage multi-stakeholder, long-cycle deals without losing the thread; See pipeline status in real time across regions and teams; Smart Prompts rank RFQs and deals by the revenue at stake [NEW] |
+| 02. Distributor & Channel Oversight | Track how each distributor, dealer, and partner is performing | Follow indirect and multi-channel sales activity; Manage pricing tiers, commissions, and partner engagement in one place; AI Analytics shows distributor performance in plain-language charts [NEW] |
+| 03. Quotation & Pricing Workflows | Generate and route quotes for approval automatically | Support layered pricing models and discount structures; Keep version history on every proposal and contract; Generative AI drafts quote cover emails and opportunity briefs [NEW] |
+| 04. ERP & Order Connectivity | Connect with SAP, Oracle, NetSuite, or Dynamics | View live inventory, order status, and invoicing; Keep the sales pipeline aligned with production and supply chain; Sugar Predict turns ERP order history into reorder and cross-sell alerts [NEW] |
+| 05. AI-Powered Demand Forecasting | Anticipate which deals are likely to close, and when | Surface the highest-probability opportunities; Feed production planning with data instead of guesswork; Forecasts informed by ERP buying patterns, not just pipeline stage [NEW] |
+| 06. Customer & Order Intelligence | Track full purchase and engagement history per account | Spot repeat business and upsell openings early; Build durable, long-term account knowledge; Sugar Predict flags dealers buying less and product lines they skip [NEW] |
+| 07. After-Sales & Service Management | Manage warranties, service tickets, and issue resolution | Automate maintenance reminders and follow-ups; Strengthen retention through consistent service delivery; Sentiment analysis flags frustrated customers in service emails [NEW] |
+| 08. Mobile CRM for Field Teams | Pull customer, order, and pipeline data from any device | Update deals directly from site visits or distributor meetings; Keep remote and on-the-ground sales teams current; Mobile Smart Notes files site-visit notes to the right account [NEW] |
 Buttons: Request a Callback
 ## Section 5: NIL
 ## Section 6: SugarAI AI Features for Manufacturing (Infographic) [NEW]
@@ -79,12 +81,13 @@ TABLE: Point | Text
 ## Section 14: Process (Infographic)
 Layout: numbered infographic
 H2: Our Approach
+Intro [NEW]: AI is part of every step: we connect the ERP data Sugar Predict needs, configure Smart Prompts around your territories and dealers, and train reps to act on the recommendations.
 Steps: Process Mapping · CRM Architecture · ERP Integration · Build & Customize · Training & Rollout · Ongoing Optimization
 ## Section 15: Benefits
 Layout: image cards with titles
 H2: The Best-Fit CRM for UAE Manufacturers
 Intro: Manufacturers in the UAE need a solution that offers ERP integration, distributor visibility, demand forecasting, multi-entity support, and compliance alignment all in one spot. With SugarAI, expertly implemented by HAMT Infotech, you get all of that and more, making it a top choice for manufacturing businesses throughout the UAE and GCC.
-Image cards (titles only): Sharper, evidence-based demand forecasts · Faster movement from quote to confirmed order · Tighter alignment between sales and production planning · Greater visibility and accountability across distributors · Stronger customer retention and repeat revenue
+Image cards (titles only): Sharper, evidence-based demand forecasts · Faster movement from quote to confirmed order · Tighter alignment between sales and production planning · Greater visibility and accountability across distributors · Stronger customer retention and repeat revenue · Daily AI guidance on which dealers and accounts to call [NEW]
 ## Section 16: NIL
 ## Section 17: NIL
 ## Section 18: Related Information
@@ -103,7 +106,7 @@ Buttons: Schedule a Call
 Eyebrow: FAQs
 H2: Frequently Asked Questions
 Q: What's the best CRM for manufacturing companies in the UAE?
-A: SugarAI stands out as one of the leading CRM platforms for manufacturers due to its flexibility, deep integration capabilities, and knack for managing complex operational processes. For manufacturers in the UAE, it unifies distributor networks, customer relationships, sales pipelines, after-sales support, and operational visibility into a single, connected system.
+A: SugarAI stands out as one of the leading CRM platforms for manufacturers due to its flexibility, deep integration capabilities, and knack for managing complex operational processes. For manufacturers in the UAE, it unifies distributor networks, customer relationships, sales pipelines, after-sales support, and operational visibility into a single, connected system. With SugarAI, manufacturers also get AI guidance from Smart Prompts and ERP-based recommendations from Sugar Predict. [NEW]
 Q: Does SugarAI integrate with manufacturing ERP systems?
 A: Yes, SugarAI connects with major ERP platforms like SAP, Oracle ERP, NetSuite, and Microsoft Dynamics 365. These integrations ensure that customer records, quotations, orders, invoices, inventory, and financial data are synced in real time, allowing teams to work with accurate and up-to-date information.
 Q: How does CRM support demand forecasting?

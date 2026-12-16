@@ -5,6 +5,7 @@ Eyebrow: CRM FOR REAL ESTATE
 H1: Sugar AI for Real Estate Industry
 Tagline [NEW]: Capture every lead, match the right property and keep long buying cycles moving.
 Paragraph: Navigating the real estate landscape can be quite a challenge, think high volumes of leads from various portals, listings that shift daily, off-plan developments with staggered payment plans, and transactions that come with a heavy compliance load. Unfortunately, most CRM platforms are built for simple B2B pipelines and don’t quite fit the bill. That’s where HAMT Infotech steps in as a SugarAI installation partner in the United Arab Emirates, crafting real estate CRM systems that bring together leads, listings, and deals all in one place.
+Paragraph [NEW]: SugarAI adds AI to every lead and deal: AI lead scoring prioritises portal leads, Smart Prompts tell agents who to follow up, and Sugar Cube prepares them for every viewing.
 Buttons: Request a Quote
 ## Section 2: Services List
 Layout: scrolling strip
@@ -14,19 +15,20 @@ Layout: image left, text right
 Eyebrow: CHALLENGES
 H2: Where the Real Estate Industry Get Stuck
 Points: Leads going cold because follow-up isn't fast enough · Agents working from outdated listing or availability data · No clear view of which listings or lead sources are converting · CRM, portal, and transaction systems operating as separate silos · Limited insight into agent performance and pipeline health
+Paragraph [NEW]: SugarAI's AI helps by capturing every lead and interaction in one place and pointing agents to the buyers, investors and tenants who need contact next.
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
 Eyebrow: FEATURES
 H2: SugarAI Features for Real Estate
 TABLE: Tab | Description | Key areas
-| 01. Lead Capture & Portal Integration | Capture leads directly from listing portals, WhatsApp, and social campaigns | Route leads automatically to the right agent or team; Keep every inquiry visible in one connected pipeline |
-| 02. Property & Inventory Management | Maintain a live, accurate view of available units and listings | Match buyer or tenant requirements against current inventory; Keep listing details consistent across every channel |
-| 03. Deal & Transaction Pipeline Management | Track viewings, offers, negotiations, and closings in one view | Manage multi-stakeholder deals without losing momentum; See pipeline status in real time across agents and branches |
-| 04. Developer & Project Sales Management | Manage phased unit releases and off-plan sales cycles | Track payment plans, milestones, and buyer commitments; Coordinate sales activity across projects and launch phases |
-| 05. AI-Driven Lead Scoring & Match Intelligence | Prioritize leads most likely to convert | Surface the best-fit listings for each buyer or tenant profile; Feed sales planning with data instead of guesswork |
-| 06. Client Lifecycle & Investor Intelligence | Track full engagement and transaction history per client | Spot repeat buyers, investors, and referral opportunities early; Build long-term relationship knowledge across the portfolio |
-| 07. Compliance & Documentation Management | Keep contracts, disclosures, and transaction records organized | Support documentation workflows tied to local regulatory requirements; Maintain a clear audit trail across every deal |
-| 08. Mobile CRM for Agents & Field Teams | Pull client, listing, and deal data from any device | Update records directly after viewings or client meetings; Keep agents current while working on-site or between appointments |
+| 01. Lead Capture & Portal Integration | Capture leads directly from listing portals, WhatsApp, and social campaigns | Route leads automatically to the right agent or team; Keep every inquiry visible in one connected pipeline; AI lead scoring prioritises portal and campaign leads [NEW] |
+| 02. Property & Inventory Management | Maintain a live, accurate view of available units and listings | Match buyer or tenant requirements against current inventory; Keep listing details consistent across every channel; AI Analytics shows inventory and enquiry trends by project [NEW] |
+| 03. Deal & Transaction Pipeline Management | Track viewings, offers, negotiations, and closings in one view | Manage multi-stakeholder deals without losing momentum; See pipeline status in real time across agents and branches; Smart Prompts flag deals that have stalled [NEW] |
+| 04. Developer & Project Sales Management | Manage phased unit releases and off-plan sales cycles | Track payment plans, milestones, and buyer commitments; Coordinate sales activity across projects and launch phases; Sugar Cube answers questions about any project's sales status [NEW] |
+| 05. AI-Driven Lead Scoring & Match Intelligence | Prioritize leads most likely to convert | Surface the best-fit listings for each buyer or tenant profile; Feed sales planning with data instead of guesswork; AI suggestions based on each buyer's past inquiries and saved listings [NEW] |
+| 06. Client Lifecycle & Investor Intelligence | Track full engagement and transaction history per client | Spot repeat buyers, investors, and referral opportunities early; Build long-term relationship knowledge across the portfolio; AI summaries of each investor's history and holdings [NEW] |
+| 07. Compliance & Documentation Management | Keep contracts, disclosures, and transaction records organized | Support documentation workflows tied to local regulatory requirements; Maintain a clear audit trail across every deal; Generative AI drafts follow-ups and offer emails for agent review [NEW] |
+| 08. Mobile CRM for Agents & Field Teams | Pull client, listing, and deal data from any device | Update records directly after viewings or client meetings; Keep agents current while working on-site or between appointments; Mobile Smart Notes files viewing notes to the right buyer and property [NEW] |
 Buttons: Request a Callback
 ## Section 5: NIL
 ## Section 6: SugarAI AI Features for Real Estate (Infographic) [NEW]
@@ -62,12 +64,13 @@ TABLE: Capability | Text
 ## Section 14: Process (Infographic)
 Layout: numbered infographic
 H2: Our Approach
+Intro [NEW]: AI enablement is part of each step: we prepare lead and listing data, configure lead scoring, Smart Prompts and Sugar Cube, and train agents to act on them.
 Steps: Process Mapping · CRM Architecture · Portal & Systems Integration · Build & Customize · Training & Rollout · Ongoing Optimization
 ## Section 15: Benefits
 Layout: image cards with titles
 H2: The Best-Fit CRM for UAE Real-Estate Companies
 Intro: For real estate companies in the UAE, having portal connectivity, real-time listing visibility, off-plan sales management, lead scoring, and regulatory compliance is essential. That's why HAMT Infotech's implementation of SugarAI brings everything together seamlessly.
-Image cards (titles only): Agents, sales, and marketing teams will adopt it more quickly · Automation reduces manual labour · Instantaneous access to leads, listings, and deal status · A CRM that grows with the number of agents, projects, or branches
+Image cards (titles only): Agents, sales, and marketing teams will adopt it more quickly · Automation reduces manual labour · Instantaneous access to leads, listings, and deal status · A CRM that grows with the number of agents, projects, or branches · AI guidance on which leads to follow up first [NEW]
 ## Section 16: NIL
 ## Section 17: NIL
 ## Section 18: Related Information
@@ -85,7 +88,7 @@ Buttons: Schedule a Call
 Eyebrow: FAQs
 H2: Frequently Asked Questions
 Q: What's the best CRM for real estate businesses in the UAE?
-A: SugarAI is a standout option when it comes to the best CRM for real estate companies in the UAE. It is a popular among agencies and developers due to its adaptability, deep integration capabilities, and aptitude for managing high lead volumes and intricate transactions. You can easily handle leads, listings, deals, and client connections in a single, unified system with SugarAI.
+A: SugarAI is a standout option when it comes to the best CRM for real estate companies in the UAE. It is a popular among agencies and developers due to its adaptability, deep integration capabilities, and aptitude for managing high lead volumes and intricate transactions. You can easily handle leads, listings, deals, and client connections in a single, unified system with SugarAI. SugarAI also adds AI lead scoring, Smart Prompts for agents and Sugar Cube for instant client context. [NEW]
 Q: Can SugarAI integrate with property portals like Bayut, Property Finder, and Dubizzle?
 A: Yes, SugarAI can connect with major listing portals and messaging platforms, allowing for automatic lead capture and efficient routing to the right agent. This ensures quick response times and prevents any inquiries from falling through the cracks.
 Q: Can agents use the CRM while showing properties in the field?

@@ -5,6 +5,7 @@ Eyebrow: CRM FOR BFSI
 H1: Sugar AI for BFSI Sector
 Tagline [NEW]: Every client, product and compliance record in one view, with AI guidance on the next best conversation.
 Paragraph: The world of Banking, Financial Services and Insurance (BFSI) sector is quite complex; clients often juggle multiple products, and every interaction is governed by KYC and AML regulations, with relationships that can last years instead of just weeks. Unfortunately, most CRM solutions out there are built for simple B2B pipelines and don’t capture this reality. That’s where HAMT Infotech comes in as a SugarAI installation partner in the United Arab Emirates, crafting BFSI CRM systems that bring together client, sales, and compliance data all in one place.
+Paragraph [NEW]: SugarAI adds AI for relationship teams: Meeting Preparation briefs relationship managers before every client meeting, Smart Prompts highlight cross-sell and retention opportunities, and AI Analytics answers portfolio questions instantly.
 Buttons: Request a Quote
 ## Section 2: Services List
 Layout: scrolling strip
@@ -14,19 +15,20 @@ Layout: image left, text right
 Eyebrow: CHALLENGES
 H2: Where the BFSI Sector Gets Stuck
 Points: Client data scattered across product systems instead of one unified profile · Relationship managers working without a full view of client holdings · Manual, inconsistent KYC and AML documentation and audit trails · CRM, core banking, and policy administration systems operating as separate silos · Limited visibility into cross-sell opportunities and client lifetime value
+Paragraph [NEW]: SugarAI's AI helps by bringing client, product and service data into one view and guiding relationship managers to the right conversation.
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
 Eyebrow: FEATURES
 H2: SugarAI Features for BFSI
 TABLE: Tab | Description | Key areas
-| 01. Client 360 & Relationship Management | Merge accounts, policies, and product holdings into one client profile | Track every interaction across branches, digital channels, and advisors; Give relationship managers a single, real-time view of each client |
-| 02. KYC, AML & Compliance Workflow Management | Standardize KYC and AML documentation at every client touchpoint | Maintain a complete, timestamped audit trail of client interactions; Route approvals and escalations through consistent, trackable workflows |
-| 03. Lead & Referral Management Across Channels | Capture leads from branches, agents, digital channels, and referrals | Route opportunities to the right advisor or relationship manager; Keep every inquiry visible in one connected pipeline |
-| 04. Core Banking/Policy System Integration | Connect with core banking, policy administration, and finance systems | View live account, policy, and transaction data alongside CRM records; Keep client-facing teams aligned with actual product and account status |
-| 05. AI-Driven Cross-Sell & Risk Intelligence | Identify clients with genuine cross-sell or upsell potential | Flag attrition risk and disengaged relationships early; Feed portfolio and relationship planning with data instead of guesswork |
-| 06. Client Lifecycle & Wallet Share Intelligence | Track full product and engagement history per client | See which clients represent the greatest share-of-wallet opportunity; Build long-term relationship knowledge across every product line |
-| 07. Claims & Service Request Management | Manage claims, service requests, and issue resolution in one workflow | Automate follow-ups and status updates throughout the process; Strengthen trust through consistent, transparent service |
-| 08. Mobile CRM for Relationship Managers & Advisors | Pull client, product, and pipeline data from any device | Update records directly during client meetings or branch visits; Keep relationship managers and advisors current in real time |
+| 01. Client 360 & Relationship Management | Merge accounts, policies, and product holdings into one client profile | Track every interaction across branches, digital channels, and advisors; Give relationship managers a single, real-time view of each client; Meeting Preparation briefs relationship managers before every client meeting [NEW] |
+| 02. KYC, AML & Compliance Workflow Management | Standardize KYC and AML documentation at every client touchpoint | Maintain a complete, timestamped audit trail of client interactions; Route approvals and escalations through consistent, trackable workflows; Smart Prompts remind teams of onboarding steps due [NEW] |
+| 03. Lead & Referral Management Across Channels | Capture leads from branches, agents, digital channels, and referrals | Route opportunities to the right advisor or relationship manager; Keep every inquiry visible in one connected pipeline; Smart Prompts point teams to the referrals and leads that need action [NEW] |
+| 04. Core Banking/Policy System Integration | Connect with core banking, policy administration, and finance systems | View live account, policy, and transaction data alongside CRM records; Keep client-facing teams aligned with actual product and account status; AI Analytics answers product-holding and pipeline questions in plain language [NEW] |
+| 05. AI-Driven Cross-Sell & Risk Intelligence | Identify clients with genuine cross-sell or upsell potential | Flag attrition risk and disengaged relationships early; Feed portfolio and relationship planning with data instead of guesswork; Smart Prompts highlight clients with the strongest cross-sell case [NEW] |
+| 06. Client Lifecycle & Wallet Share Intelligence | Track full product and engagement history per client | See which clients represent the greatest share-of-wallet opportunity; Build long-term relationship knowledge across every product line; AI summaries of each client relationship across products [NEW] |
+| 07. Claims & Service Request Management | Manage claims, service requests, and issue resolution in one workflow | Automate follow-ups and status updates throughout the process; Strengthen trust through consistent, transparent service; Sentiment analysis flags dissatisfied clients in claims and service messages [NEW] |
+| 08. Mobile CRM for Relationship Managers & Advisors | Pull client, product, and pipeline data from any device | Update records directly during client meetings or branch visits; Keep relationship managers and advisors current in real time; Mobile Smart Notes files meeting notes to the right client [NEW] |
 Buttons: Request a Callback
 ## Section 5: NIL
 ## Section 6: SugarAI AI Features for BFSI (Infographic) [NEW]
@@ -63,12 +65,13 @@ TABLE: Capability | Text
 ## Section 14: Process (Infographic)
 Layout: numbered infographic
 H2: Our Approach
+Intro [NEW]: AI enablement runs through every step, within your data governance: we prepare client data, configure Smart Prompts and AI Analytics, and train relationship and service teams.
 Steps: Process Mapping · CRM Architecture · Core Systems Integration · Build & Customize · Training & Rollout · Ongoing Optimization
 ## Section 15: Benefits
 Layout: image cards with titles
 H2: The Best-Fit CRM for UAE BFSI Sector Firms
 Intro: For UAE BFSI institutions, having core system integration, integrated KYC/AML compliance, cross-sell intelligence, client lifecycle visibility, and regulatory alignment is essential. SugarAI, implemented by HAMT Infotech, stands out as one of the top CRM solutions for banking, financial services, and insurance companies in the UAE and GCC.
-Image cards (titles only): A single, accurate view of every client across products and channels · Faster, more consistent compliance and audit readiness · Tighter alignment between sales, service, and compliance teams · Higher cross-sell conversion and share of wallet · Stronger client retention and long-term relationship value
+Image cards (titles only): A single, accurate view of every client across products and channels · Faster, more consistent compliance and audit readiness · Tighter alignment between sales, service, and compliance teams · Higher cross-sell conversion and share of wallet · Stronger client retention and long-term relationship value · AI guidance for every relationship manager [NEW]
 ## Section 16: NIL
 ## Section 17: NIL
 ## Section 18: Related Information
@@ -86,7 +89,7 @@ Buttons: Schedule a Call
 Eyebrow: FAQs
 H2: Frequently Asked Questions
 Q: What's the best CRM for BFSI institutions in the UAE?
-A: SugarAI stands out as one of the leading CRM platforms for BFSI institutions, thanks to its remarkable flexibility, deep integration capabilities, and its knack for managing client relationships that are heavy on compliance. For banks, insurers, and financial services firms in the UAE, it seamlessly brings together client profiles, product holdings, compliance records, and service histories into a single, connected system.
+A: SugarAI stands out as one of the leading CRM platforms for BFSI institutions, thanks to its remarkable flexibility, deep integration capabilities, and its knack for managing client relationships that are heavy on compliance. For banks, insurers, and financial services firms in the UAE, it seamlessly brings together client profiles, product holdings, compliance records, and service histories into a single, connected system. SugarAI also adds AI guidance for relationship managers, from meeting briefs to cross-sell prompts. [NEW]
 Q: Can SugarAI integrate with core banking and policy administration systems?
 A: Yes, SugarAI integrates smoothly with core banking platforms and policy administration systems, allowing for real-time syncing of account, transaction, and policy data. This means relationship managers always have access to accurate and up-to-date information.
 Q: How does CRM support KYC and AML compliance?
