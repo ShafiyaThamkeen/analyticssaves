@@ -5,7 +5,7 @@ Eyebrow: CRM FOR HOSPITALITY
 H1: Sugar AI for Hospitality
 Tagline [NEW]: Know every guest, corporate booker and event planner, and act on what they need next.
 Paragraph: The world of hospitality is complex, with guest profiles that cover multiple stays and channels, dependencies on PMS and OTAs, group and event bookings, and a genuine expectation for personalized service. Unfortunately, most CRM tools fall short, as they typically build simple B2B pipelines. That’s where HAMT Infotech comes in as a SugarAI installation partner in the UAE, crafting hospitality CRM systems that seamlessly integrate booking, property, and guest data into one cohesive platform.
-Paragraph [NEW]: With SugarAI, hotel and hospitality teams also get AI assistance: Sugar Cube gives the full guest picture in plain language, Smart Prompts point sales to the corporate accounts that need attention, and sentiment analysis flags unhappy guests early.
+Paragraph [NEW]: With SugarAI, the AI-powered CRM, hospitality businesses earn more from every guest and corporate account: the CRM remembers each guest's preferences, prompts teams to re-engage guests who have not returned and helps sales focus on the corporate and event business most likely to book.
 Buttons: Request a Quote
 ## Section 2: Services List
 Layout: scrolling strip
@@ -15,36 +15,33 @@ Layout: image left, text right
 Eyebrow: CHALLENGES
 H2: Where Hospitality Teams Get Stuck
 Points: Guest history that resets with every new booking or channel · Front desk and sales teams working without a shared guest view · Generic offers going out instead of personalized recognition · CRM, PMS, and booking systems operating as separate silos · Little visibility into guest lifetime value and repeat stay patterns
-Paragraph [NEW]: SugarAI's AI helps by bringing every stay, booking and request into one guest profile and telling teams who to look after next.
+Paragraph [NEW]: An AI-powered CRM brings every stay, booking and request into one guest profile and tells teams who to look after next, turning one-time guests into repeat business.
 ## Section 4: Services: What We Offer
 Layout: tab list on the left, detail card on the right
 Eyebrow: FEATURES
 H2: SugarAI Features for Hospitality
 TABLE: Tab | Description | Key areas
-| 01. Guest Profile & Preference Management | Merge stay history, preferences, and interactions into one guest profile | Track guest activity across properties, brands, and channels; Give front desk and service teams a single, real-time view of each guest; Sugar Cube answers questions about any guest's stays and preferences [NEW] |
-| 02. Loyalty & Personalized Engagement | Run loyalty tiers, points, and rewards from within the CRM | Trigger personalized offers based on stay history and preferences; Segment guests by value, frequency, and travel purpose; AI-drafted personalised offers based on past stays [NEW] |
-| 03. Group, Event & Corporate Account Management | Manage group bookings, event contracts, and corporate accounts in one workflow | Track negotiated rates, room blocks, and event milestones; Keep sales and operations aligned on every large booking; Meeting Preparation briefs sales before every corporate or event call [NEW] |
-| 04. PMS & Booking Channel Integration | Connect with major PMS platforms and OTA channels | View live availability, rates, and reservation status; Keep guest-facing teams aligned with actual property data; AI Analytics answers booking and channel questions on request [NEW] |
-| 05. AI-Driven Demand & Occupancy Forecasting | Anticipate seasonal and event-driven occupancy shifts | Identify high-probability upsell and repeat-stay opportunities; Feed revenue management with data instead of guesswork; Forecasts informed by guest and corporate booking patterns [NEW] |
-| 06. Guest Lifecycle & Repeat Stay Intelligence | Track full stay and engagement history per guest | Spot repeat guests, lapsing accounts, and upsell openings early; Build long-term guest value profiles across the brand; AI summaries of each returning guest or corporate account [NEW] |
-| 07. Service Recovery & Complaint Management | Manage service issues, requests, and complaints in one workflow | Automate follow-ups after stays and service events; Strengthen loyalty through consistent, responsive service recovery; Unhappy guest messages flagged and routed to guest relations [NEW] |
-| 08. Mobile CRM for Front Desk, Concierge & Sales Teams | Pull guest, booking, and preference data from any device | Update profiles and requests during check-in or on-property interactions; Keep sales and event teams current while meeting clients on-site; Mobile Smart Notes files guest and site-visit notes automatically [NEW] |
+| 01. Guest Profile & Preference Management | Merge stay history, preferences, and interactions into one guest profile | Track guest activity across properties, brands, and channels; Give front desk and service teams a single, real-time view of each guest; Every team sees each guest's preferences and history, making stays more personal [NEW] |
+| 02. Loyalty & Personalized Engagement | Run loyalty tiers, points, and rewards from within the CRM | Trigger personalized offers based on stay history and preferences; Segment guests by value, frequency, and travel purpose; Offers are tailored from past stays, encouraging repeat bookings [NEW] |
+| 03. Group, Event & Corporate Account Management | Manage group bookings, event contracts, and corporate accounts in one workflow | Track negotiated rates, room blocks, and event milestones; Keep sales and operations aligned on every large booking; Sales calls with corporate bookers and planners are fully briefed [NEW] |
+| 04. PMS & Booking Channel Integration | Connect with major PMS platforms and OTA channels | View live availability, rates, and reservation status; Keep guest-facing teams aligned with actual property data; Booking and channel questions are answered on request [NEW] |
+| 05. AI-Driven Demand & Occupancy Forecasting | Anticipate seasonal and event-driven occupancy shifts | Identify high-probability upsell and repeat-stay opportunities; Feed revenue management with data instead of guesswork; Demand patterns by guest and corporate segment help plan rates and campaigns [NEW] |
+| 06. Guest Lifecycle & Repeat Stay Intelligence | Track full stay and engagement history per guest | Spot repeat guests, lapsing accounts, and upsell openings early; Build long-term guest value profiles across the brand; Guests who have not returned are flagged for re-engagement [NEW] |
+| 07. Service Recovery & Complaint Management | Manage service issues, requests, and complaints in one workflow | Automate follow-ups after stays and service events; Strengthen loyalty through consistent, responsive service recovery; Unhappy guests are routed to guest relations before they leave [NEW] |
+| 08. Mobile CRM for Front Desk, Concierge & Sales Teams | Pull guest, booking, and preference data from any device | Update profiles and requests during check-in or on-property interactions; Keep sales and event teams current while meeting clients on-site; Front desk and concierge notes file themselves, saving time [NEW] |
 Buttons: Request a Callback
 ## Section 5: NIL
-## Section 6: SugarAI AI Features for Hospitality (Infographic) [NEW]
-Layout: SugarAI at the centre, AI features around it
-Eyebrow: AI FEATURES
-H2: How SugarAI's AI Works for Hospitality
-Intro: These are the SugarAI AI features we configure for hospitality teams, each shown in the way your teams would use it.
+## Section 6: How AI-Powered CRM Grows Your Hospitality Business (Infographic) [NEW]
+Layout: SugarAI at the centre, growth outcomes around it
+Eyebrow: GROWTH WITH SUGARAI
+H2: How SugarAI's AI-Powered CRM Grows Hospitality Businesses
 TABLE: AI feature | Text
-| AI Summarization | Get a quick brief on a returning guest or corporate account, covering stays, spend and past requests, in seconds. |
-| Sugar Cube AI Assistant | Guest relations and sales teams ask about a guest or corporate account and get stays, preferences and open issues in one answer. |
-| Meeting Preparation | Before a call with a corporate booker or event planner, get account history, open proposals and next steps. |
-| Smart Prompts and Sugar Advisors | Point sales teams to the corporate accounts and group leads that need attention now. |
-| AI Analytics | Ask which corporate accounts booked fewer room nights this quarter and get the chart instantly. |
-| Generative AI | Draft event proposals, follow-ups and personalised guest emails quickly. |
-| AI Lead Scoring in Sugar Market | Prioritise event inquiries and group leads most likely to convert. |
-| Multi-Brand Campaigns | Run campaigns for every hotel or restaurant brand from one Sugar Market instance. |
+| Bring guests back | Guests who have not returned for longer than usual are flagged, so teams can invite them back with a relevant offer. |
+| Win more corporate and event business | Sales teams see which corporate accounts and event inquiries to prioritise, and walk into every call fully briefed. |
+| Personalise every stay | Guest preferences and past requests are available instantly, so every team can tailor the experience. |
+| Recover service before checkout | Unhappy guests are spotted from their messages and routed to guest relations, protecting reviews and repeat stays. |
+| Fill rooms smarter | Booking and channel trends are available on request, helping teams target the right markets and periods. |
+| Run every brand efficiently | Campaigns for each hotel or restaurant brand run from one platform, reducing cost and effort. |
 ## Section 7: NIL
 ## Section 8: NIL
 ## Section 9: Our Capabilities
@@ -64,13 +61,13 @@ TABLE: Capability | Text
 ## Section 14: Process (Infographic)
 Layout: numbered infographic
 H2: Our Approach
-Intro [NEW]: AI enablement runs through every step: we bring guest data together, configure Sugar Cube, Smart Prompts and sentiment analysis, and train front desk, sales and guest relations teams.
+Intro [NEW]: Each step is built around repeat business: we bring guest data together, set up the guidance around your loyalty and sales goals, and train front desk, sales and guest relations teams.
 Steps: Process Mapping · CRM Architecture · PMS & Channel Integration · Build & Customize · Training & Rollout · Ongoing Optimization
 ## Section 15: Benefits
 Layout: image cards with titles
 H2: The Best-Fit CRM for UAE Hospitality Businesses
 Intro: UAE hospitality brands are on the lookout for a comprehensive solution that combines PMS and OTA integration, personalized guest engagement, group and event management, demand forecasting, and compliance alignment all in one place. That's where SugarAI, implemented by HAMT Infotech, steps in. It seamlessly brings everything together, making it a top choice for hospitality businesses throughout the UAE and GCC.
-Image cards (titles only): Quicker adoption across front desk, sales, and events teams · Less manual work through automation · Real-time visibility into guests, bookings, and occupancy · A CRM that scales as you add properties, brands, or channels · AI-assisted guest care and service recovery [NEW]
+Image cards (titles only): Quicker adoption across front desk, sales, and events teams · Less manual work through automation · Real-time visibility into guests, bookings, and occupancy · A CRM that scales as you add properties, brands, or channels · More repeat stays and corporate bookings [NEW]
 ## Section 16: NIL
 ## Section 17: NIL
 ## Section 18: Related Information
@@ -88,7 +85,7 @@ Buttons: Schedule a Call
 Eyebrow: FAQs
 H2: Frequently Asked Questions
 Q: What's the best CRM for hospitality businesses in the UAE?
-A: When it comes to hospitality brands, SugarAI stands out as one of the leading CRM platforms due to its flexibility, deep integration capabilities, and its knack for unifying guest data across various properties and channels. For hospitality businesses in the UAE, it consolidates guest profiles, loyalty programs, booking channels, and service history into a single, connected system. SugarAI adds AI assistance too, from guest insights in Sugar Cube to sentiment analysis on guest messages. [NEW]
+A: When it comes to hospitality brands, SugarAI stands out as one of the leading CRM platforms due to its flexibility, deep integration capabilities, and its knack for unifying guest data across various properties and channels. For hospitality businesses in the UAE, it consolidates guest profiles, loyalty programs, booking channels, and service history into a single, connected system. Because it is AI-powered, SugarAI also helps hospitality businesses grow by flagging guests to win back and helping sales focus on the corporate and event business most likely to book. [NEW]
 Q: Can SugarAI integrate with hotel PMS and booking channels?
 A: Absolutely! SugarAI easily connects with major PMS platforms and OTA channels, allowing for real-time syncing of reservations, guest profiles, and rate data. This ensures that front desk and sales teams are always working with the most accurate and up-to-date information.
 Q: How does CRM support personalized guest experiences?
