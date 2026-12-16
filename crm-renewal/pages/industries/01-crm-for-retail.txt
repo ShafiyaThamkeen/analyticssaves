@@ -5,7 +5,7 @@ Eyebrow: Retail CRM Software in the UAE | Unifying Stores, Channels & Customers
 H1: Sugar AI for Retail
 Tagline [NEW]: Turn every purchase, visit and campaign into the next best offer for each customer.
 Paragraph: Typically, CRM platforms are designed for simple B2B pipelines, which doesn’t quite capture the complexities of retail. Retailers face omnichannel buying journeys, dependencies on POS and inventory, seasonal demand fluctuations, and the need for personalized loyalty programs at scale. That’s where HAMT Infotech steps in as a SugarAI implementation partner in the UAE, crafting retail CRM systems that seamlessly integrate in-store, online, and loyalty data into a unified customer profile.
-Paragraph [NEW]: With SugarAI, the AI-powered CRM, retailers move from reacting to sales reports to acting on each customer in time: spotting who is about to lapse, knowing what they are likely to buy next and reaching them with the right offer before a competitor does.
+Paragraph [NEW]: With SugarAI, the AI-powered CRM, retailers move from reacting to sales reports to acting on each customer in time: spotting who is about to lapse, knowing what they are likely to buy next and reaching them with the right offer before a competitor does. All of this is powered by SugarAI features such as Smart Prompts, Sugar Cube, AI Analytics, sentiment analysis and AI lead scoring in Sugar Market.
 Buttons: Request a Quote
 ## Section 2: Services List
 Layout: scrolling strip
@@ -20,14 +20,14 @@ Paragraph [NEW]: An AI-powered CRM turns these gaps into growth. When every purc
 Layout: tab list on the left, detail card on the right
 H2: Features
 TABLE: Tab | Description | Key areas
-| 01. Customer 360 & Omnichannel Engagement | Merge in-store, online, mobile, and call-center interactions into one profile | Track every touchpoint across the full customer journey; Give store and support teams a single, real-time view of each shopper; Teams see at a glance which shoppers are most valuable and which are drifting [NEW] |
-| 02. Loyalty & Personalization | Run loyalty tiers, points, and rewards from within the CRM | Trigger personalized offers based on purchase history and behavior; Segment customers by value, frequency, and preference; Offers are tailored automatically from each customer's purchase history, lifting repeat sales [NEW] |
-| 03. POS & Inventory Integration | Connect with POS systems and retail ERP platforms | View real-time stock, order status, and fulfillment across locations; Keep customer-facing teams aligned with actual product availability; Stock and sales trends can be checked on request, so promotions match what is actually in store [NEW] |
-| 04. Campaign & Promotion Management | Plan and launch targeted campaigns by segment, store, or channel | Automate seasonal and event-driven promotions; Measure campaign performance against actual sales lift; Campaigns target the shoppers most likely to buy, reducing wasted discounts [NEW] |
-| 05. AI-Driven Demand & Trend Forecasting | Anticipate seasonal spikes and category-level demand shifts | Identify high-probability upsell and cross-sell opportunities; Feed merchandising and stock planning with data instead of guesswork; Early signals of slowing demand by region give time to adjust stock and promotions [NEW] |
-| 06. Customer Lifecycle & Repeat Purchase Intelligence | Track full purchase and engagement history per customer | Spot repeat buyers, lapsing customers, and upsell openings early; Build long-term customer value profiles across the brand; Customers at risk of lapsing are flagged in time to win them back [NEW] |
-| 07. After-Sales & Service Management | Manage returns, exchanges, warranties, and service requests | Automate follow-ups after purchase and service events; Strengthen retention through consistent, responsive service; Unhappy customers are spotted early, protecting loyalty and reviews [NEW] |
-| 08. Mobile CRM for Store & Field Teams | Pull customer, stock, and order data from any device on the shop floor | Update profiles and offers during in-store interactions; Keep field merchandising and regional teams current in real time; Visit notes file themselves, giving field teams more time on the shop floor [NEW] |
+| 01. Customer 360 & Omnichannel Engagement | Merge in-store, online, mobile, and call-center interactions into one profile | Track every touchpoint across the full customer journey; Give store and support teams a single, real-time view of each shopper; Teams see at a glance which shoppers are most valuable and which are drifting (Sugar Cube) [NEW] |
+| 02. Loyalty & Personalization | Run loyalty tiers, points, and rewards from within the CRM | Trigger personalized offers based on purchase history and behavior; Segment customers by value, frequency, and preference; Offers are tailored automatically from each customer's purchase history, lifting repeat sales (Generative AI) [NEW] |
+| 03. POS & Inventory Integration | Connect with POS systems and retail ERP platforms | View real-time stock, order status, and fulfillment across locations; Keep customer-facing teams aligned with actual product availability; Stock and sales trends can be checked on request, so promotions match what is actually in store (AI Analytics) [NEW] |
+| 04. Campaign & Promotion Management | Plan and launch targeted campaigns by segment, store, or channel | Automate seasonal and event-driven promotions; Measure campaign performance against actual sales lift; Campaigns target the shoppers most likely to buy, reducing wasted discounts (AI lead scoring in Sugar Market) [NEW] |
+| 05. AI-Driven Demand & Trend Forecasting | Anticipate seasonal spikes and category-level demand shifts | Identify high-probability upsell and cross-sell opportunities; Feed merchandising and stock planning with data instead of guesswork; Early signals of slowing demand by region give time to adjust stock and promotions (AI Analytics) [NEW] |
+| 06. Customer Lifecycle & Repeat Purchase Intelligence | Track full purchase and engagement history per customer | Spot repeat buyers, lapsing customers, and upsell openings early; Build long-term customer value profiles across the brand; Customers at risk of lapsing are flagged in time to win them back (Smart Prompts) [NEW] |
+| 07. After-Sales & Service Management | Manage returns, exchanges, warranties, and service requests | Automate follow-ups after purchase and service events; Strengthen retention through consistent, responsive service; Unhappy customers are spotted early, protecting loyalty and reviews (Sentiment analysis) [NEW] |
+| 08. Mobile CRM for Store & Field Teams | Pull customer, stock, and order data from any device on the shop floor | Update profiles and offers during in-store interactions; Keep field merchandising and regional teams current in real time; Visit notes file themselves, giving field teams more time on the shop floor (Mobile Smart Notes) [NEW] |
 Buttons: Request a Callback
 ## Section 5: NIL
 ## Section 6: How AI-Powered CRM Grows Your Retail Business (Infographic) [NEW]
@@ -35,12 +35,12 @@ Layout: SugarAI at the centre, growth outcomes around it
 Eyebrow: GROWTH WITH SUGARAI
 H2: How SugarAI's AI-Powered CRM Grows Retail Businesses
 TABLE: AI feature | Text
-| Win back customers before they lapse | The CRM notices when a regular shopper visits or spends less and prompts your team to reach out with a relevant offer, so repeat revenue is protected. |
-| Grow basket size | By learning what each customer and segment buys together, the AI suggests the next product to offer, lifting average order value across stores and online. |
-| Make every promotion pay | Campaigns go to the shoppers most likely to respond instead of the whole list, cutting wasted discounts and improving campaign ROI. |
-| Turn service into loyalty | Unhappy customers are flagged from their emails and chats early, so issues are fixed before they turn into lost shoppers or bad reviews. |
-| Decide faster at store level | Store and regional managers ask questions in plain language, such as which loyalty members stopped buying this season, and get the answer in seconds. |
-| Scale without adding headcount | Notes, follow-ups and offer emails are drafted or filed automatically, so the same team can serve more stores, brands and channels. |
+| Win back customers before they lapse | The CRM notices when a regular shopper visits or spends less and prompts your team to reach out with a relevant offer, so repeat revenue is protected. Powered by Smart Prompts and Sugar Advisors. |
+| Grow basket size | By learning what each customer and segment buys together, the AI suggests the next product to offer, lifting average order value across stores and online. Powered by Smart Prompts. |
+| Make every promotion pay | Campaigns go to the shoppers most likely to respond instead of the whole list, cutting wasted discounts and improving campaign ROI. Powered by AI lead scoring in Sugar Market and multi-brand campaigns. |
+| Turn service into loyalty | Unhappy customers are flagged from their emails and chats early, so issues are fixed before they turn into lost shoppers or bad reviews. Powered by Sentiment analysis and Sugar Cube. |
+| Decide faster at store level | Store and regional managers ask questions in plain language, such as which loyalty members stopped buying this season, and get the answer in seconds. Powered by AI Analytics. |
+| Scale without adding headcount | Notes, follow-ups and offer emails are drafted or filed automatically, so the same team can serve more stores, brands and channels. Powered by Generative AI and Mobile Smart Notes. |
 ## Section 7: NIL
 ## Section 8: NIL
 ## Section 9: Our Capabilities
@@ -83,7 +83,7 @@ Buttons: Schedule a Call
 Eyebrow: FAQs
 H2: Frequently Asked Questions
 Q: What's the best CRM for retail businesses in the UAE?
-A: SugarAI ranks among the top CRM platforms for retailers because of its flexibility, integration depth, and ability to unify online and in-store data. For UAE retailers, it brings customer profiles, loyalty programs, sales channels, and service history into one connected system. Because it is AI-powered, SugarAI also helps retailers grow by flagging customers at risk of lapsing and suggesting the next best offer for each one. [NEW]
+A: SugarAI ranks among the top CRM platforms for retailers because of its flexibility, integration depth, and ability to unify online and in-store data. For UAE retailers, it brings customer profiles, loyalty programs, sales channels, and service history into one connected system. Because it is AI-powered, SugarAI also helps retailers grow by flagging customers at risk of lapsing and suggesting the next best offer for each one. Features such as Smart Prompts, Sugar Cube, AI Analytics, sentiment analysis and AI lead scoring in Sugar Market make this possible. [NEW]
 Q: Can SugarAI integrate with POS and retail ERP systems?
 A: Yes, SugarAI works hand-in-hand with major POS and ERP platforms, allowing for real-time syncing of transactions, inventory, customer records, and loyalty data. This means that both store and support teams are always equipped with the most accurate and up-to-date information.
 Q: How does CRM support personalized loyalty programs?
